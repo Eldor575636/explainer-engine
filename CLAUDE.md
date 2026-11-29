@@ -57,6 +57,9 @@ See `README.md` for commands.
 - Engine to-do for English: cfg `lang` (uz/en) switching new_alphabet, lexicon, Whisper language, end-screen/CTA text,
   partners line; English mascot sheet + pose library; Mac folder "Media Projects/Explainer/Eldor Explains/Season 1/EXX <name>/".
 
+- Eldor Explains voice CHANGED again (owner, 2026-11-28): his own free clone = Chatterbox expressive read -> RVC model trained on
+  Kaggle -> clean chain (details + upgrade path in docs/handover_eldor_explains.md). Kokoro is the fallback.
+
 ## Operating plan (2026-11-26)
 
 - What we make, how often and with which tools: `docs/operating_plan.md` (Bilmasboy Fri + Eldor Explains Tue, one shared

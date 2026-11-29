@@ -22,6 +22,13 @@ Strategy research: projects/eldor-explains-e00-strategy/research_brief.md (live 
   eleven_v4, American news-anchor tag + mood tags (CLAUDE.md, AI narration).
 
 - 2026-11-24/25: voice need not be the owner's; free tools first, paid voice last; picked Kokoro blend adam70/onyx30.
+- 2026-11-26: formats: long data explainers (weekly, plan a year), How X makes money, maps/geography, rankings, quiz
+  Shorts; no news explainers (timeless only). EE look = its own code-drawn data style, not Bilmasboy's paper collage.
+- 2026-11-28: voice CHANGED to his own clone: Chatterbox (exaggeration 0.7, cfg 0.35, prompt = his English take
+  ref/me_en_enhanced.wav) -> his RVC model (Applio, trained free on Kaggle, eldor_250e_21250s.pth) -> clean/brighten
+  chain. Owner: "much better". Remember the upgrade: retrain WITHOUT noise reduction (it stripped 50-90% of the highs and
+  caused the windy sound) + 15-20 min of new RODECaster English; dataset v2 + notebook ready (ee_voice/).
+- 2026-11-28: video style = mix all three by chapter (maps, ranking races, money/price bars, counters).
 
 ## Style rules
 Shared rules live in CLAUDE.md (script rules, visual style, thumbnails, CTAs, audits). Channel-specific:
@@ -52,6 +59,16 @@ Nothing published yet. Handles @EldorExplains looked free on YouTube/TikTok/Inst
 - Owner's to-dos: connect the @EldorExplains accounts in vidIQ (private browser window), fill his email into the YouTube
   About text, upload avatars/banners/bios; check @EldorExplains on Telegram.
 - Not decided: side offer selling engine-made explainer videos to businesses (research_brief.md).
+
+## E01 status (2026-11-28)
+- Script fact-checked 2026-11-28 (gold peak $5,589 on Jan 28 2026, ~$3,700-3,900 mid-Nov = drop of about a third;
+  "more than a hundred times" $35; WGC Q3 321 t +42%, 2025 863 t, Poland 102 t; ECB 27/22/15%). Old text kept as
+  script_v1_before_factcheck.txt.
+- Voice: ee_voice/ scripts (gen_cb.py -> rvc_loop.sh/gen_rvc.py in 5-file batches, RVC OOMs otherwise -> assemble.py ->
+  check.py). 113 sentences, 10:24, CPU only (~1 min/sentence Chatterbox). Years in words for Chatterbox ("twenty
+  eleven") or it garbles them.
+- Visuals: projects/ep06-gold/en/ee_build/ee_e01.py (38 scenes on ee_style/ee_lib.py; renders 60 s per ~30 s on 2 cores).
+  First cut EE01_Gold_v1.mp4 (10:40) sent in chat 2026-11-28; owner review pending. Not yet: Shorts, thumbnails, upload.
 
 ## Next
 1. Generate the 15 pictures in picture_prompts.json (Higgsfield; e_* mascot poses need nano_banana_pro + references
