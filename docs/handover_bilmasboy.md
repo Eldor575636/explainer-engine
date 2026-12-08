@@ -35,3 +35,5 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - E10 Bitcoin (Jan 8, 94 sentences ~6.7k chars) and E11 Housing (Jan 15, 87 sentences ~6.2k chars) written the same day;
   E11 teases E12 = Taxes ("how much tax do we really pay?"). Each teaser line is the last-but-one sentence: change it if the owner picks another topic.
   E11 is the shortest (~9-10 min); add a section (e.g. rent vs buy) if the owner wants 12 min.
+- 2026-12-08: E12 Taxes (Jan 22, 92 sentences ~6.7k chars) and E13 Pensions (Jan 29, 81 sentences ~6.0k chars) written, on the Mac.
+  E13 teases E14 = AI and jobs. E11 and E13 are ~9 min; extend if the owner wants 12. Review backlog: E07 (urgent) to E13.
