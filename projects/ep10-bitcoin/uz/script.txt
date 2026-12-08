@@ -1,0 +1,120 @@
+## Hook
+2010-yilda Amerikada bir dasturchi ikkita pitsa uchun 10 ming bitkoin to'ladi.
+O'sha paytda bu pul atigi 41 dollar turardi.
+2025-yil oktabrida esa o'sha 10 ming bitkoinning narxi 1 milliard 260 million dollardan oshdi.
+Lekin oradan bir yil o'tib, bitkoin narxi yarmidan ko'proqqa tushib ketdi.
+Xo'sh, bitkoin haqiqiy pulmi yoki shunchaki qimmat o'yinchoqmi?
+Bugun bitkoinni rasmiy pul qilgan birinchi davlat nega to'rt yildan keyin bu qarordan qaytganini ko'rasiz.
+Shuningdek, O'zbekistonda bitkoin bilan nimalar qilish mumkin va nimalar mumkin emasligini bilib olasiz.
+
+## Kirish
+Mening ismim Bilmas, negadir meni Bilmasboy deb tanishadi.
+Bilganlarim meni boy qilgan bo'lsa, bilmaganlarim ustida hanuzgacha savollar so'rayman, izlanaman.
+Hamda shu yo'lda topganlarimni siz bilan ulashib boraman.
+O'tgan safar davlatlar nega qarz olishini va bu qarzni kim to'lashini bilib olgandik.
+Bitkoin tarafdorlari aynan shu qarz va chop etilayotgan pulga javob sifatida bitkoin yaratilgan, deyishadi.
+Demak, bugungi mavzu: bitkoin.
+
+## Bitkoin nima
+Avval tushunchani aniqlab olaylik.
+Bitkoin 2009-yil yanvarida ishga tushirilgan raqamli valyuta.
+Uni Satoshi Nakamoto taxallusi ostidagi odam yoki odamlar guruhi yaratgan.
+Bu insonning asl kimligi hali ham noma'lum.
+Bitkoinning markaziy banki ham, egasi ham yo'q.
+Barcha to'lovlar dunyo bo'ylab minglab kompyuterlarda saqlanadigan umumiy daftarga yoziladi.
+Bu daftar blokcheyn deb ataladi.
+Eng muhim qoida: jami bitkoinlar soni hech qachon 21 milliondan oshmaydi.
+Yangi bitkoinlar mayning orqali chiqariladi va har to'rt yilda bu mukofot ikki barobar kamayadi.
+Endi bir savol beraman, javobini o'ylab ko'ring.
+Bitkoinni rasmiy pul deb e'lon qilgan dunyodagi birinchi davlat qaysi?
+Birinchi variant: Amerika.
+Ikkinchi variant: Shveytsariya.
+Uchinchi variant: Salvador.
+To'g'ri javob Salvador.
+Bu Markaziy Amerikadagi kichik davlat 2021-yilda bitkoinni AQSh dollari bilan bir qatorda qonuniy to'lov vositasi qilgan.
+Do'konlar bitkoinni qabul qilishga majbur bo'lgan, soliqlarni ham bitkoinda to'lash mumkin edi.
+Bu tajriba qanday tugaganini birozdan keyin ko'ramiz.
+
+Shu o'rinda, bir soniya to'xtab: agar bunday mavzular sizga qiziq bo'lsa, kanalga obuna bo'lishni unutmang.
+Davom etamiz.
+
+## Bitkoin qanday ishlashi kerak edi
+Bitkoin tarafdorlari uni pulning yangi shakli deb biladi.
+Birinchidan, uning soni cheklangan, shuning uchun uni hech kim chop etib, qadrsizlantira olmaydi.
+Shu sababli ular bitkoinni raqamli oltin deb atashadi.
+Ikkinchidan, bitkoin hisobini hech bir bank yoki davlat to'xtatib qo'ya olmaydi.
+Uchinchidan, uni bank orqali o'tmasdan dunyoning istalgan nuqtasiga yuborish mumkin.
+Nazariyada bu chet eldagi migrantlar uchun ham qulay bo'lishi kerak edi.
+
+## Amalda nima bo'ldi
+Endi amalda nima bo'lganini ko'raylik.
+Pul bo'lish uchun narx barqaror bo'lishi kerak.
+Bitkoin narxi esa juda tez o'zgaradi.
+2025-yil 6-oktabrda bitkoin 126 ming dollardan oshib, tarixiy rekord o'rnatdi.
+2026-yil 20-noyabrda esa uning narxi 57 ming dollardan pastga tushdi.
+Ya'ni bir yildan sal ko'proq vaqtda qariyb 55 foiz arzonladi.
+Tasavvur qiling: oyligingiz bitkoinda bo'lsa, bir yilda uning yarmidan ko'pi yo'qolishi mumkin edi.
+Shuning uchun do'kon non yoki go'sht narxini bitkoinda yozib qo'ya olmaydi.
+
+## Salvador tajribasi
+Salvadorda nima bo'ldi?
+Davlat fuqarolarga maxsus bitkoin hamyonini taqdim etib, unga 30 dollarlik bonus ham bergan.
+Lekin ko'pchilik oddiy xaridlar uchun baribir dollardan foydalanishda davom etdi.
+Xalqaro valyuta jamg'armasi bitkoinning qonuniy to'lov vositasi bo'lishi katta xavf tug'dirishini bir necha bor ogohlantirgan.
+Oxir-oqibat Salvador 1 milliard 400 million dollarlik kredit olish uchun Xalqaro valyuta jamg'armasi bilan kelishdi.
+2025-yil 29-yanvarda parlament qonunni o'zgartirdi.
+Endi do'konlar bitkoinni qabul qilishga majbur emas, soliqlarni esa bitkoinda to'lab bo'lmaydi.
+
+## Yana ikki muammo
+Bitkoinning yana ikkita jiddiy muammosi bor.
+Birinchisi elektr energiyasi.
+Kembrij universiteti hisobiga ko'ra, bitkoin tarmog'i bir yilda qariyb 138 teravatt-soat elektr ishlatadi.
+Bu dunyodagi barcha elektr energiyasining qariyb 0,5 foizi, ya'ni Norvegiya kabi davlatning butun yillik iste'moliga yaqin.
+Ikkinchi muammo firibgarlik.
+Bitkoinning o'zini buzish juda qiyin, lekin uni saqlaydigan birjalar boshqa gap.
+2022-yil noyabrida dunyodagi eng mashhur kripto birjalardan biri FTX bir necha kun ichida qulab tushdi.
+Sud qaroriga ko'ra, mijozlar qariyb 8 milliard dollar yo'qotgan.
+Birja asoschisi 25 yil qamoq jazosiga hukm qilindi.
+
+## O'zbekistonda bitkoin
+Xo'sh, O'zbekistonda vaziyat qanday?
+O'zbekistonda kriptoaktivlar bilan savdo qilish faqat litsenziyaga ega platformalarda mumkin.
+Ularni Istiqbolli loyihalar milliy agentligi nazorat qiladi.
+2026-yil boshida mamlakatda 3 ta kripto birja, 12 ta kripto do'kon va 6 ta kripto depozitariy faoliyat yuritgan.
+Ularning mijozlari soni 663 mingdan oshgan.
+2025-yilda rasmiy kripto aylanma 2 milliard dollardan oshdi.
+Shu bilan birga, agentlik bir yilda litsenziyasiz ishlayotgan 3 mingdan ortiq saytni bloklashga yo'naltirgan.
+2026-yildan esa maxsus tartibda stabilkoinlar to'lov vositasi sifatida tan olindi.
+Stabilkoin bu narxi dollar kabi barqaror valyutaga bog'langan kriptovalyuta.
+
+## Bahs
+Iqtisodchilar orasida bu borada katta bahs bor.
+Bitkoin kelajak pulimi yoki katta pufakmi?
+Bir tomon fikricha, bitkoin raqamli oltin.
+Uning soni cheklangan, uni hech kim chop eta olmaydi, va u yillar davomida eng ko'p o'sgan aktivlardan biri bo'ldi.
+Ikkinchi tomon fikricha, bitkoinning ortida na zavod, na yer, na daromad bor.
+Uning narxi faqat odamlarning ishonchiga bog'liq va ishonch tez yo'qolishi mumkin.
+Ular Salvador tajribasini, katta elektr sarfini va FTX kabi qulashlarni misol qilib keltiradi.
+Ikkala tomon bitta narsada kelishadi: bitkoin hozircha kundalik pul emas, balki juda tebranuvchan aktiv.
+
+## Bu bizga nima uchun muhim
+Xo'sh, bu bizga nima uchun muhim?
+Birinchidan, bitkoin narxi bir yilda ikki barobar oshishi ham, yarmiga tushishi ham mumkin.
+Ikkinchidan, bankdagi omonatlardan farqli ravishda, bitkoin hisobini davlat kafolatlamaydi.
+Uchinchidan, O'zbekistonda qonun faqat litsenziyaga ega platformalarga ruxsat beradi, boshqa joylarda esa firibgarlik xavfi yuqori.
+
+## Javob
+Demak, ko'rsatuv avvalidagi savolga qaytsak, bitkoin haqiqiy pulmi?
+Hozircha bitkoin pulning barcha vazifalarini bajara olmaydi: uning narxi juda tez o'zgaradi va kam joyda u bilan to'lov qilinadi.
+U ko'proq yuqori xavfli investitsiya aktiviga o'xshaydi: katta daromad ham, katta zarar ham keltirishi mumkin.
+Uning kelajagi esa odamlar unga qanchalik ishonishiga bog'liq.
+
+## Catchphrase
+Bitkoin haqida men ham bilmas edim.
+Endi esa hammamiz bilamiz.
+
+## Yakun
+Ana endi sizga savol: sizningcha, bitkoin kelajak pulimi yoki katta pufakmi?
+Fikringizni izohlarda yozib qoldiring.
+Keyingi qismda esa uy-joy narxlari nega bunchalik tez qimmatlashayotganini bilib olamiz.
+O'tkazib yubormaslik uchun obuna bo'ling, qo'ng'iroqchani bosing va ko'rsatuvni do'stlaringizga ulashing.
