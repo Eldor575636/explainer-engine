@@ -17,6 +17,12 @@ Read CLAUDE.md first; this file is only the current status and next steps.
   the Russia 2026 rules section to keep.
 - Voice credits: Bysmillah UZ long-form gets ElevenLabs credits first; E07 (~8.3k) only if enough is left, otherwise right after
   the Dec 7 reset. Always generations_count 1.
-- Pictures: Higgsfield renewed (600 credits/month). Mascot pictures with nano_banana_pro (2 cr, face consistency), everything
-  else with gpt_image_2_6 (0.25 cr). Then beat sheet (copy the E06 make_beats.py pattern), audit, render, 7 Shorts + covers,
+- Pictures DONE (2026-12-07): 19 new scene pictures in layers/ (nano_banana_pro for all: gpt_image_2_6 looked busier and off-style,
+  so stay on nano_banana_pro for scenes too, ~2.5 cr each; prompts in picture_prompts.json; bg_bank_card, bg_house_building,
+  bg_clinic_reception were redone for stray text / a wrong flag). Reused layers + mascot library copied in.
+- Beat sheet DONE: make_beats.py -> ep07_beats.json, 105 beats, 7 Shorts defined. Audited on ESTIMATED timing (synthetic
+  words.json + tone raw.wav in /home/claude/work/ep07_est, ~11 min): no picture >10 s except subscribe/end. After the real voice:
+  re-run PREVIEW, re-check beat_times.json, then set Shorts framing (VF) from WORLD_SHEET.
+- Engine: fx.py bars accept item "text" (exact final label, e.g. "16,8%") because values >=10 are rounded.
+- Next: owner approves script -> voice (6 parts, gen count 1) -> check_voice -> transcribe -> render -> 7 Shorts + covers,
   3 thumbnails A/B/C with topic mascot poses, quiz, upload texts, scheduling.

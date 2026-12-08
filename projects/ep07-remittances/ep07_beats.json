@@ -1,0 +1,3510 @@
+{
+ "layers": "layers",
+ "auto_skip": [
+  "remittance",
+  "2025-yil",
+  "2026-yil",
+  "AQSh"
+ ],
+ "music": {
+  "curious": "../../assets/music/curious.mp3",
+  "dramatic": "../../assets/music/dramatic.mp3",
+  "calm": "../../assets/music/calm.mp3"
+ },
+ "mascot": {
+  "img": "mascot_v2",
+  "parts": 4,
+  "full_body": true,
+  "more": [
+   {
+    "img": "mascot_v3a_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_3",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_3",
+    "parts": 1
+   }
+  ]
+ },
+ "ui": {
+  "subscribe": "OBUNA BO'LING",
+  "subscribed": "OBUNA BO'LDINGIZ",
+  "like": "LAYK",
+  "next": "KEYINGI VIDEO"
+ },
+ "sentences": [
+  "Har yili O'zbekistonga chet eldan qariyb 19 milliard dollar pul kirib keladi.",
+  "Bu pulni na neft, na oltin olib keladi, uni oddiy odamlar yuboradi.",
+  "2025-yilda chet eldagi yurtdoshlarimiz uyga 18 milliard 900 million dollar jo'natdi.",
+  "Bu besh yil oldingidan uch barobar ko'p.",
+  "Ya'ni har kuni o'rtacha 52 million dollar, yoki har bir aholiga yiliga qariyb 490 dollar.",
+  "Taqqoslash uchun, o'sha yili oltin eksportimiz 9 milliard 900 million dollar bo'lgan.",
+  "Ya'ni qurilishda, omborlarda va taksida ishlayotgan yurtdoshlarimiz mamlakatga oltindan qariyb ikki barobar ko'p valyuta olib kelmoqda.",
+  "Lekin bu pulning to'rtdan uch qismi bitta davlatdan, Rossiyadan keladi.",
+  "Xo'sh, bu pul O'zbekiston uchun qanchalik muhim?",
+  "Va agar bir kun u keskin kamaysa, nima bo'ladi?",
+  "Mening ismim Bilmas, negadir meni Bilmasboy deb tanishadi.",
+  "Bilganlarim meni boy qilgan bo'lsa, bilmaganlarim ustida hanuzgacha savollar so'rayman, izlanaman.",
+  "Hamda shu yo'lda topganlarimni siz bilan ulashib boraman.",
+  "O'tgan safar dunyo nega yana oltinga qaytayotganini bilib olgandik.",
+  "Oltin mamlakatimizga katta valyuta olib keladi, lekin undan ham kattaroq bir manba bor.",
+  "Va bu manba deyarli har bir oilaga tanish.",
+  "Demak, bugungi mavzu: chet eldan keladigan pul o'tkazmalari.",
+  "Avval tushunchani aniqlab olaylik.",
+  "Pul o'tkazmasi deganda chet elda ishlayotgan odam o'z oilasiga yuboradigan pul tushuniladi.",
+  "Iqtisodchilar uni inglizcha \"remittance\" deb atashadi.",
+  "2024-yilda dunyodagi migrantlar o'z vatanlariga qariyb 900 milliard dollar jo'natgan.",
+  "Shundan 680 milliard dollari kam va o'rta daromadli davlatlarga borgan.",
+  "Ba'zi davlatlar uchun bu pul iqtisodning juda katta qismi.",
+  "Jahon banki ma'lumotiga ko'ra, 2024-yilda Tojikistonda pul o'tkazmalari yalpi ichki mahsulotning 45 foiziga teng bo'lgan, bu dunyodagi eng yuqori ko'rsatkich.",
+  "Ya'ni Tojikiston iqtisodining deyarli yarmiga teng pul chet eldan keladi.",
+  "Qirg'izistonda bu ulush 24 foiz, O'zbekistonda esa 14 foiz bo'lgan.",
+  "Oddiy qilib aytganda, mamlakatimiz bir yilda 100 so'mlik mahsulot yaratsa, chet eldan yana 14 so'm kirib keladi.",
+  "Shu o'rinda, bir soniya to'xtab: agar bunday mavzular sizga qiziq bo'lsa, kanalga obuna bo'lishni unutmang.",
+  "Davom etamiz.",
+  "Xo'sh, bu pulni yuborayotgan odamlar kimlar va nega ular uydan uzoqda ishlaydi?",
+  "Asosiy sabab ish haqidagi farq.",
+  "Rossiya, Janubiy Koreya yoki Yevropada xuddi shu ish uchun to'lanadigan maosh ko'pincha uydagidan bir necha barobar yuqori.",
+  "Bundan tashqari, O'zbekistonda aholi tez o'smoqda va har yili mehnat bozoriga yuz minglab yoshlar kirib keladi.",
+  "Ularning hammasi uchun uyda yetarli ish o'rni yo'q.",
+  "Jahon banki ma'lumotiga ko'ra, chet eldagi o'zbek migrantlarining 57 foizi Rossiyada, 15 foizi Qozog'istonda ishlaydi.",
+  "Ularning 95 foizdan ortig'i past malakali ishlarda band.",
+  "Chet elda topilgan pul keyin uyga qanday yetib keladi?",
+  "2025-yilda o'tkazmalarning 52 foizi an'anaviy pul o'tkazish tizimlari orqali, 46 foizi esa to'g'ridan-to'g'ri bank kartalariga kelgan.",
+  "Markaziy bank hisobiga ko'ra, bitta qabul qiluvchi bir yilda o'rtacha 2 mingdan 4 ming dollargacha pul oladi.",
+  "Bu pul ko'pincha uy qurish, to'y, o'qish, davolanish va kundalik xarajatlarga sarflanadi.",
+  "Endi bu pul oilalar va butun mamlakat uchun nimani o'zgartirishini ko'raylik.",
+  "Jahon banki hisobiga ko'ra, O'zbekistonda kambag'allik darajasi 9,6 foiz.",
+  "Agar pul o'tkazmalari bo'lmaganida, bu ko'rsatkich 16,8 foizgacha ko'tarilishi mumkin edi.",
+  "Ya'ni kambag'al oilalar soni qariyb ikki barobar ko'p bo'lardi.",
+  "O'tkazmalar faqat oilalar uchun emas, so'm uchun ham muhim.",
+  "Migrantlar yuborgan dollar va rublning katta qismi bankda so'mga almashtiriladi.",
+  "2025-yilda aholi banklarga 21 milliard 600 million dollar sotgan va 12 milliard dollar sotib olgan.",
+  "Ya'ni banklarga 9 milliard 700 million dollar ortiqcha valyuta oqib kelgan.",
+  "Bunday taklif so'm kursini barqaror ushlab turishga yordam beradi.",
+  "Lekin bu katta oqimning bitta zaif joyi bor.",
+  "2025-yilning dastlabki o'n oyida O'zbekistonga kelgan o'tkazmalarning 78 foizi Rossiyadan bo'lgan.",
+  "Bu shuni anglatadiki, Rossiyadagi har qanday o'zgarish to'g'ridan-to'g'ri o'zbek oilalarining hamyoniga ta'sir qiladi.",
+  "Masalan, rubl arzonlashsa, migrant xuddi shu maoshdan uyga kamroq dollar yuboradi.",
+  "2026-yil boshidan Rossiyada migrantlar uchun qoidalar ancha qattiqlashdi.",
+  "Moskvada ishlash uchun patent narxi oyiga 8 ming 900 rubldan 10 ming rublga oshdi.",
+  "Qurilishda chet ellik ishchilar ulushi 80 foizdan 50 foizga, qishloq xo'jaligida esa 50 foizdan 40 foizga cheklandi.",
+  "Moskvadan tashqari hududlarda migrantlarga spirtli ichimlik va tamaki sotish taqiqlandi.",
+  "Davlat tibbiy sug'urtasidan foydalanish uchun endi uch yil emas, besh yil yashash kerak.",
+  "Natijada 2026-yilning birinchi yarmida O'zbekistondan Rossiyaga ishlash uchun borganlar soni 13 foizdan ko'proq kamayib, 1 million 180 ming kishini tashkil qildi.",
+  "Bu Toshkent aholisining qariyb uchdan biriga teng.",
+  "Rossiyadan keladigan pulning ulushi ham kamaya boshladi: 2026-yilning birinchi choragida u 77,6 foizdan 72,4 foizga tushdi.",
+  "Rossiyaga borayotganlar kamaygan bo'lsa, ular qayerga ketmoqda?",
+  "Javob shuki, migratsiya xaritasi o'zgarmoqda.",
+  "2025-yilda Buyuk Britaniyadan kelgan o'tkazmalar 39 foizga, Yevropa Ittifoqidan 37 foizga, AQSh va Janubiy Koreyadan esa 15 foizga oshdi.",
+  "2026-yilning birinchi yarmida Buyuk Britaniyadan kelgan pul yana 62 foizga ko'paydi.",
+  "1-iyul holatiga ko'ra, Janubiy Koreyada 102 ming 200 nafar, Turkiyada esa qariyb 70 ming O'zbekiston fuqarosi yashagan.",
+  "Bu davlatlarda maosh yuqoriroq, lekin u yerga borish uchun til, malaka va viza kerak.",
+  "Bu o'zgarishlar umumiy raqamlarda ham sezila boshladi.",
+  "Hozircha o'tkazmalar o'sishda davom etmoqda.",
+  "2026-yilning dastlabki to'qqiz oyida O'zbekistonga 15 milliard 160 million dollar o'tkazma keldi, bu bir yil oldingidan 8,9 foiz ko'p.",
+  "Lekin o'sish sezilarli sekinlashdi.",
+  "Birinchi yarim yillikda o'sish 13 foiz bo'lgan bo'lsa, uchinchi chorakda u atigi 2,9 foizga tushdi.",
+  "Iqtisodchilar orasida bu borada ikki xil fikr bor.",
+  "Bir tomon fikricha, o'tkazmalar millionlab oilani kambag'allikdan saqlaydi, so'mni qo'llab-quvvatlaydi va yoshlar uchun ish muammosini yengillashtiradi.",
+  "Ikkinchi tomon esa boshqa narsaga e'tibor qaratadi: eng kuchli va yosh ishchi kuchi o'z mamlakatini emas, boshqa davlat iqtisodini qurmoqda.",
+  "Oilalar yillab ajralib yashaydi, bolalar ota yoki onasiz ulg'ayadi.",
+  "Ularning fikricha, o'tkazmalarning katta qismi yangi biznesga emas, kundalik xarajatlarga ketadi.",
+  "Jahon banki esa uchinchi yo'lni taklif qiladi: chet elda tajriba orttirgan yurtdoshlarni uyga qaytarish va ularning bilimi hamda pulini mamlakat ichida ishlatish.",
+  "Xo'sh, bu bizga nima uchun muhim?",
+  "Birinchidan, agar oilangizda chet elda ishlayotgan kishi bo'lsa, uyga keladigan pul boshqa davlatning qonunlari va valyuta kursiga bog'liq.",
+  "Ikkinchidan, o'tkazmalar so'm kursiga ta'sir qiladi: ular kamaysa, bozorga kamroq dollar kiradi.",
+  "Uchinchidan, mamlakatda qancha ko'p yaxshi ish o'rni bo'lsa, odamlar shuncha kam ketishga majbur bo'ladi.",
+  "Demak, ko'rsatuv avvalidagi savolga qaytsak, pul o'tkazmalari O'zbekiston uchun qanchalik muhim?",
+  "Juda muhim: ular oltin eksportidan ham katta valyuta manbai va millionlab oila uchun asosiy daromad.",
+  "Agar ular keskin kamaysa, buni avvalo oilalar, keyin esa so'm kursi sezadi.",
+  "Shuning uchun ko'plab iqtisodchilar bitta davlatga bog'liqlikni kamaytirish va uyda ko'proq yaxshi ish o'rni yaratish eng to'g'ri yo'l, deb hisoblaydi.",
+  "Pul o'tkazmalari haqida men ham bilmas edim.",
+  "Endi esa hammamiz bilamiz.",
+  "Ana endi sizga savol: sizningcha, yoshlarning chet elga ishlashga ketishi O'zbekistonga ko'proq foyda keltiradimi?",
+  "Fikringizni izohlarda yozib qoldiring.",
+  "Keyingi qismda esa banklar pulni qanday yaratishini, ya'ni pul aslida qayerdan paydo bo'lishini bilib olamiz.",
+  "O'tkazib yubormaslik uchun obuna bo'ling, qo'ng'iroqchani bosing va ko'rsatuvni do'stlaringizga ulashing."
+ ],
+ "beats": [
+  {
+   "at": [
+    0,
+    "Har"
+   ],
+   "type": "scene",
+   "bg": "bg_send_money",
+   "mood": "curious",
+   "ev": [
+    {
+     "at": [
+      0,
+      "Har"
+     ],
+     "k": "label",
+     "text": "HAR YILI"
+    },
+    {
+     "at": [
+      0,
+      "19"
+     ],
+     "k": "tag",
+     "text": "≈ $19 MLRD",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    1,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_construction_moscow",
+   "ev": [
+    {
+     "at": [
+      1,
+      "neft"
+     ],
+     "k": "tag",
+     "text": "NEFT ✗",
+     "x": 0.2,
+     "y": 0.25
+    },
+    {
+     "at": [
+      1,
+      "oltin"
+     ],
+     "k": "tag",
+     "text": "OLTIN ✗",
+     "x": 0.2,
+     "y": 0.37
+    },
+    {
+     "at": [
+      1,
+      "oddiy"
+     ],
+     "k": "tag",
+     "text": "ODDIY ODAMLAR ✓",
+     "x": 0.2,
+     "y": 0.49,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    2,
+    "2025-yilda"
+   ],
+   "type": "number",
+   "prop": "prop_dollar",
+   "value": "$18,9 MLRD",
+   "sub": "2025 · PUL O'TKAZMALARI",
+   "show": [
+    2,
+    "900"
+   ]
+  },
+  {
+   "at": [
+    3,
+    "Bu"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      3,
+      "Bu"
+     ],
+     "k": "label",
+     "text": "PUL O'TKAZMALARI, MLRD $"
+    },
+    {
+     "at": [
+      3,
+      "besh"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "2020",
+       "value": 6.0
+      },
+      {
+       "label": "2025",
+       "value": 18.9,
+       "text": "18,9",
+       "hl": true,
+       "at": [
+        3,
+        "uch"
+       ]
+      }
+     ]
+    },
+    {
+     "at": [
+      3,
+      "barobar"
+     ],
+     "k": "stamp",
+     "text": "×3",
+     "x": 0.84,
+     "y": 0.25
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    "Ya'ni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      4,
+      "Ya'ni"
+     ],
+     "k": "mascot",
+     "pose": "p_calculator",
+     "side": "right"
+    },
+    {
+     "at": [
+      4,
+      "52"
+     ],
+     "k": "tag",
+     "text": "HAR KUNI ≈ $52 MLN",
+     "x": 0.36,
+     "y": 0.38,
+     "fg": "red"
+    },
+    {
+     "at": [
+      4,
+      "490"
+     ],
+     "k": "tag",
+     "text": "1 ODAMGA ≈ $490 / YIL",
+     "x": 0.36,
+     "y": 0.55
+    }
+   ]
+  },
+  {
+   "at": [
+    5,
+    "Taqqoslash"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      5,
+      "Taqqoslash"
+     ],
+     "k": "label",
+     "text": "2025 · VALYUTA MANBALARI, MLRD $"
+    },
+    {
+     "at": [
+      5,
+      "Taqqoslash"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "O'TKAZMALAR",
+       "value": 18.9,
+       "text": "18,9",
+       "hl": true
+      },
+      {
+       "label": "OLTIN EKSPORTI",
+       "value": 9.9,
+       "at": [
+        5,
+        "oltin"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": [
+    6,
+    "Ya'ni"
+   ],
+   "type": "scene",
+   "bg": "bg_warehouse_workers",
+   "ev": [
+    {
+     "at": [
+      6,
+      "qurilishda"
+     ],
+     "k": "tag",
+     "text": "QURILISH"
+    },
+    {
+     "at": [
+      6,
+      "omborlarda"
+     ],
+     "k": "tag",
+     "text": "OMBOR"
+    }
+   ]
+  },
+  {
+   "at": [
+    6,
+    "taksida"
+   ],
+   "type": "scene",
+   "bg": "bg_taxi_night",
+   "ev": [
+    {
+     "at": [
+      6,
+      "taksida"
+     ],
+     "k": "tag",
+     "text": "TAKSI"
+    },
+    {
+     "at": [
+      6,
+      "ikki"
+     ],
+     "k": "stamp",
+     "text": "OLTINDAN ×2"
+    }
+   ]
+  },
+  {
+   "at": [
+    7,
+    "Lekin"
+   ],
+   "type": "map",
+   "bg": "map_world",
+   "ev": [
+    {
+     "at": [
+      7,
+      "Lekin"
+     ],
+     "k": "pin",
+     "x": 0.645,
+     "y": 0.35
+    },
+    {
+     "at": [
+      7,
+      "Rossiyadan"
+     ],
+     "k": "flag",
+     "code": "ru",
+     "x": 0.86,
+     "y": 0.15
+    },
+    {
+     "at": [
+      7,
+      "Rossiyadan"
+     ],
+     "k": "arrow",
+     "from": [
+      0.58,
+      0.25
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      7,
+      "to'rtdan"
+     ],
+     "k": "tag",
+     "text": "3/4 — ROSSIYADAN",
+     "x": 0.3,
+     "y": 0.2,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    8,
+    "Xo'sh"
+   ],
+   "type": "scene",
+   "bg": "bg_receive_money",
+   "ev": [
+    {
+     "at": [
+      8,
+      "qanchalik"
+     ],
+     "k": "tag",
+     "text": "QANCHALIK MUHIM?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    9,
+    "Va"
+   ],
+   "type": "scene",
+   "bg": "bg_rouble_dollar",
+   "ev": [
+    {
+     "at": [
+      9,
+      "kamaysa"
+     ],
+     "k": "tag",
+     "text": "AGAR KESKIN KAMAYSA?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    10,
+    "Mening"
+   ],
+   "type": "intro",
+   "pose": 3
+  },
+  {
+   "at": [
+    11,
+    "Bilganlarim"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      11,
+      "Bilganlarim"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      11,
+      "Bilganlarim"
+     ],
+     "k": "tag",
+     "text": "BILIM = BOYLIK",
+     "x": 0.32,
+     "y": 0.3
+    },
+    {
+     "at": [
+      11,
+      "savollar"
+     ],
+     "k": "tag",
+     "text": "SO'RAYMAN",
+     "x": 0.32,
+     "y": 0.45
+    },
+    {
+     "at": [
+      11,
+      "izlanaman"
+     ],
+     "k": "tag",
+     "text": "IZLANAMAN",
+     "x": 0.32,
+     "y": 0.58
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    "Hamda"
+   ],
+   "type": "scene",
+   "bg": "s_library",
+   "vfocus": 0.33,
+   "ev": [
+    {
+     "at": [
+      12,
+      "topganlarimni"
+     ],
+     "k": "tag",
+     "text": "TOPGANLARIMNI"
+    },
+    {
+     "at": [
+      12,
+      "ulashib"
+     ],
+     "k": "tag",
+     "text": "SIZ BILAN ULASHAMAN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    13,
+    "O'tgan"
+   ],
+   "type": "object",
+   "props": [
+    {
+     "img": "prop_gold",
+     "x": 0.3,
+     "y": 0.5,
+     "h": 0.45,
+     "at": [
+      13,
+      "O'tgan"
+     ]
+    }
+   ],
+   "ev": [
+    {
+     "at": [
+      13,
+      "O'tgan"
+     ],
+     "k": "label",
+     "text": "6-QISM: OLTIN"
+    },
+    {
+     "at": [
+      13,
+      "oltinga"
+     ],
+     "k": "tag",
+     "text": "NEGA DUNYO OLTINGA QAYTMOQDA?",
+     "x": 0.66,
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "at": [
+    14,
+    "Oltin"
+   ],
+   "type": "scene",
+   "bg": "bg_send_money",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      14,
+      "kattaroq"
+     ],
+     "k": "tag",
+     "text": "UNDAN HAM KATTAROQ MANBA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    15,
+    "Va"
+   ],
+   "type": "scene",
+   "bg": "bg_family_home",
+   "ev": [
+    {
+     "at": [
+      15,
+      "oilaga"
+     ],
+     "k": "tag",
+     "text": "DEYARLI HAR BIR OILAGA TANISH"
+    }
+   ]
+  },
+  {
+   "at": [
+    16,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "BUGUNGI MAVZU",
+   "title2": "PUL O'TKAZMALARI"
+  },
+  {
+   "at": [
+    17,
+    "Avval"
+   ],
+   "type": "chapter",
+   "num": "1-QISM",
+   "title": "PUL O'TKAZMASI NIMA?"
+  },
+  {
+   "at": [
+    18,
+    "Pul"
+   ],
+   "type": "scene",
+   "bg": "bg_send_money",
+   "ev": [
+    {
+     "at": [
+      18,
+      "chet"
+     ],
+     "k": "tag",
+     "text": "CHET ELDA ISHLAYDI"
+    },
+    {
+     "at": [
+      18,
+      "oilasiga"
+     ],
+     "k": "tag",
+     "text": "→ OILASIGA YUBORADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    19,
+    "Iqtisodchilar"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      19,
+      "Iqtisodchilar"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      19,
+      "remittance"
+     ],
+     "k": "bigtext",
+     "text": "REMITTANCE",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    20,
+    "2024-yilda"
+   ],
+   "type": "map",
+   "bg": "map_world",
+   "ev": [
+    {
+     "at": [
+      20,
+      "2024-yilda"
+     ],
+     "k": "label",
+     "text": "2024 · BUTUN DUNYO"
+    },
+    {
+     "at": [
+      20,
+      "migrantlar"
+     ],
+     "k": "arrow",
+     "from": [
+      0.22,
+      0.37
+     ],
+     "to": [
+      0.69,
+      0.5
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      20,
+      "migrantlar"
+     ],
+     "k": "arrow",
+     "from": [
+      0.51,
+      0.28
+     ],
+     "to": [
+      0.575,
+      0.364
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      20,
+      "vatanlariga"
+     ],
+     "k": "arrow",
+     "from": [
+      0.58,
+      0.25
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      20,
+      "900"
+     ],
+     "k": "counter",
+     "to": 900,
+     "x": 0.5,
+     "y": 0.8,
+     "prefix": "$",
+     "suffix": " MLRD"
+    }
+   ]
+  },
+  {
+   "at": [
+    21,
+    "Shundan"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      21,
+      "Shundan"
+     ],
+     "k": "label",
+     "text": "$900 MLRD QAYERGA BORADI"
+    },
+    {
+     "at": [
+      21,
+      "680"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "KAM/O'RTA DAROMADLI",
+       "value": 76
+      },
+      {
+       "label": "BOY DAVLATLAR",
+       "value": 24
+      }
+     ],
+     "x": 0.4,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    22,
+    "Ba'zi"
+   ],
+   "type": "map",
+   "bg": "map_central_asia",
+   "ev": [
+    {
+     "at": [
+      22,
+      "iqtisodning"
+     ],
+     "k": "tag",
+     "text": "IQTISODNING KATTA QISMI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    23,
+    "Jahon"
+   ],
+   "type": "scene",
+   "bg": "bg_tajik_village",
+   "ev": [
+    {
+     "at": [
+      23,
+      "Tojikistonda"
+     ],
+     "k": "flag",
+     "code": "tj"
+    },
+    {
+     "at": [
+      23,
+      "Tojikistonda"
+     ],
+     "k": "label",
+     "text": "TOJIKISTON · 2024"
+    },
+    {
+     "at": [
+      23,
+      "45"
+     ],
+     "k": "tag",
+     "text": "YIM'NING 45%",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    23,
+    "dunyodagi"
+   ],
+   "type": "map",
+   "bg": "map_central_asia",
+   "ev": [
+    {
+     "at": [
+      23,
+      "yuqori"
+     ],
+     "k": "stamp",
+     "text": "DUNYODA 1-O'RIN"
+    }
+   ]
+  },
+  {
+   "at": [
+    24,
+    "Ya'ni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      24,
+      "Ya'ni"
+     ],
+     "k": "label",
+     "text": "TOJIKISTON IQTISODI"
+    },
+    {
+     "at": [
+      24,
+      "yarmiga"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "O'TKAZMALAR",
+       "value": 45
+      },
+      {
+       "label": "QOLGANI",
+       "value": 55
+      }
+     ],
+     "x": 0.5,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    25,
+    "Qirg'izistonda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      25,
+      "Qirg'izistonda"
+     ],
+     "k": "label",
+     "text": "O'TKAZMALAR, YIM'GA NISBATAN"
+    },
+    {
+     "at": [
+      25,
+      "Qirg'izistonda"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "TOJIKISTON",
+       "value": 45
+      },
+      {
+       "label": "QIRG'IZISTON",
+       "value": 24,
+       "at": [
+        25,
+        "24"
+       ]
+      },
+      {
+       "label": "O'ZBEKISTON",
+       "value": 14,
+       "hl": true,
+       "at": [
+        25,
+        "14"
+       ]
+      }
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "at": [
+    26,
+    "Oddiy"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      26,
+      "Oddiy"
+     ],
+     "k": "mascot",
+     "pose": "p_banknotes",
+     "side": "right"
+    },
+    {
+     "at": [
+      26,
+      "100"
+     ],
+     "k": "tag",
+     "text": "100 SO'M — ISHLAB CHIQARAMIZ",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      26,
+      "14"
+     ],
+     "k": "tag",
+     "text": "+14 SO'M — CHET ELDAN",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    27,
+    "Shu"
+   ],
+   "type": "object",
+   "sfx": [
+    [
+     0,
+     "ding"
+    ]
+   ],
+   "ev": [
+    {
+     "at": [
+      27,
+      "Shu"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      27,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 3.4
+    }
+   ]
+  },
+  {
+   "at": [
+    29,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "2-QISM",
+   "title": "NEGA ODAMLAR KETADI?"
+  },
+  {
+   "at": [
+    30,
+    "Asosiy"
+   ],
+   "type": "scene",
+   "bg": "bg_airport_departure",
+   "ev": [
+    {
+     "at": [
+      30,
+      "farq"
+     ],
+     "k": "tag",
+     "text": "ASOSIY SABAB: MAOSH FARQI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    31,
+    "Rossiya"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      31,
+      "Rossiya"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      31,
+      "Rossiya"
+     ],
+     "k": "flag",
+     "code": "ru",
+     "x": 0.36,
+     "y": 0.25
+    },
+    {
+     "at": [
+      31,
+      "Koreya"
+     ],
+     "k": "flag",
+     "code": "kr",
+     "x": 0.36,
+     "y": 0.25
+    },
+    {
+     "at": [
+      31,
+      "Yevropada"
+     ],
+     "k": "flag",
+     "code": "eu",
+     "x": 0.36,
+     "y": 0.25
+    },
+    {
+     "at": [
+      31,
+      "xuddi"
+     ],
+     "k": "tag",
+     "text": "XUDDI SHU ISH",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    31,
+    "to'lanadigan"
+   ],
+   "type": "scene",
+   "bg": "bg_payslip",
+   "ev": [
+    {
+     "at": [
+      31,
+      "maosh"
+     ],
+     "k": "tag",
+     "text": "MAOSH"
+    },
+    {
+     "at": [
+      31,
+      "barobar"
+     ],
+     "k": "tag",
+     "text": "BIR NECHA BAROBAR KO'P",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    32,
+    "Bundan"
+   ],
+   "type": "scene",
+   "bg": "bg_youth_jobs",
+   "ev": [
+    {
+     "at": [
+      32,
+      "aholi"
+     ],
+     "k": "tag",
+     "text": "AHOLI TEZ O'SMOQDA"
+    },
+    {
+     "at": [
+      32,
+      "yuz"
+     ],
+     "k": "tag",
+     "text": "HAR YILI YUZ MINGLAB YOSHLAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    33,
+    "Ularning"
+   ],
+   "type": "scene",
+   "bg": "bg_youth_jobs",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      33,
+      "yetarli"
+     ],
+     "k": "stamp",
+     "text": "ISH O'RNI YETMAYDI"
+    }
+   ]
+  },
+  {
+   "at": [
+    34,
+    "Jahon"
+   ],
+   "type": "map",
+   "bg": "map_world",
+   "ev": [
+    {
+     "at": [
+      34,
+      "Jahon"
+     ],
+     "k": "label",
+     "text": "O'ZBEK MIGRANTLARI QAYERDA?"
+    },
+    {
+     "at": [
+      34,
+      "Jahon"
+     ],
+     "k": "pin",
+     "x": 0.645,
+     "y": 0.35
+    },
+    {
+     "at": [
+      34,
+      "57"
+     ],
+     "k": "arrow",
+     "from": [
+      0.645,
+      0.35
+     ],
+     "to": [
+      0.58,
+      0.25
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      34,
+      "57"
+     ],
+     "k": "tag",
+     "text": "ROSSIYA 57%",
+     "fg": "red"
+    },
+    {
+     "at": [
+      34,
+      "15"
+     ],
+     "k": "arrow",
+     "from": [
+      0.645,
+      0.35
+     ],
+     "to": [
+      0.658,
+      0.3
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      34,
+      "Qozog'istonda"
+     ],
+     "k": "tag",
+     "text": "QOZOG'ISTON 15%"
+    }
+   ]
+  },
+  {
+   "at": [
+    35,
+    "Ularning"
+   ],
+   "type": "scene",
+   "bg": "bg_construction_moscow",
+   "ev": [
+    {
+     "at": [
+      35,
+      "95"
+     ],
+     "k": "tag",
+     "text": "95%+ PAST MALAKALI ISH",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    36,
+    "Chet"
+   ],
+   "type": "chapter",
+   "num": "3-QISM",
+   "title": "PUL QANDAY KELADI?"
+  },
+  {
+   "at": [
+    37,
+    "2025-yilda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      37,
+      "2025-yilda"
+     ],
+     "k": "label",
+     "text": "2025 · O'TKAZMA KANALLARI"
+    },
+    {
+     "at": [
+      37,
+      "52"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "O'TKAZMA TIZIMLARI",
+       "value": 52
+      },
+      {
+       "label": "BANK KARTALARI",
+       "value": 46
+      },
+      {
+       "label": "BOSHQA",
+       "value": 2
+      }
+     ],
+     "x": 0.4,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    37,
+    "kartalariga"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_card",
+   "ev": [
+    {
+     "at": [
+      37,
+      "kartalariga"
+     ],
+     "k": "tag",
+     "text": "46% — TO'G'RIDAN-TO'G'RI KARTAGA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    38,
+    "Markaziy"
+   ],
+   "type": "number",
+   "prop": "prop_dollar",
+   "value": "$2 000–4 000",
+   "sub": "1 OILAGA · 1 YILDA",
+   "show": [
+    38,
+    "2"
+   ]
+  },
+  {
+   "at": [
+    39,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_house_building",
+   "ev": [
+    {
+     "at": [
+      39,
+      "uy"
+     ],
+     "k": "tag",
+     "text": "UY QURISH"
+    },
+    {
+     "at": [
+      39,
+      "to'y"
+     ],
+     "k": "tag",
+     "text": "TO'Y"
+    },
+    {
+     "at": [
+      39,
+      "o'qish"
+     ],
+     "k": "tag",
+     "text": "O'QISH"
+    },
+    {
+     "at": [
+      39,
+      "davolanish"
+     ],
+     "k": "tag",
+     "text": "DAVOLANISH"
+    },
+    {
+     "at": [
+      39,
+      "kundalik"
+     ],
+     "k": "tag",
+     "text": "KUNDALIK XARAJAT",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    39,
+    "to'y"
+   ],
+   "type": "scene",
+   "bg": "bg_uzbek_wedding"
+  },
+  {
+   "at": [
+    40,
+    "Endi"
+   ],
+   "type": "chapter",
+   "num": "4-QISM",
+   "title": "BU PUL NIMANI O'ZGARTIRADI?"
+  },
+  {
+   "at": [
+    41,
+    "Jahon"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      41,
+      "Jahon"
+     ],
+     "k": "mascot",
+     "pose": "p_empty_wallet",
+     "side": "right"
+    },
+    {
+     "at": [
+      41,
+      "Jahon"
+     ],
+     "k": "label",
+     "text": "O'ZBEKISTONDA KAMBAG'ALLIK"
+    },
+    {
+     "at": [
+      41,
+      "9,6"
+     ],
+     "k": "bigtext",
+     "text": "9,6%",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    42,
+    "Agar"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      42,
+      "Agar"
+     ],
+     "k": "label",
+     "text": "KAMBAG'ALLIK DARAJASI"
+    },
+    {
+     "at": [
+      42,
+      "Agar"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "HOZIR",
+       "value": 9.6,
+       "hl": true
+      },
+      {
+       "label": "O'TKAZMALARSIZ",
+       "value": 16.8,
+       "text": "16,8%",
+       "color": "red",
+       "at": [
+        42,
+        "16,8"
+       ]
+      }
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "at": [
+    43,
+    "Ya'ni"
+   ],
+   "type": "scene",
+   "bg": "bg_family_home",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      43,
+      "ikki"
+     ],
+     "k": "stamp",
+     "text": "×2 KAMBAG'AL OILA"
+    }
+   ]
+  },
+  {
+   "at": [
+    44,
+    "O'tkazmalar"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_exchange",
+   "ev": [
+    {
+     "at": [
+      44,
+      "oilalar"
+     ],
+     "k": "tag",
+     "text": "OILALAR ✓"
+    },
+    {
+     "at": [
+      44,
+      "so'm"
+     ],
+     "k": "tag",
+     "text": "SO'M HAM ✓",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    45,
+    "Migrantlar"
+   ],
+   "type": "object",
+   "props": [
+    {
+     "img": "prop_currencies",
+     "x": 0.3,
+     "y": 0.5,
+     "h": 0.5,
+     "at": [
+      45,
+      "Migrantlar"
+     ]
+    }
+   ],
+   "ev": [
+    {
+     "at": [
+      45,
+      "dollar"
+     ],
+     "k": "tag",
+     "text": "$ · ₽",
+     "x": 0.68,
+     "y": 0.38
+    },
+    {
+     "at": [
+      45,
+      "so'mga"
+     ],
+     "k": "tag",
+     "text": "→ SO'MGA ALMASHTIRILADI",
+     "x": 0.68,
+     "y": 0.54,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    46,
+    "2025-yilda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      46,
+      "2025-yilda"
+     ],
+     "k": "label",
+     "text": "2025 · AHOLI VA BANKLAR, MLRD $"
+    },
+    {
+     "at": [
+      46,
+      "sotgan"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "SOTGAN",
+       "value": 21.6,
+       "text": "21,6",
+       "hl": true
+      },
+      {
+       "label": "SOTIB OLGAN",
+       "value": 12.0,
+       "at": [
+        46,
+        "12"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": [
+    47,
+    "Ya'ni"
+   ],
+   "type": "number",
+   "prop": "prop_dollar",
+   "value": "+$9,7 MLRD",
+   "sub": "BANKLARGA ORTIQCHA VALYUTA",
+   "show": [
+    47,
+    "700"
+   ]
+  },
+  {
+   "at": [
+    48,
+    "Bunday"
+   ],
+   "type": "scene",
+   "bg": "bg_central_bank",
+   "ev": [
+    {
+     "at": [
+      48,
+      "barqaror"
+     ],
+     "k": "tag",
+     "text": "SO'M KURSI BARQAROR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    49,
+    "Lekin"
+   ],
+   "type": "chapter",
+   "num": "5-QISM",
+   "title": "BITTA ZAIF JOY"
+  },
+  {
+   "at": [
+    50,
+    "2025-yilning"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      50,
+      "Rossiyadan"
+     ],
+     "k": "flag",
+     "code": "ru"
+    },
+    {
+     "at": [
+      50,
+      "2025-yilning"
+     ],
+     "k": "label",
+     "text": "2025 · 10 OY · O'TKAZMALAR"
+    },
+    {
+     "at": [
+      50,
+      "78"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "ROSSIYA",
+       "value": 78
+      },
+      {
+       "label": "BOSHQA DAVLATLAR",
+       "value": 22
+      }
+     ],
+     "x": 0.5,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    51,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_receive_money",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      51,
+      "Rossiyadagi"
+     ],
+     "k": "tag",
+     "text": "ROSSIYADAGI O'ZGARISH"
+    },
+    {
+     "at": [
+      51,
+      "hamyoniga"
+     ],
+     "k": "tag",
+     "text": "→ OILA HAMYONI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    52,
+    "Masalan"
+   ],
+   "type": "scene",
+   "bg": "bg_rouble_dollar",
+   "ev": [
+    {
+     "at": [
+      52,
+      "rubl"
+     ],
+     "k": "tag",
+     "text": "RUBL ↓"
+    },
+    {
+     "at": [
+      52,
+      "kamroq"
+     ],
+     "k": "tag",
+     "text": "UYGA KAMROQ $",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    53,
+    "2026-yil"
+   ],
+   "type": "scene",
+   "bg": "bg_migration_center",
+   "ev": [
+    {
+     "at": [
+      53,
+      "2026-yil"
+     ],
+     "k": "label",
+     "text": "ROSSIYA · 2026"
+    },
+    {
+     "at": [
+      53,
+      "qattiqlashdi"
+     ],
+     "k": "stamp",
+     "text": "QOIDALAR QATTIQLASHDI"
+    }
+   ]
+  },
+  {
+   "at": [
+    54,
+    "Moskvada"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      54,
+      "Moskvada"
+     ],
+     "k": "label",
+     "text": "MOSKVA · PATENT, OYIGA"
+    },
+    {
+     "at": [
+      54,
+      "8"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "2025",
+       "value": 8900
+      },
+      {
+       "label": "2026",
+       "value": 10000,
+       "color": "red",
+       "at": [
+        54,
+        "10"
+       ]
+      }
+     ],
+     "suffix": " ₽"
+    }
+   ]
+  },
+  {
+   "at": [
+    55,
+    "Qurilishda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      55,
+      "Qurilishda"
+     ],
+     "k": "label",
+     "text": "QURILISH · CHET ELLIK ISHCHILAR CHEGARASI"
+    },
+    {
+     "at": [
+      55,
+      "Qurilishda"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "OLDIN",
+       "value": 80
+      },
+      {
+       "label": "ENDI",
+       "value": 50,
+       "color": "red",
+       "at": [
+        55,
+        "50"
+       ]
+      }
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "at": [
+    55,
+    "qishloq"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      55,
+      "qishloq"
+     ],
+     "k": "label",
+     "text": "QISHLOQ XO'JALIGI · CHEGARA"
+    },
+    {
+     "at": [
+      55,
+      "qishloq"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "OLDIN",
+       "value": 50
+      },
+      {
+       "label": "ENDI",
+       "value": 40,
+       "color": "red",
+       "at": [
+        55,
+        "40"
+       ]
+      }
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "at": [
+    56,
+    "Moskvadan"
+   ],
+   "type": "scene",
+   "bg": "bg_taxi_night",
+   "ev": [
+    {
+     "at": [
+      56,
+      "spirtli"
+     ],
+     "k": "tag",
+     "text": "SPIRTLI ICHIMLIK VA TAMAKI SOTISH",
+     "fg": "red"
+    },
+    {
+     "at": [
+      56,
+      "taqiqlandi"
+     ],
+     "k": "stamp",
+     "text": "TAQIQ"
+    }
+   ]
+  },
+  {
+   "at": [
+    57,
+    "Davlat"
+   ],
+   "type": "scene",
+   "bg": "bg_clinic_reception",
+   "ev": [
+    {
+     "at": [
+      57,
+      "sug'urtasidan"
+     ],
+     "k": "tag",
+     "text": "DAVLAT TIBBIY SUG'URTASI"
+    },
+    {
+     "at": [
+      57,
+      "besh"
+     ],
+     "k": "tag",
+     "text": "3 YIL → 5 YIL",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    58,
+    "Natijada"
+   ],
+   "type": "scene",
+   "bg": "bg_train_migrants",
+   "ev": [
+    {
+     "at": [
+      58,
+      "Natijada"
+     ],
+     "k": "label",
+     "text": "2026 · 1-YARIM YIL"
+    },
+    {
+     "at": [
+      58,
+      "13"
+     ],
+     "k": "tag",
+     "text": "-13%+",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    58,
+    "million"
+   ],
+   "type": "scene",
+   "bg": "bg_airport_departure",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      58,
+      "million"
+     ],
+     "k": "tag",
+     "text": "1,18 MLN KISHI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    59,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_far",
+   "ev": [
+    {
+     "at": [
+      59,
+      "Toshkent"
+     ],
+     "k": "tag",
+     "text": "≈ TOSHKENT AHOLISINING 1/3 QISMI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    60,
+    "Rossiyadan"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      60,
+      "Rossiyadan"
+     ],
+     "k": "label",
+     "text": "ROSSIYA ULUSHI · 2026, 1-CHORAK"
+    },
+    {
+     "at": [
+      60,
+      "77,6"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "OLDIN",
+       "value": 77.6,
+       "text": "77,6%"
+      },
+      {
+       "label": "ENDI",
+       "value": 72.4,
+       "text": "72,4%",
+       "color": "red",
+       "at": [
+        60,
+        "72,4"
+       ]
+      }
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "at": [
+    61,
+    "Rossiyaga"
+   ],
+   "type": "chapter",
+   "num": "6-QISM",
+   "title": "YANGI YO'NALISHLAR"
+  },
+  {
+   "at": [
+    62,
+    "Javob"
+   ],
+   "type": "map",
+   "bg": "map_world",
+   "ev": [
+    {
+     "at": [
+      62,
+      "Javob"
+     ],
+     "k": "pin",
+     "x": 0.645,
+     "y": 0.35
+    },
+    {
+     "at": [
+      62,
+      "xaritasi"
+     ],
+     "k": "arrow",
+     "from": [
+      0.645,
+      0.35
+     ],
+     "to": [
+      0.479,
+      0.265
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      62,
+      "xaritasi"
+     ],
+     "k": "arrow",
+     "from": [
+      0.645,
+      0.35
+     ],
+     "to": [
+      0.82,
+      0.38
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      62,
+      "o'zgarmoqda"
+     ],
+     "k": "arrow",
+     "from": [
+      0.645,
+      0.35
+     ],
+     "to": [
+      0.575,
+      0.364
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      62,
+      "o'zgarmoqda"
+     ],
+     "k": "arrow",
+     "from": [
+      0.645,
+      0.35
+     ],
+     "to": [
+      0.22,
+      0.37
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      62,
+      "xaritasi"
+     ],
+     "k": "tag",
+     "text": "MIGRATSIYA XARITASI O'ZGARMOQDA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    63,
+    "2025-yilda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      63,
+      "2025-yilda"
+     ],
+     "k": "label",
+     "text": "2025 · O'TKAZMALAR O'SISHI"
+    },
+    {
+     "at": [
+      63,
+      "Britaniyadan"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "BRITANIYA",
+       "value": 39,
+       "hl": true,
+       "at": [
+        63,
+        "39"
+       ]
+      },
+      {
+       "label": "YEVROPA ITTIFOQI",
+       "value": 37,
+       "at": [
+        63,
+        "37"
+       ]
+      }
+     ],
+     "prefix": "+",
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "at": [
+    63,
+    "AQSh"
+   ],
+   "type": "map",
+   "bg": "map_world",
+   "ev": [
+    {
+     "at": [
+      63,
+      "AQSh"
+     ],
+     "k": "pin",
+     "x": 0.645,
+     "y": 0.35
+    },
+    {
+     "at": [
+      63,
+      "AQSh"
+     ],
+     "k": "arrow",
+     "from": [
+      0.22,
+      0.37
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      63,
+      "Koreyadan"
+     ],
+     "k": "arrow",
+     "from": [
+      0.82,
+      0.38
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      63,
+      "15"
+     ],
+     "k": "tag",
+     "text": "AQSH VA KOREYA: +15%",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    64,
+    "2026-yilning"
+   ],
+   "type": "scene",
+   "bg": "bg_uk_farm",
+   "ev": [
+    {
+     "at": [
+      64,
+      "Britaniyadan"
+     ],
+     "k": "flag",
+     "code": "gb"
+    },
+    {
+     "at": [
+      64,
+      "2026-yilning"
+     ],
+     "k": "label",
+     "text": "2026 · 1-YARIM YIL"
+    },
+    {
+     "at": [
+      64,
+      "62"
+     ],
+     "k": "stamp",
+     "text": "+62%"
+    }
+   ]
+  },
+  {
+   "at": [
+    65,
+    "1-iyul"
+   ],
+   "type": "scene",
+   "bg": "bg_korea_factory",
+   "ev": [
+    {
+     "at": [
+      65,
+      "Koreyada"
+     ],
+     "k": "flag",
+     "code": "kr"
+    },
+    {
+     "at": [
+      65,
+      "102"
+     ],
+     "k": "tag",
+     "text": "JANUBIY KOREYA: 102 200",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    65,
+    "Turkiyada"
+   ],
+   "type": "scene",
+   "bg": "bg_istanbul_work",
+   "ev": [
+    {
+     "at": [
+      65,
+      "Turkiyada"
+     ],
+     "k": "flag",
+     "code": "tr"
+    },
+    {
+     "at": [
+      65,
+      "70"
+     ],
+     "k": "tag",
+     "text": "TURKIYA: ≈ 70 000",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    66,
+    "Bu"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      66,
+      "Bu"
+     ],
+     "k": "mascot",
+     "pose": "p_globe",
+     "side": "right"
+    },
+    {
+     "at": [
+      66,
+      "maosh"
+     ],
+     "k": "tag",
+     "text": "MAOSH YUQORIROQ ✓",
+     "x": 0.36,
+     "y": 0.32
+    },
+    {
+     "at": [
+      66,
+      "til"
+     ],
+     "k": "tag",
+     "text": "TIL",
+     "x": 0.36,
+     "y": 0.46
+    },
+    {
+     "at": [
+      66,
+      "malaka"
+     ],
+     "k": "tag",
+     "text": "MALAKA",
+     "x": 0.36,
+     "y": 0.58
+    },
+    {
+     "at": [
+      66,
+      "viza"
+     ],
+     "k": "tag",
+     "text": "VIZA KERAK",
+     "x": 0.36,
+     "y": 0.7,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    67,
+    "Bu"
+   ],
+   "type": "chapter",
+   "num": "7-QISM",
+   "title": "O'SISH SEKINLASHMOQDA"
+  },
+  {
+   "at": [
+    68,
+    "Hozircha"
+   ],
+   "type": "scene",
+   "bg": "bg_send_money",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      68,
+      "o'sishda"
+     ],
+     "k": "tag",
+     "text": "HOZIRCHA O'SISHDA ↑"
+    }
+   ]
+  },
+  {
+   "at": [
+    69,
+    "2026-yilning"
+   ],
+   "type": "number",
+   "prop": "prop_dollar",
+   "value": "$15,16 MLRD",
+   "sub": "2026 · 9 OY · +8,9%",
+   "show": [
+    69,
+    "160"
+   ]
+  },
+  {
+   "at": [
+    69,
+    "bir"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      69,
+      "bir"
+     ],
+     "k": "mascot",
+     "pose": "p_calculator",
+     "side": "right"
+    },
+    {
+     "at": [
+      69,
+      "8,9"
+     ],
+     "k": "tag",
+     "text": "+8,9% / 1 YIL",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    70,
+    "Lekin"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      70,
+      "Lekin"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      70,
+      "sekinlashdi"
+     ],
+     "k": "tag",
+     "text": "LEKIN O'SISH SEKINLASHDI",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    71,
+    "Birinchi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      71,
+      "Birinchi"
+     ],
+     "k": "label",
+     "text": "O'TKAZMALAR O'SISHI, 2026"
+    },
+    {
+     "at": [
+      71,
+      "Birinchi"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "1-YARIM YIL",
+       "value": 13
+      },
+      {
+       "label": "3-CHORAK",
+       "value": 2.9,
+       "color": "red",
+       "at": [
+        71,
+        "2,9"
+       ]
+      }
+     ],
+     "prefix": "+",
+     "suffix": "%"
+    },
+    {
+     "at": [
+      71,
+      "2,9"
+     ],
+     "k": "stamp",
+     "text": "SEKINLASHDI",
+     "x": 0.84,
+     "y": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    72,
+    "Iqtisodchilar"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_scale",
+   "ev": [
+    {
+     "at": [
+      72,
+      "Iqtisodchilar"
+     ],
+     "k": "label",
+     "text": "IQTISODCHILAR"
+    },
+    {
+     "at": [
+      72,
+      "ikki"
+     ],
+     "k": "tag",
+     "text": "IKKI XIL FIKR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    73,
+    "Bir"
+   ],
+   "type": "scene",
+   "bg": "bg_family_home",
+   "ev": [
+    {
+     "at": [
+      73,
+      "kambag'allikdan"
+     ],
+     "k": "tag",
+     "text": "1-FIKR: KAMBAG'ALLIKDAN SAQLAYDI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    73,
+    "so'mni"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_exchange",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      73,
+      "so'mni"
+     ],
+     "k": "tag",
+     "text": "SO'MNI QO'LLAYDI"
+    },
+    {
+     "at": [
+      73,
+      "yengillashtiradi"
+     ],
+     "k": "tag",
+     "text": "ISH MUAMMOSINI YENGILLASHTIRADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    74,
+    "Ikkinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_airport_departure",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      74,
+      "kuchli"
+     ],
+     "k": "tag",
+     "text": "2-FIKR: ENG KUCHLI YOSH ISHCHILAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    74,
+    "davlat"
+   ],
+   "type": "scene",
+   "bg": "bg_construction_moscow",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      74,
+      "davlat"
+     ],
+     "k": "tag",
+     "text": "BOSHQA DAVLATNI QURMOQDA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    75,
+    "Oilalar"
+   ],
+   "type": "scene",
+   "bg": "bg_family_apart",
+   "ev": [
+    {
+     "at": [
+      75,
+      "yillab"
+     ],
+     "k": "tag",
+     "text": "YILLAB AJRALIB"
+    },
+    {
+     "at": [
+      75,
+      "bolalar"
+     ],
+     "k": "tag",
+     "text": "OTA-ONASIZ ULG'AYISH",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    76,
+    "Ularning"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      76,
+      "Ularning"
+     ],
+     "k": "mascot",
+     "pose": "p_receipt",
+     "side": "right"
+    },
+    {
+     "at": [
+      76,
+      "biznesga"
+     ],
+     "k": "tag",
+     "text": "YANGI BIZNES ✗",
+     "x": 0.36,
+     "y": 0.42
+    },
+    {
+     "at": [
+      76,
+      "kundalik"
+     ],
+     "k": "tag",
+     "text": "KUNDALIK XARAJAT ✓",
+     "x": 0.36,
+     "y": 0.57,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    77,
+    "Jahon"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      77,
+      "Jahon"
+     ],
+     "k": "mascot",
+     "pose": "p_globe",
+     "side": "right"
+    },
+    {
+     "at": [
+      77,
+      "Jahon"
+     ],
+     "k": "label",
+     "text": "JAHON BANKI"
+    },
+    {
+     "at": [
+      77,
+      "uchinchi"
+     ],
+     "k": "tag",
+     "text": "3-YO'L",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    77,
+    "yurtdoshlarni"
+   ],
+   "type": "scene",
+   "bg": "bg_returnee_workshop",
+   "ev": [
+    {
+     "at": [
+      77,
+      "qaytarish"
+     ],
+     "k": "tag",
+     "text": "TAJRIBA + PUL → UYGA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    78,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "BIZ UCHUN",
+   "title": "NIMA UCHUN MUHIM?"
+  },
+  {
+   "at": [
+    79,
+    "Birinchidan"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      79,
+      "Birinchidan"
+     ],
+     "k": "mascot",
+     "pose": "p_empty_wallet",
+     "side": "right"
+    },
+    {
+     "at": [
+      79,
+      "oilangizda"
+     ],
+     "k": "tag",
+     "text": "1. OILA DAROMADI",
+     "x": 0.36,
+     "y": 0.38,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    79,
+    "qonunlari"
+   ],
+   "type": "scene",
+   "bg": "bg_rouble_dollar",
+   "ev": [
+    {
+     "at": [
+      79,
+      "qonunlari"
+     ],
+     "k": "tag",
+     "text": "BOSHQA DAVLAT QONUNI"
+    },
+    {
+     "at": [
+      79,
+      "kursiga"
+     ],
+     "k": "tag",
+     "text": "VA KURSIGA BOG'LIQ",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    80,
+    "Ikkinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_exchange",
+   "ev": [
+    {
+     "at": [
+      80,
+      "kursiga"
+     ],
+     "k": "tag",
+     "text": "2. SO'M KURSI",
+     "fg": "red"
+    },
+    {
+     "at": [
+      80,
+      "kamroq"
+     ],
+     "k": "tag",
+     "text": "O'TKAZMA ↓ = DOLLAR ↓"
+    }
+   ]
+  },
+  {
+   "at": [
+    81,
+    "Uchinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_youth_jobs",
+   "ev": [
+    {
+     "at": [
+      81,
+      "yaxshi"
+     ],
+     "k": "tag",
+     "text": "3. YAXSHI ISH O'RNI ↑",
+     "fg": "red"
+    },
+    {
+     "at": [
+      81,
+      "kam"
+     ],
+     "k": "tag",
+     "text": "KETISH ↓"
+    }
+   ]
+  },
+  {
+   "at": [
+    82,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "JAVOB",
+   "title2": "PUL O'TKAZMALARI QANCHALIK MUHIM?"
+  },
+  {
+   "at": [
+    83,
+    "Juda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      83,
+      "Juda"
+     ],
+     "k": "label",
+     "text": "VALYUTA MANBALARI, MLRD $"
+    },
+    {
+     "at": [
+      83,
+      "oltin"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "O'TKAZMALAR",
+       "value": 18.9,
+       "text": "18,9",
+       "hl": true
+      },
+      {
+       "label": "OLTIN EKSPORTI",
+       "value": 9.9
+      }
+     ]
+    },
+    {
+     "at": [
+      83,
+      "asosiy"
+     ],
+     "k": "stamp",
+     "text": "JUDA MUHIM",
+     "x": 0.84,
+     "y": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    84,
+    "Agar"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      84,
+      "Agar"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      84,
+      "oilalar"
+     ],
+     "k": "tag",
+     "text": "1. OILALAR",
+     "x": 0.36,
+     "y": 0.42
+    },
+    {
+     "at": [
+      84,
+      "kursi"
+     ],
+     "k": "tag",
+     "text": "2. SO'M KURSI",
+     "x": 0.36,
+     "y": 0.57,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    85,
+    "Shuning"
+   ],
+   "type": "map",
+   "bg": "map_world",
+   "ev": [
+    {
+     "at": [
+      85,
+      "Shuning"
+     ],
+     "k": "pin",
+     "x": 0.645,
+     "y": 0.35
+    },
+    {
+     "at": [
+      85,
+      "bog'liqlikni"
+     ],
+     "k": "arrow",
+     "from": [
+      0.58,
+      0.25
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      85,
+      "kamaytirish"
+     ],
+     "k": "arrow",
+     "from": [
+      0.479,
+      0.265
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      85,
+      "kamaytirish"
+     ],
+     "k": "arrow",
+     "from": [
+      0.82,
+      0.38
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      85,
+      "kamaytirish"
+     ],
+     "k": "arrow",
+     "from": [
+      0.575,
+      0.364
+     ],
+     "to": [
+      0.645,
+      0.35
+     ],
+     "straight": false
+    },
+    {
+     "at": [
+      85,
+      "bog'liqlikni"
+     ],
+     "k": "tag",
+     "text": "BITTA DAVLATGA BOG'LIQLIK ↓",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    85,
+    "uyda"
+   ],
+   "type": "scene",
+   "bg": "bg_youth_jobs",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      85,
+      "yaxshi"
+     ],
+     "k": "tag",
+     "text": "UYDA YAXSHI ISH ↑",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    86,
+    "Pul"
+   ],
+   "type": "title",
+   "title": "PUL O'TKAZMALARI HAQIDA MEN HAM BILMAS EDIM",
+   "title2": "ENDI ESA HAMMAMIZ BILAMIZ"
+  },
+  {
+   "at": [
+    88,
+    "Ana"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      88,
+      "Ana"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      88,
+      "foyda"
+     ],
+     "k": "tag",
+     "text": "FOYDAMI...",
+     "x": 0.36,
+     "y": 0.38
+    },
+    {
+     "at": [
+      88,
+      "keltiradimi"
+     ],
+     "k": "tag",
+     "text": "...YOKI ZARARMI?",
+     "x": 0.36,
+     "y": 0.55,
+     "fg": "red"
+    },
+    {
+     "at": [
+      88,
+      "sizningcha"
+     ],
+     "k": "like",
+     "x": 0.82,
+     "y": 0.2
+    }
+   ]
+  },
+  {
+   "at": [
+    89,
+    "Fikringizni"
+   ],
+   "type": "scene",
+   "bg": "s_office",
+   "vfocus": 0.3,
+   "ev": [
+    {
+     "at": [
+      89,
+      "izohlarda"
+     ],
+     "k": "tag",
+     "text": "IZOHDA YOZING",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    90,
+    "Keyingi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      90,
+      "Keyingi"
+     ],
+     "k": "mascot",
+     "pose": "p_banknotes",
+     "side": "right"
+    },
+    {
+     "at": [
+      90,
+      "banklar"
+     ],
+     "k": "tag",
+     "text": "KEYINGI QISM:",
+     "x": 0.36,
+     "y": 0.42
+    },
+    {
+     "at": [
+      90,
+      "yaratishini"
+     ],
+     "k": "tag",
+     "text": "BANKLAR PULNI QANDAY YARATADI?",
+     "x": 0.36,
+     "y": 0.57,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    91,
+    "O'tkazib"
+   ],
+   "type": "end",
+   "pose": 1,
+   "ev": [
+    {
+     "at": [
+      91,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.47,
+     "y": 0.35,
+     "dur": 3.4
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "name": "hook",
+   "from": [
+    0,
+    "Har"
+   ],
+   "to": [
+    9,
+    "Va"
+   ],
+   "hook": ""
+  },
+  {
+   "name": "tajik",
+   "from": [
+    22,
+    "Ba'zi"
+   ],
+   "to": [
+    26,
+    "Oddiy"
+   ],
+   "hook": "IQTISODNING YARMI CHET ELDAN"
+  },
+  {
+   "name": "why",
+   "from": [
+    29,
+    "Xo'sh"
+   ],
+   "to": [
+    35,
+    "Ularning"
+   ],
+   "hook": "NEGA YOSHLAR CHET ELGA KETADI?"
+  },
+  {
+   "name": "som",
+   "from": [
+    41,
+    "Jahon"
+   ],
+   "to": [
+    48,
+    "Bunday"
+   ],
+   "hook": "O'TKAZMALARSIZ NIMA BO'LARDI?"
+  },
+  {
+   "name": "russia",
+   "from": [
+    53,
+    "2026-yil"
+   ],
+   "to": [
+    59,
+    "Bu"
+   ],
+   "hook": "ROSSIYADA YANGI QOIDALAR"
+  },
+  {
+   "name": "newmap",
+   "from": [
+    61,
+    "Rossiyaga"
+   ],
+   "to": [
+    66,
+    "Bu"
+   ],
+   "hook": "MIGRANTLAR ENDI QAYERGA KETMOQDA?"
+  },
+  {
+   "name": "debate",
+   "from": [
+    72,
+    "Iqtisodchilar"
+   ],
+   "to": [
+    77,
+    "Jahon"
+   ],
+   "hook": "FOYDAMI YOKI ZARARMI?"
+  }
+ ],
+ "end_hold": 9,
+ "pauses": {
+  "27": 1.2,
+  "28": 1.1
+ },
+ "end_slots": 2,
+ "end_next": "BANKLAR VA PUL",
+ "series_label": "7-QISM: PUL O'TKAZMALARI",
+ "partners": "Hamkorlarimiz: californiauzbek.com va bysmillah.com loyihalari.",
+ "partner_logos": [
+  {
+   "img": "assets/partners/californiauzbek.png",
+   "anim": "assets/partners/californiauzbek_anim.webm",
+   "site": "californiauzbek.com"
+  },
+  {
+   "img": "assets/partners/bysmillah.png",
+   "anim": "assets/partners/bysmillah_anim.mp4",
+   "loop": true,
+   "site": "bysmillah.com",
+   "round": true
+  }
+ ],
+ "handle": "@bilmasboy",
+ "socials": [
+  [
+   "youtube",
+   "@bilmasboy"
+  ],
+  [
+   "instagram",
+   "@bilmas.boy"
+  ],
+  [
+   "tiktok",
+   "@bilmas.boy"
+  ],
+  [
+   "facebook",
+   "@bilmas.boy"
+  ],
+  [
+   "telegram",
+   "@bilmas_boy"
+  ]
+ ]
+}

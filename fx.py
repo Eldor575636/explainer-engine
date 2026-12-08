@@ -187,6 +187,7 @@ class Bars:
             if not self.e.get("novalue"):
                 v = it["value"] * p
                 vs = self.prefix + ((f"{v:,.0f}" if theme.EN else f"{v:,.0f}".replace(",", " ")) if it["value"] >= 10 or p < 1 else (f"{v:g}" if theme.EN else f"{v:g}".replace(".", ","))) + self.suffix       # Uzbek: 5 590, 9,8% / English: 5,590, 9.8%
+                if it.get("text") and p >= 1: vs = it["text"]                                 # exact final label (e.g. 16,8%) when the rounded value would mislead
                 paste(c, text_rgba(vs, self.fonts["anton"], 64, col if col != GREY else NAVY), cx, base - hh - 46, 1.0, appear)
             paste(c, self.labels[k], cx, base + 40, 1.0, min(1, p * 3))
 
