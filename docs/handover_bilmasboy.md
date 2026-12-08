@@ -32,4 +32,6 @@ Read CLAUDE.md first; this file is only the current status and next steps.
   clips.md = 7 Shorts). E09 National Debt (release Jan 1): projects/ep09-national-debt/ (101 sentences ~7.5k chars).
   Both on the Mac: AI Bilmas Boy/Season 1/E0X <name>/1 Script and 00 Shared/Masters/E0X <name>/1 Master script.
 - Both follow the new Viral clip rules (docs/master-episode.md): 7 standalone clips per script, cut list ready for make_beats.
-- E09 teases E10 = Bitcoin ("real money or not?"); change the last-but-one line if the owner picks another topic.
+- E10 Bitcoin (Jan 8, 94 sentences ~6.7k chars) and E11 Housing (Jan 15, 87 sentences ~6.2k chars) written the same day;
+  E11 teases E12 = Taxes ("how much tax do we really pay?"). Each teaser line is the last-but-one sentence: change it if the owner picks another topic.
+  E11 is the shortest (~9-10 min); add a section (e.g. rent vs buy) if the owner wants 12 min.
