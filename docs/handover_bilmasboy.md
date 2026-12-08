@@ -26,3 +26,10 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - Engine: fx.py bars accept item "text" (exact final label, e.g. "16,8%") because values >=10 are rounded.
 - Next: owner approves script -> voice (6 parts, gen count 1) -> check_voice -> transcribe -> render -> 7 Shorts + covers,
   3 thumbnails A/B/C with topic mascot poses, quiz, upload texts, scheduling.
+
+## Next scripts (written 2026-12-07, owner review pending)
+- E08 Bank Money (release Dec 25): projects/ep08-bank-money/ (master.md, sources.md, uz/script.txt 108 sentences ~8.1k chars,
+  clips.md = 7 Shorts). E09 National Debt (release Jan 1): projects/ep09-national-debt/ (101 sentences ~7.5k chars).
+  Both on the Mac: AI Bilmas Boy/Season 1/E0X <name>/1 Script and 00 Shared/Masters/E0X <name>/1 Master script.
+- Both follow the new Viral clip rules (docs/master-episode.md): 7 standalone clips per script, cut list ready for make_beats.
+- E09 teases E10 = Bitcoin ("real money or not?"); change the last-but-one line if the owner picks another topic.
