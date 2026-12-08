@@ -86,3 +86,24 @@ Edit
 - Not annoying: one like pill, subscribe animation only at the two spoken asks, no SFX more often than ~every 8 s,
   no fake urgency, music ducked well under the voice.
 - Shorts are cut from the payoffs (each open loop's answer is a ready Short).
+
+## Viral clip rules (owner, 2026-12-07: "make viral reels inside the script ... short catchy controversial engaging shorts")
+
+Every master is written with its Shorts already inside it. The long video stays one flowing story; the clips are
+sections of it that also work alone.
+
+- 7 clip moments per script, marked in master.md as `[CLIP n | working title | hook line]` at the sentence where the clip
+  starts and `[/CLIP n]` where it ends. 25-55 s each (about 4-8 Uzbek sentences), no overlaps, none containing the
+  subscribe ask or a chapter title.
+- The first sentence of a clip is a standalone hook (<= 12 words) that makes sense with zero context: a claim that
+  sounds wrong, a shocking number, or a direct question ("Your loan was not anyone's savings."). No "this", "as we saw",
+  "u", "bu" pointing back to earlier sentences in a clip's first two lines.
+- Mix per episode: at least 2 myth-vs-fact clips, 1 shocking-number comparison, 1 real story (a person, a bank, a
+  country, a date), 1 two-camp debate clip, 1 local (Uzbek) or US/UK clip in the LOCAL block.
+- Each clip ends on a punchline or a question that splits viewers into two camps, so the comments argue with each
+  other, not with us. The debate clip states both camps in one sentence each.
+- Controversial = a real debate between ideas, systems or experts, stated fairly with a source. Never: attacks on
+  living Uzbek or Russian leaders, religion, ethnic groups, conspiracy framing, invented numbers, or advice
+  ("explain, never advise").
+- The hook line becomes the Short's hook banner and cover label; the clip list becomes the `shorts` list in make_beats.py.
+- The long-form hook itself is clip 1, and every open loop named in the hook is paid off by one of the clips.

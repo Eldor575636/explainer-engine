@@ -75,6 +75,8 @@ See `README.md` for commands.
 - Owner (2026-11-17, E06): pack every episode with as many concrete facts and comparisons as possible (per person, per day,
   vs a famous building/country/company, then vs now) and link sections with a bridging question or line, never a cold jump.
   The mid-video subscribe ask goes right after the first content section, between paragraphs, never inside one.
+- Owner (2026-12-07): every script carries 7 built-in viral clips (standalone hook line, one surprising fact, a two-camp
+  ending; controversial ideas, never people/religion attacks). Rules + markup: `docs/master-episode.md` (Viral clip rules).
 - Every historical detail must be correct in the script **and in the image prompts**
   (e.g. Athenians voted by raised hands and pottery shards, not paper ballots).
 - Political red lines: global history and ideas are safe. Avoid mocking or attacking current

@@ -1,0 +1,132 @@
+## Hook
+Telefoningizdagi bank kartasiga qarang.
+U yerdagi pulning katta qismi hech qachon qog'oz pul sifatida chop etilmagan.
+O'zbekistonda har 100 so'mning atigi 17 so'mi naqd pul ko'rinishida.
+Qolgan 83 so'm faqat bank hisoblaridagi raqamlardan iborat.
+Buyuk Britaniyada esa har 100 funtning atigi 3 funti banknota va tanga ko'rinishida.
+Xo'sh, qolgan pulni kim yaratgan?
+Javob ko'pchilikni hayron qoldiradi: uni oddiy tijorat banklari yaratadi.
+Bugun bir professor bank pulni qanday yaratishini isbotlash uchun 200 ming yevro qarz olganini ko'rasiz.
+Shuningdek, Shveytsariya xalqidan banklarga pul yaratishni taqiqlash haqida so'ralganda ular nima deb javob berganini bilib olasiz.
+
+## Kirish
+Mening ismim Bilmas, negadir meni Bilmasboy deb tanishadi.
+Bilganlarim meni boy qilgan bo'lsa, bilmaganlarim ustida hanuzgacha savollar so'rayman, izlanaman.
+Hamda shu yo'lda topganlarimni siz bilan ulashib boraman.
+O'tgan safar chet eldan keladigan pul o'tkazmalari O'zbekiston uchun qanchalik muhimligini bilib olgandik.
+Bu pullar bankka kelib tushadi, kartaga o'tadi va so'mga almashtiriladi.
+Lekin bank pulni faqat saqlab berish bilan cheklanmaydi.
+Demak, bugungi mavzu: banklar pulni qanday yaratadi?
+
+## Pul bugun qanday ko'rinishda
+Avval bugungi pul qanday ko'rinishda ekanini ko'raylik.
+2026-yil sentabr holatiga O'zbekistonda keng ma'nodagi pul massasi 437 trillion 700 milliard so'm bo'lgan.
+Shundan naqd pul atigi 76 trillion 500 milliard so'm, ya'ni qariyb 17,5 foiz.
+AQShda bu ulush yanada kichik: 23 trillion 400 milliard dollarlik pul massasining atigi 2 trillion 500 milliard dollari naqd pul.
+Ya'ni Amerikada har 100 dollarning qariyb 11 dollari naqd.
+Qolgani esa bank hisoblaridagi raqamlar.
+Endi bir savol beraman, javobini o'ylab ko'ring.
+Bankdan kredit olganingizda, bu pul qayerdan keladi?
+Birinchi variant: boshqa odamlarning bankdagi omonatlaridan.
+Ikkinchi variant: Markaziy bank chop etgan puldan.
+Uchinchi variant: bank uni o'sha zahoti yaratadi.
+To'g'ri javob uchinchi variant.
+Buni Angliya banki 2014-yilda o'zining rasmiy maqolasida ochiq yozgan.
+Unga ko'ra, bank kredit berganda qarz oluvchining hisobiga yangi depozit yozadi va shu bilan yangi pul paydo bo'ladi.
+Bu pul kredit berilishidan oldin hech qayerda mavjud bo'lmagan.
+
+Shu o'rinda, bir soniya to'xtab: agar bunday mavzular sizga qiziq bo'lsa, kanalga obuna bo'lishni unutmang.
+Davom etamiz.
+
+## Darsliklarda qanday yozilgan
+Ko'pchiligimiz maktab yoki universitetda boshqacha tushuntirishni eshitganmiz.
+Darsliklarga ko'ra, siz bankka 100 so'm qo'yasiz, bank uning 10 so'mini zaxirada saqlab, 90 so'mini boshqa odamga qarzga beradi.
+Bu pul yana bankka qaytadi, bank uning bir qismini yana qarzga beradi va shu tarzda pul ko'payib boradi.
+Bu nazariya pul multiplikatori deb ataladi.
+Unga ko'ra, bankni majburiy zaxira normasi cheklab turadi.
+Lekin amalda hammasi boshqacha.
+AQShda 2020-yil 26-martdan boshlab majburiy zaxira normasi nolga tushirilgan.
+Ya'ni Amerika banklari omonatlarning hech qanday qismini majburiy zaxirada saqlashi shart emas.
+Shunga qaramay, ular cheksiz pul yaratib yubormadi.
+Demak, banklarni boshqa narsalar cheklab turadi.
+
+## Amalda qanday ishlaydi
+Unda bank pulni amalda qanday yaratadi?
+Tasavvur qiling, siz bankdan mashina uchun 100 million so'm kredit oldingiz.
+Bank hech kimning hisobidan pul olmaydi.
+U shunchaki sizning hisobingizga 100 million so'm yozib qo'yadi.
+Shu bilan birga, bank hujjatlarida siz bankka 100 million so'm qarzdor ekaningiz qayd etiladi.
+Natijada iqtisodiyotda 100 million so'mlik yangi pul paydo bo'ladi.
+Kreditni qaytarganingizda esa bu pul yo'q bo'lib ketadi.
+Angliya banki buni shunday ta'riflaydi: banklar boylik emas, pul yaratadi.
+Lekin bu shunchaki nazariya emasmi?
+2013-yilning avgust oyida nemis iqtisodchisi, professor Richard Verner buni amalda tekshirib ko'rdi.
+U Germaniyadagi kichik bir bankdan 200 ming yevro qarz oldi va bankning ichki hisob-kitoblarini kuzatib bordi.
+Natija aniq bo'ldi: bank bu pulni boshqa hisoblardan olmadi.
+Pul kredit berilgan paytda yangidan paydo bo'ldi.
+Verner o'z maqolasida xulosa qildi: har bir bank pulni yo'qdan yaratadi.
+Xo'sh, unda nega banklar cheksiz pul yaratmaydi?
+Birinchidan, Markaziy bank foiz stavkasini belgilaydi va kredit qanchalik qimmat bo'lishini boshqaradi.
+Ikkinchidan, kredit qaytmasa, bank zararni o'z kapitalidan qoplaydi, shuning uchun qonun banklardan yetarli kapital talab qiladi.
+O'zbekistonda 2025-yildan boshlab bankning ustav kapitali kamida 500 milliard so'm bo'lishi kerak.
+Uchinchidan, kredit berish uchun uni qaytara oladigan qarz oluvchi kerak.
+
+## Tizimning zaif joyi
+Bu tizimning bitta zaif joyi bor.
+Bank hisoblardagi pulning faqat kichik qismini naqd yoki tez sotiladigan aktiv ko'rinishida ushlab turadi.
+Agar hamma omonatchilar bir vaqtda pulini so'rasa, hech bir bank bunga dosh berolmaydi.
+Bunday holat bankdan ommaviy pul olib ketish deb ataladi.
+2007-yil sentabrida Britaniyadagi "Northern Rock" banki oldida uzun navbatlar paydo bo'ldi.
+Bu 1866-yildan beri Britaniyada bankdan ommaviy pul olib ketishning birinchi holati edi.
+2023-yilning 9-martida esa Amerikadagi "Silicon Valley Bank" mijozlari bir kunda 42 milliard dollar olib chiqishga urindi.
+Bu o'n soat davomida har soniyada 1 million dollardan ko'proq degani.
+Ertasi kuni bank yopildi.
+Bunday vahimani to'xtatish uchun davlatlar omonatlarni kafolatlaydi.
+AQShda bir bankdagi omonat 250 ming dollargacha, Britaniyada esa 120 ming funtgacha kafolatlanadi.
+O'zbekistonda yangi qonunga ko'ra bir omonatchiga bir bankda 200 million so'mgacha kafolat beriladi.
+Xo'sh, bank yopilsa, omonatchilarning puli bilan amalda nima bo'ladi?
+2026-yil 15-yanvarda Markaziy bank "Yangi bank"ning litsenziyasini chaqirib oldi.
+Bankning ustav kapitali talab qilingan 500 milliard so'm o'rniga 355 milliard so'm bo'lgan.
+Omonatlarni kafolatlash agentligi 31 ming 500 nafar omonatchiga 208 milliard so'm atrofida kompensatsiya ajratdi.
+Omonatchilarning 86 foizi 11 ish kuni ichida pulini olish imkoniga ega bo'ldi.
+
+## Kredit ko'paysa, pul ham ko'payadi
+Banklar ko'proq kredit bergan sari, iqtisodiyotdagi pul ham ko'payadi.
+O'zbekistonda pul massasi 2025-yil davomida 277 trillion so'mdan 379 trillion so'mga, ya'ni 37 foizga oshdi.
+Bu o'sishning asosiy qismi bank depozitlari hisobiga bo'lgan.
+Agar pul tovar va xizmatlardan tezroq ko'paysa, narxlar o'sadi.
+Biz bu haqda inflyatsiya mavzusidagi qismda batafsil gaplashgandik.
+
+## Bahs
+Iqtisodchilar orasida bu borada katta bahs bor.
+Banklarga pul yaratishni taqiqlash kerakmi?
+Bir tomon fikricha, xususiy banklarga pul yaratish huquqini berish xavfli.
+Ular foyda uchun haddan tashqari ko'p kredit beradi, bu esa narxlarning sun'iy ko'tarilishi va inqirozlarga olib keladi.
+Ularning taklifi oddiy: pulni faqat Markaziy bank yaratsin.
+2018-yil 10-iyunda Shveytsariya aynan shu g'oyani umumxalq referendumiga qo'ydi.
+Natijada saylovchilarning 75,7 foizi bu taklifga qarshi ovoz berdi.
+Ikkinchi tomon fikricha, bank krediti biznes ochish, uy va mashina sotib olish uchun zarur.
+Shveytsariya Markaziy banki ham bunday tizim inflyatsiyani boshqarishni qiyinlashtirishini aytgan.
+Islomiy moliya esa boshqa yondashuvni taklif qiladi: moliyalash real tovar yoki savdo bilan bog'liq bo'lishi kerak.
+
+## Bu bizga nima uchun muhim
+Xo'sh, bu bizga nima uchun muhim?
+Birinchidan, bankdagi omonatingiz aslida siz bankka bergan qarzdir, shuning uchun qonun uni qancha miqdorgacha kafolatlashini bilish muhim.
+Ikkinchidan, kredit olganingizda bank yangi pul yaratadi, siz esa uni foizi bilan qaytarasiz.
+Uchinchidan, butun mamlakatda kreditlar tez o'ssa, bu narxlarga ham ta'sir qiladi.
+
+## Javob
+Demak, ko'rsatuv avvalidagi savolga qaytsak, kartangizdagi pulni kim yaratgan?
+Uning katta qismini Markaziy bank emas, tijorat banklari kredit berish orqali yaratgan.
+Markaziy bank esa foiz stavkalari va qoidalar orqali bu jarayonni boshqaradi.
+Bu tizim iqtisodiyotga tez o'sish imkonini beradi, lekin ishonch yo'qolsa, juda tez qulashi ham mumkin.
+
+## Catchphrase
+Banklar pulni qanday yaratishi haqida men ham bilmas edim.
+Endi esa hammamiz bilamiz.
+
+## Yakun
+Ana endi sizga savol: sizningcha, pulni faqat Markaziy bank yaratishi kerakmi yoki banklar bu huquqni saqlab qolishi kerakmi?
+Fikringizni izohlarda yozib qoldiring.
+Keyingi qismda esa davlatlar nega qarz olishini va bu qarzni oxir-oqibat kim to'lashini bilib olamiz.
+O'tkazib yubormaslik uchun obuna bo'ling, qo'ng'iroqchani bosing va ko'rsatuvni do'stlaringizga ulashing.
