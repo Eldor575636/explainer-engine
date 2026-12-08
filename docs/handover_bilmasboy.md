@@ -36,4 +36,6 @@ Read CLAUDE.md first; this file is only the current status and next steps.
   E11 teases E12 = Taxes ("how much tax do we really pay?"). Each teaser line is the last-but-one sentence: change it if the owner picks another topic.
   E11 is the shortest (~9-10 min); add a section (e.g. rent vs buy) if the owner wants 12 min.
 - 2026-12-08: E12 Taxes (Jan 22, 92 sentences ~6.7k chars) and E13 Pensions (Jan 29, 81 sentences ~6.0k chars) written, on the Mac.
-  E13 teases E14 = AI and jobs. E11 and E13 are ~9 min; extend if the owner wants 12. Review backlog: E07 (urgent) to E13.
+  E13 teases E14 = AI and jobs. E11 and E13 are ~9 min; extend if the owner wants 12. Review backlog: E07 (urgent) to E14.
+- 2026-12-08: E14 AI and jobs (Feb 5, 84 sentences ~6.8k chars, ~9.5 min; facts checked same day incl. Challenger Nov 2026),
+  teases E15 = minimum wage. Plan to Mar 26 (E15-E21 topics, key dates, credit budget): docs/content_calendar.md.

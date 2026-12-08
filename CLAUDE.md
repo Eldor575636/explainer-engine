@@ -64,6 +64,7 @@ See `README.md` for commands.
 
 - What we make, how often and with which tools: `docs/operating_plan.md` (Bilmasboy Fri + Eldor Explains Tue, one shared
   master a week, English backlog from E01-E06). Check it before planning new work.
+- Topic calendar to Mar 2027 (E07-E21, key dates, credit budget): `docs/content_calendar.md`. Update its Status column as episodes move.
 
 ## Script rules
 
