@@ -224,6 +224,12 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
 - Spoken asks only three times: one short subscribe line (<5 s) at the first curiosity point (~first third),
   one yes/no-style opinion question at the end, and the final subscribe/bell/share line before the sign-off.
 - Like button mid-video is on screen only (animated pill + SFX), never spoken.
+- Owner (2026-12-09): every `subscribe` event now plays Eldor's own YouTube like + subscribe + bell clip (the one on the poem
+  videos; Mac: Media Projects/00 Content Center/Shared Assets/Follow buttons). Keyed once into assets/follow_buttons/yt_bar_rgba.npz
+  (fx.YTBar, 7.6 s, clip audio muted, engine pop/click/click/bell at 0.3/2.95/4.25/5.25 s). Default on; cfg `yt_bar: false` = old
+  drawn button. Width `w` (16:9 default 0.34 W). Used at the mid-video ask (put it in empty space, E07: x .3 y .55) and on the end
+  screen (x .455 y .35); the red ring + footer wait until the clip has finished. The clip already likes, so no separate like pill.
+  Its origin/licence is not recorded yet (owner to note it in SOURCE.md there).
 - "Which topic next?" goes in the pinned comment and as end-screen text, not in the voice:
   "Keyingi qismda kim yoki nima haqida bilishni xohlaysiz? Yozing, eng ko'p layk to'plagan mavzuni albatta yoritamiz 👇"
 

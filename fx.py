@@ -266,6 +266,42 @@ class Subscribe:
             cv2.fillPoly(c, [tri], (1, 1, 1), cv2.LINE_AA); cv2.polylines(c, [tri], True, c01(INK), 3, cv2.LINE_AA)
 
 
+class YTBar:
+    """Eldor's own YouTube like + subscribe + bell clip (green screen, keyed once into assets/follow_buttons/yt_bar_rgba.npz).
+    Cursor likes, subscribes, rings the bell, bar fades (~7.6 s). Clip audio stays muted; engine clicks/bell are timed to it."""
+    _cache = None
+
+    def __init__(self, e, W, H):
+        if YTBar._cache is None:
+            import pathlib
+            z = np.load(pathlib.Path(__file__).parent / "assets/follow_buttons/yt_bar_rgba.npz")
+            YTBar._cache = (z["frames"], float(z["fps"]), [float(x) for x in z["clicks"]])
+        self.fr, self.fps, self.clicks = YTBar._cache
+        self.x = e.get("x", 0.5) * W; self.y = e.get("y", 0.82) * H
+        self.w = int(e.get("w", 0.34 if W > H else 0.66) * W)
+        self.h = int(self.fr.shape[1] * self.w / self.fr.shape[2])
+        self.dur = len(self.fr) / self.fps
+
+    def sounds(self, t0):
+        a, b, c = self.clicks
+        return [(t0 + 0.3, "pop", None), (t0 + a, "click", None), (t0 + b, "click", None), (t0 + c, "bell", None)]
+
+    def draw(self, c, lt):
+        i = int(lt * self.fps)
+        if lt < 0 or i >= len(self.fr):
+            return
+        f = cv2.resize(self.fr[i], (self.w, self.h), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255.0
+        x0, y0 = int(self.x - self.w / 2), int(self.y - self.h / 2)
+        H, W = c.shape[:2]
+        sx0, sy0 = max(0, -x0), max(0, -y0); x0c, y0c = max(0, x0), max(0, y0)
+        x1c, y1c = min(W, x0 + self.w), min(H, y0 + self.h)
+        if x1c <= x0c or y1c <= y0c:
+            return
+        f = f[sy0:sy0 + y1c - y0c, sx0:sx0 + x1c - x0c]
+        al = f[..., 3:4]
+        c[y0c:y1c, x0c:x1c, :3] = c[y0c:y1c, x0c:x1c, :3] * (1 - al) + f[..., :3] * al
+
+
 class Like:
     """Heart + LAYK pill, pops and beats twice."""
     def __init__(self, e, fonts, W, H, label):

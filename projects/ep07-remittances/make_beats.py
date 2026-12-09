@@ -78,7 +78,7 @@ beat([25, "Qirg'izistonda"], "object", ev=[L([25, "Qirg'izistonda"], "O'TKAZMALA
                                     {"label": "O'ZBEKISTON", "value": 14, "hl": True, "at": [25, "14"]}], suffix="%")])
 beat([26, "Oddiy"], "object", ev=[M([26, "Oddiy"], "p_banknotes"), T([26, "100"], "100 SO'M — ISHLAB CHIQARAMIZ", x=.36, y=.4),
      T([26, "14"], "+14 SO'M — CHET ELDAN", True, x=.36, y=.56)])
-beat([27, "Shu"], "object", sfx=[[0, "ding"]], ev=[M([27, "Shu"], "p_pointer"), {"at": [27, "obuna"], "k": "subscribe", "x": .4, "y": .45, "dur": 3.4}])
+beat([27, "Shu"], "object", sfx=[[0, "ding"]], ev=[M([27, "Shu"], "p_pointer"), {"at": [27, "obuna"], "k": "subscribe", "x": .3, "y": .55}])
 # ---------------- 2-qism: nega odamlar ketadi ----------------
 beat([29, "Xo'sh"], "chapter", num="2-QISM", title="NEGA ODAMLAR KETADI?")
 beat([30, "Asosiy"], "scene", bg="bg_airport_departure", ev=[T([30, "farq"], "ASOSIY SABAB: MAOSH FARQI", True)])
@@ -181,10 +181,10 @@ beat([85, "Shuning"], "map", bg="map_world", ev=[PIN([85, "Shuning"], UZ), AR([8
 beat([85, "uyda"], "scene", bg="bg_youth_jobs", crop="left", ev=[T([85, "yaxshi"], "UYDA YAXSHI ISH ↑", True)])
 beat([86, "Pul"], "title", title="PUL O'TKAZMALARI HAQIDA MEN HAM BILMAS EDIM", title2="ENDI ESA HAMMAMIZ BILAMIZ")
 beat([88, "Ana"], "object", ev=[M([88, "Ana"], "p_scale"), T([88, "foyda"], "FOYDAMI...", x=.36, y=.38),
-     T([88, "keltiradimi"], "...YOKI ZARARMI?", True, x=.36, y=.55), {"at": [88, "sizningcha"], "k": "like", "x": .82, "y": .2}])
+     T([88, "keltiradimi"], "...YOKI ZARARMI?", True, x=.36, y=.55)])
 beat([89, "Fikringizni"], "scene", bg="s_office", vfocus=.3, ev=[T([89, "izohlarda"], "IZOHDA YOZING", True)])
 beat([90, "Keyingi"], "object", ev=[M([90, "Keyingi"], "p_banknotes"), T([90, "banklar"], "KEYINGI QISM:", x=.36, y=.42), T([90, "yaratishini"], "BANKLAR PULNI QANDAY YARATADI?", True, x=.36, y=.57)])
-beat([91, "O'tkazib"], "end", pose=1, ev=[{"at": [91, "obuna"], "k": "subscribe", "x": .47, "y": .35, "dur": 3.4}])
+beat([91, "O'tkazib"], "end", pose=1, ev=[{"at": [91, "obuna"], "k": "subscribe", "x": .455, "y": .35}])
 
 VF = {}
 for _d in B:

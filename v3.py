@@ -583,6 +583,7 @@ def main():
                                    {int(k): v for k, v in cfg.get("pauses", {}).items()})
     nt = [(tmap(s), tmap(e)) for s, e in times]
     ENDN = int(cfg.get("end_slots", 4))                    # 4 = classic layout; 2 = YouTube's 2 videos + subscribe
+    END_SUBEND = [0.0]                                     # end beat: seconds until the subscribe clip has finished
     END2 = {"slots": [(0.79, 0.35), (0.79, 0.66)], "size": 0.27, "mascot": (0.165, 0.86, 0.56), "flip": False,
             "sub": (0.49, 0.35), "next": (0.49, 0.66), "footer": 0.93, **cfg.get("end_layout", {})}
     NEXT_EP = cfg.get("end_next")                           # e.g. "OLMOSLAR": teaser in the middle column
@@ -762,14 +763,18 @@ def main():
                         return fx.Bars(dict(ee, suffix=new_alphabet(ee.get("suffix", "")), items=[dict(i, label=new_alphabet(i["label"])) for i in ee["items"]]), F, Wd, Hd)
                     if k == "pie":
                         return fx.Pie(dict(ee, slices=[dict(i, label=new_alphabet(i["label"])) for i in ee["slices"]]), F, Wd, Hd)
+                    if k == "subscribe" and cfg.get("yt_bar", True):
+                        return fx.YTBar(ee, Wd, Hd)
                     if k == "subscribe":
                         return fx.Subscribe(ee, F, Wd, Hd, LBL.get("subscribe", theme.T("subscribe_btn")), LBL.get("subscribed", theme.T("subscribe_btn")))
                     if k == "like":
                         return fx.Like(ee, F, Wd, Hd, LBL.get("like", "LAYK"))
                     return fx.News(ee, F, Wd, Hd, new_alphabet(ee["text"]))
                 e["_o"] = mk(e, W, H)
+                if k == "subscribe" and b.get("type") == "end":   # end screen: ring + footer wait until the clip is gone
+                    END_SUBEND[0] = max(END_SUBEND[0], e["t"] + getattr(e["_o"], "dur", 0) + 0.2)
                 vert = {"bars": dict(x=0.5, y=0.42, w=0.9, h=0.32), "pie": dict(x=0.25, y=0.4, r=0.12),
-                        "subscribe": dict(x=0.42, y=0.84), "like": dict(x=0.5, y=0.9), "news": {}}[k]
+                        "subscribe": dict(x=0.5, y=0.8, w=0.66) if cfg.get("yt_bar", True) else dict(x=0.42, y=0.84), "like": dict(x=0.5, y=0.9), "news": {}}[k]
                 e["_ov"] = mk(dict(e, **vert), VW, VH)
                 xsfx += e["_o"].sounds(b["t0"] + e["t"])
             elif k == "bigtext":
@@ -1194,7 +1199,7 @@ def main():
             q = back_out(min(1, (lt - 0.6) / 0.4)); x, y = END2["next"][0] * W, END2["next"][1] * H
             nx_head.draw(frame, x, y - 70, q); nx_main.draw(frame, x, y + 30, q, -2)
         cap_end = max((cp[1] for cp in caps), default=0) - t0     # last caption off screen (it lingers past the voice)
-        lv = lt - max(dur - HOLD, cap_end + 0.15)                # footer only after the last word and caption
+        lv = lt - max(dur - HOLD, cap_end + 0.15, END_SUBEND[0])                # footer only after the last word and caption
         if lv > 0:                                               # middle top: place for YouTube's subscribe circle
             q = back_out(min(1, lv / 0.4)); x, y = END2["sub"][0] * W, END2["sub"][1] * H
             cv2.circle(frame, (int(x), int(y - 30)), int(92 * q), fx.c01(RED), 8, cv2.LINE_AA)
