@@ -39,3 +39,6 @@ Thumbnail poses (3:4, full body, made per episode for the A/B/C thumbnails; use 
 | t_gold_hug | hugs a gold bar, sly side glance | gold, hoarding, "who is buying" |
 | t_gold_tower | balances a wobbling tower of gold bars, alarmed | too much in one asset, risk |
 | t_gold_magnifier | magnifying glass on a tiny gold nugget, amazed | rarity, "how much is there", surprising facts |
+| t_remit_gold_cash | small gold bar in one hand, much bigger dollar stack in the other, amazed | comparisons, "X times more than", remittances vs exports |
+| t_remit_worried | worried at a glowing phone, hand on cheek, notes slipping from pocket | risk, "what if it stops", dependence |
+| t_remit_planes | catches banknote paper planes flying in, joyful | money arriving from abroad, transfers, inflows |

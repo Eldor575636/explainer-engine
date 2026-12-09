@@ -178,6 +178,10 @@
      "text": "≈ $19 MLRD",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.4,
+    0.78
    ]
   },
   {
@@ -219,7 +223,8 @@
      "y": 0.49,
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.72
   },
   {
    "at": [
@@ -392,6 +397,10 @@
      "k": "tag",
      "text": "OMBOR"
     }
+   ],
+   "vfocus": [
+    0.35,
+    0.85
    ]
   },
   {
@@ -418,7 +427,8 @@
      "k": "stamp",
      "text": "OLTINDAN ×2"
     }
-   ]
+   ],
+   "vfocus": 0.38
   },
   {
    "at": [
@@ -474,7 +484,8 @@
      "y": 0.2,
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.6
   },
   {
    "at": [
@@ -493,7 +504,8 @@
      "text": "QANCHALIK MUHIM?",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.47
   },
   {
    "at": [
@@ -512,6 +524,10 @@
      "text": "AGAR KESKIN KAMAYSA?",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.83
    ]
   },
   {
@@ -880,7 +896,8 @@
      "text": "IQTISODNING KATTA QISMI",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.42
   },
   {
    "at": [
@@ -915,7 +932,8 @@
      "text": "YIM'NING 45%",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.68
   },
   {
    "at": [
@@ -933,7 +951,8 @@
      "k": "stamp",
      "text": "DUNYODA 1-O'RIN"
     }
-   ]
+   ],
+   "vfocus": 0.35
   },
   {
    "at": [
@@ -1067,6 +1086,10 @@
      "text": "+14 SO'M — CHET ELDAN",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.4,
+    0.78
    ]
   },
   {
@@ -1138,6 +1161,10 @@
      "text": "ASOSIY SABAB: MAOSH FARQI",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.45,
+    0.85
    ]
   },
   {
@@ -1223,7 +1250,8 @@
      "text": "BIR NECHA BAROBAR KO'P",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.42
   },
   {
    "at": [
@@ -1250,7 +1278,8 @@
      "text": "HAR YILI YUZ MINGLAB YOSHLAR",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.55
   },
   {
    "at": [
@@ -1269,7 +1298,8 @@
      "k": "stamp",
      "text": "ISH O'RNI YETMAYDI"
     }
-   ]
+   ],
+   "vfocus": 0.5
   },
   {
    "at": [
@@ -1364,7 +1394,8 @@
      "text": "95%+ PAST MALAKALI ISH",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.68
   },
   {
    "at": [
@@ -1612,8 +1643,14 @@
       "ikki"
      ],
      "k": "stamp",
-     "text": "×2 KAMBAG'AL OILA"
+     "text": "×2 KAMBAG'AL OILA",
+     "x": 0.3,
+     "y": 0.8
     }
+   ],
+   "vfocus": [
+    0.25,
+    0.7
    ]
   },
   {
@@ -1641,6 +1678,10 @@
      "text": "SO'M HAM ✓",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.75
    ]
   },
   {
@@ -1758,7 +1799,8 @@
      "text": "SO'M KURSI BARQAROR",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.45
   },
   {
    "at": [
@@ -1804,11 +1846,11 @@
        "value": 78
       },
       {
-       "label": "BOSHQA DAVLATLAR",
+       "label": "BOSHQALAR",
        "value": 22
       }
      ],
-     "x": 0.5,
+     "x": 0.42,
      "y": 0.55,
      "r": 0.22
     }
@@ -1893,6 +1935,10 @@
      "k": "stamp",
      "text": "QOIDALAR QATTIQLASHDI"
     }
+   ],
+   "vfocus": [
+    0.35,
+    0.85
    ]
   },
   {
@@ -2046,7 +2092,8 @@
      "k": "stamp",
      "text": "TAQIQ"
     }
-   ]
+   ],
+   "vfocus": 0.42
   },
   {
    "at": [
@@ -2073,7 +2120,8 @@
      "text": "3 YIL → 5 YIL",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.42
   },
   {
    "at": [
@@ -2091,7 +2139,8 @@
      "k": "label",
      "text": "2026 · 1-YARIM YIL"
     }
-   ]
+   ],
+   "vfocus": 0.55
   },
   {
    "at": [
@@ -2118,7 +2167,8 @@
      "text": "-13%+",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.72
   },
   {
    "at": [
@@ -2138,6 +2188,10 @@
      "text": "1,18 MLN KISHI",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.8
    ]
   },
   {
@@ -2157,19 +2211,43 @@
      "text": "> TOSHKENT AHOLISINING 1/3 QISMI",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.35
   },
   {
    "at": [
     60,
     "Rossiyadan"
    ],
+   "type": "scene",
+   "bg": "bg_rouble_dollar",
+   "ev": [
+    {
+     "at": [
+      60,
+      "ulushi"
+     ],
+     "k": "tag",
+     "text": "ROSSIYA ULUSHI ↓",
+     "fg": "red"
+    }
+   ],
+   "vfocus": [
+    0.3,
+    0.83
+   ]
+  },
+  {
+   "at": [
+    60,
+    "2026-yilning"
+   ],
    "type": "object",
    "ev": [
     {
      "at": [
       60,
-      "Rossiyadan"
+      "2026-yilning"
      ],
      "k": "label",
      "text": "ROSSIYA ULUSHI · 2026, 1-CHORAK"
@@ -2302,7 +2380,8 @@
      "text": "MIGRATSIYA XARITASI O'ZGARMOQDA",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.55
   },
   {
    "at": [
@@ -2409,7 +2488,8 @@
      "text": "AQSH VA KOREYA: +15%",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.55
   },
   {
    "at": [
@@ -2443,7 +2523,8 @@
      "k": "stamp",
      "text": "+62%"
     }
-   ]
+   ],
+   "vfocus": 0.72
   },
   {
    "at": [
@@ -2470,6 +2551,10 @@
      "text": "JANUBIY KOREYA: 102 200",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.75
    ]
   },
   {
@@ -2497,7 +2582,8 @@
      "text": "TURKIYA: ≈ 70 000",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.6
   },
   {
    "at": [
@@ -2755,6 +2841,10 @@
      "text": "1-FIKR: KAMBAG'ALLIKDAN SAQLAYDI",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.25,
+    0.7
    ]
   },
   {
@@ -2783,6 +2873,10 @@
      "text": "ISH MUAMMOSINI YENGILLASHTIRADI",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.75
    ]
   },
   {
@@ -2803,6 +2897,10 @@
      "text": "2-FIKR: ENG KUCHLI YOSH ISHCHILAR",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.8
    ]
   },
   {
@@ -2823,7 +2921,8 @@
      "text": "BOSHQA DAVLATNI QURMOQDA",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.72
   },
   {
    "at": [
@@ -2850,6 +2949,10 @@
      "text": "OTA-ONASIZ ULG'AYISH",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.68
    ]
   },
   {
@@ -2945,6 +3048,10 @@
      "text": "TAJRIBA + PUL → UYGA",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.65
    ]
   },
   {

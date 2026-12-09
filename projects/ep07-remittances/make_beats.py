@@ -105,7 +105,7 @@ beat([40, "Endi"], "chapter", num="4-QISM", title="BU PUL NIMANI O'ZGARTIRADI?")
 beat([41, "Jahon"], "object", ev=[M([41, "Jahon"], "p_empty_wallet"), L([41, "Jahon"], "O'ZBEKISTONDA KAMBAG'ALLIK"), BIG([41, "9,6"], "9,6%", x=.36, y=.45)])
 beat([42, "Agar"], "object", ev=[L([42, "Agar"], "KAMBAG'ALLIK DARAJASI"),
      BARS([42, "Agar"], [{"label": "HOZIR", "value": 9.6, "hl": True}, {"label": "O'TKAZMALARSIZ", "value": 16.8, "text": "16,8%", "color": "red", "at": [42, "16,8"]}], suffix="%")])
-beat([43, "Ya'ni"], "scene", bg="bg_family_home", crop="right", ev=[ST([43, "ikki"], "×2 KAMBAG'AL OILA")])
+beat([43, "Ya'ni"], "scene", bg="bg_family_home", crop="right", ev=[ST([43, "ikki"], "×2 KAMBAG'AL OILA", x=.3, y=.8)])
 beat([44, "O'tkazmalar"], "scene", bg="bg_tashkent_exchange", ev=[T([44, "oilalar"], "OILALAR ✓"), T([44, "so'm"], "SO'M HAM ✓", True)])
 beat([45, "Migrantlar"], "object", props=[P([45, "Migrantlar"], "prop_currencies", .3, .5, .5)], ev=[T([45, "dollar"], "$ · ₽", x=.68, y=.38),
      T([45, "so'mga"], "→ SO'MGA ALMASHTIRILADI", True, x=.68, y=.54)])
@@ -116,7 +116,7 @@ beat([48, "Bunday"], "scene", bg="bg_central_bank", ev=[T([48, "barqaror"], "SO'
 # ---------------- 5-qism: Rossiyaga bog'liqlik ----------------
 beat([49, "Lekin"], "chapter", num="5-QISM", title="BITTA ZAIF JOY")
 beat([50, "2025-yilning"], "object", ev=[F([50, "Rossiyadan"], "ru"), L([50, "2025-yilning"], "2025 · 10 OY · O'TKAZMALAR"),
-     PIE([50, "78"], [{"label": "ROSSIYA", "value": 78}, {"label": "BOSHQA DAVLATLAR", "value": 22}], x=.5, y=.55, r=.22)])
+     PIE([50, "78"], [{"label": "ROSSIYA", "value": 78}, {"label": "BOSHQALAR", "value": 22}], x=.42, y=.55, r=.22)])
 beat([51, "Bu"], "scene", bg="bg_receive_money", crop="right", ev=[T([51, "Rossiyadagi"], "ROSSIYADAGI O'ZGARISH"), T([51, "hamyoniga"], "→ OILA HAMYONI", True)])
 beat([52, "Masalan"], "scene", bg="bg_rouble_dollar", ev=[T([52, "rubl"], "RUBL ↓"), T([52, "kamroq"], "UYGA KAMROQ $", True)])
 beat([53, "2026-yil"], "scene", bg="bg_migration_center", ev=[L([53, "2026-yil"], "ROSSIYA · 2026"), ST([53, "qattiqlashdi"], "QOIDALAR QATTIQLASHDI")])
@@ -132,7 +132,8 @@ beat([58, "Natijada"], "scene", bg="bg_train_migrants", ev=[L([58, "Natijada"], 
 beat([58, "rasmiy"], "scene", bg="bg_construction_moscow", ev=[T([58, "rasmiy"], "RASMIY HISOB"), T([58, "13"], "-13%+", True)])
 beat([58, "million"], "scene", bg="bg_airport_departure", crop="right", ev=[T([58, "million"], "1,18 MLN KISHI", True)])
 beat([59, "Bu"], "scene", bg="bg_tashkent_far", ev=[T([59, "Toshkent"], "> TOSHKENT AHOLISINING 1/3 QISMI", True)])
-beat([60, "Rossiyadan"], "object", ev=[L([60, "Rossiyadan"], "ROSSIYA ULUSHI · 2026, 1-CHORAK"),
+beat([60, "Rossiyadan"], "scene", bg="bg_rouble_dollar", ev=[T([60, "ulushi"], "ROSSIYA ULUSHI ↓", True)])
+beat([60, "2026-yilning"], "object", ev=[L([60, "2026-yilning"], "ROSSIYA ULUSHI · 2026, 1-CHORAK"),
      BARS([60, "77,6"], [{"label": "OLDIN", "value": 77.6, "text": "77,6%"}, {"label": "ENDI", "value": 72.4, "text": "72,4%", "color": "red", "at": [60, "72,4"]}], suffix="%")])
 # ---------------- 6-qism: yangi yo'nalishlar ----------------
 beat([61, "Rossiyaga"], "chapter", num="6-QISM", title="YANGI YO'NALISHLAR")
@@ -189,7 +190,46 @@ beat([89, "Fikringizni"], "scene", bg="s_office", vfocus=.3, ev=[T([89, "izohlar
 beat([90, "Keyingi"], "object", ev=[M([90, "Keyingi"], "p_banknotes"), T([90, "banklar"], "KEYINGI QISM:", x=.36, y=.42), T([90, "yaratishini"], "BANKLAR PULNI QANDAY YARATADI?", True, x=.36, y=.57)])
 beat([91, "O'tkazib"], "end", pose=1, ev=[{"at": [91, "obuna"], "k": "subscribe", "x": .47, "y": .35, "dur": 3.4}])
 
-VF = {}
+VF = {
+    (0, "Har"): {"vfocus": [0.4, 0.78]},
+    (1, "Bu"): {"vfocus": 0.72},
+    (6, "Ya'ni"): {"vfocus": [0.35, 0.85]},
+    (6, "taksida"): {"vfocus": 0.38},
+    (7, "Lekin"): {"vfocus": 0.6},
+    (8, "Xo'sh"): {"vfocus": 0.47},
+    (9, "Va"): {"vfocus": [0.3, 0.83]},
+    (22, "Ba'zi"): {"vfocus": 0.42},
+    (23, "Jahon"): {"vfocus": 0.68},
+    (23, "dunyodagi"): {"vfocus": 0.35},
+    (26, "chet"): {"vfocus": [0.4, 0.78]},
+    (30, "Asosiy"): {"vfocus": [0.45, 0.85]},
+    (31, "to'lanadigan"): {"vfocus": 0.42},
+    (32, "Bundan"): {"vfocus": 0.55},
+    (33, "Ularning"): {"vfocus": 0.5},
+    (35, "Ularning"): {"vfocus": 0.68},
+    (43, "Ya'ni"): {"vfocus": [0.25, 0.7]},
+    (44, "O'tkazmalar"): {"vfocus": [0.3, 0.75]},
+    (48, "Bunday"): {"vfocus": 0.45},
+    (53, "2026-yil"): {"vfocus": [0.35, 0.85]},
+    (56, "Moskvadan"): {"vfocus": 0.42},
+    (57, "Davlat"): {"vfocus": 0.42},
+    (58, "Natijada"): {"vfocus": 0.55},
+    (58, "rasmiy"): {"vfocus": 0.72},
+    (58, "million"): {"vfocus": [0.3, 0.8]},
+    (59, "Bu"): {"vfocus": 0.35},
+    (60, "Rossiyadan"): {"vfocus": [0.3, 0.83]},
+    (62, "Javob"): {"vfocus": 0.55},
+    (63, "AQSh"): {"vfocus": 0.55},
+    (64, "2026-yilning"): {"vfocus": 0.72},
+    (65, "1-iyul"): {"vfocus": [0.3, 0.75]},
+    (65, "Turkiyada"): {"vfocus": 0.6},
+    (73, "Bir"): {"vfocus": [0.25, 0.7]},
+    (73, "so'mni"): {"vfocus": [0.3, 0.75]},
+    (74, "Ikkinchi"): {"vfocus": [0.3, 0.8]},
+    (74, "davlat"): {"vfocus": 0.72},
+    (75, "Oilalar"): {"vfocus": [0.3, 0.68]},
+    (77, "yurtdoshlarni"): {"vfocus": [0.3, 0.65]},
+}
 for _d in B:
     if _d['type'] in ('scene', 'portrait', 'map'):
         _d.update(VF.get(tuple(_d['at']), {}))
