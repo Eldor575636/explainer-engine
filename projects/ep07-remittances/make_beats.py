@@ -125,11 +125,11 @@ beat([55, "Qurilishda"], "object", ev=[L([55, "Qurilishda"], "QURILISH · CHET E
      BARS([55, "Qurilishda"], [{"label": "OLDIN", "value": 80}, {"label": "ENDI", "value": 50, "color": "red", "at": [55, "50"]}], suffix="%")])
 beat([55, "qishloq"], "object", ev=[L([55, "qishloq"], "QISHLOQ XO'JALIGI · CHEGARA"),
      BARS([55, "qishloq"], [{"label": "OLDIN", "value": 50}, {"label": "ENDI", "value": 40, "color": "red", "at": [55, "40"]}], suffix="%")])
-beat([56, "Moskvadan"], "scene", bg="bg_taxi_night", ev=[T([56, "spirtli"], "SPIRTLI ICHIMLIK VA TAMAKI SOTISH", True), ST([56, "taqiqlandi"], "TAQIQ")])
+beat([56, "Moskvadan"], "scene", bg="bg_taxi_night", ev=[T([56, "spirtli"], "SPIRTLI ICHIMLIK, TAMAKI SAVDOSIDA ISHLASH", True), ST([56, "taqiqlandi"], "TAQIQ")])
 beat([57, "Davlat"], "scene", bg="bg_clinic_reception", ev=[T([57, "sug'urtasidan"], "DAVLAT TIBBIY SUG'URTASI"), T([57, "besh"], "3 YIL → 5 YIL", True)])
 beat([58, "Natijada"], "scene", bg="bg_train_migrants", ev=[L([58, "Natijada"], "2026 · 1-YARIM YIL"), T([58, "13"], "-13%+", True)])
 beat([58, "million"], "scene", bg="bg_airport_departure", crop="right", ev=[T([58, "million"], "1,18 MLN KISHI", True)])
-beat([59, "Bu"], "scene", bg="bg_tashkent_far", ev=[T([59, "Toshkent"], "≈ TOSHKENT AHOLISINING 1/3 QISMI", True)])
+beat([59, "Bu"], "scene", bg="bg_tashkent_far", ev=[T([59, "Toshkent"], "> TOSHKENT AHOLISINING 1/3 QISMI", True)])
 beat([60, "Rossiyadan"], "object", ev=[L([60, "Rossiyadan"], "ROSSIYA ULUSHI · 2026, 1-CHORAK"),
      BARS([60, "77,6"], [{"label": "OLDIN", "value": 77.6, "text": "77,6%"}, {"label": "ENDI", "value": 72.4, "text": "72,4%", "color": "red", "at": [60, "72,4"]}], suffix="%")])
 # ---------------- 6-qism: yangi yo'nalishlar ----------------
