@@ -10,6 +10,13 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - Release-day reminders are scheduled tasks bound to the old big chat; the owner's manual YouTube Studio checklist is in CLAUDE.md.
 
 ## Next: E07 Remittances (release Fri Dec 18)
+- 2026-12-09 (later): VOICE DONE (ElevenLabs flow PSzY7Uh7ScC2tgX3hxxy, 6 parts, 8,551 credits, takes in voice_takes.json;
+  every sentence + number verified against a Whisper transcript; Whisper hallucinated 0:30-0:56, re-transcribed that slice).
+  RENDER DONE: /home/claude/work/ep07/E07_Pul_otkazmalari.mp4 (9:38) + 7 Shorts (som/russia/debate re-cut after moving
+  their first label 3 s later). Thumbs A/B/C (new t_remit_* poses), 7 Shorts covers + _tiktok copies, upload_texts.txt (titles,
+  chapters, quiz). On the Mac: voice, thumbs, covers, upload texts. NOT YET on the Mac (bridge went offline): 4 Renders FINAL
+  (191 MB, copy in /mnt/user-data/outputs/e07/), 6 Shorts, TikTok copies (outputs/e07/shorts, outputs/e07/tt), 2 Pictures.
+  Next: owner watches the preview -> deliver -> schedule (vidIQ YouTube/TikTok/IG Dec 18-24, Telegram, FB Reels).
 - 2026-12-09: owner edited the script (11 lines, still 92 sentences) and it is on the Mac; voice text regenerated (~8.5k chars).
   Fact fixes: Russia rule = migrants barred from WORKING in alcohol/tobacco sales outside Moscow; 1.18m = more than 1/3 of Tashkent.
   Owner tried his own YouTube like/subscribe/bell clip (fx.YTBar), then chose the engine's drawn button for now: E07 cfg yt_bar False.

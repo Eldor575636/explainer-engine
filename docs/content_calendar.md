@@ -7,7 +7,7 @@ Fri-Thu 06:00 PST. Eldor Explains Tuesdays from the English backlog. Status of e
 
 | Ep | Release | Topic | Status | Hook / loop | Local segment | Debate question (end) |
 |---|---|---|---|---|---|---|
-| E07 | Dec 18 | Remittances | pictures + beats done; script awaits owner OK, then voice (~8.3k credits) | $18.9 bn sent home in 2025, ~2x gold exports | the whole episode is local (Uzbek migrants) | Does working abroad help Uzbekistan more than it costs? |
+| E07 | Dec 18 | Remittances | rendered 2026-12-09 (voice, 7 Shorts, thumbs, covers); owner review, then schedule | $18.9 bn sent home in 2025, ~2x gold exports | the whole episode is local (Uzbek migrants) | Does working abroad help Uzbekistan more than it costs? |
 | E08 | Dec 25 | Bank money | script written, owner review | banks create money when they lend | what happens to your money if a bank closes | Should banks be allowed to create money? |
 | E09 | Jan 1 | National debt | script written, owner review | US adds ~$76,000 of debt every second | $48.9 bn, ~$1,300 per citizen, ~32% of GDP | Is government debt always bad? |
 | E10 | Jan 8 | Bitcoin | script written, owner review | 10,000 BTC for two pizzas | licensed platforms only, 663k clients | Money of the future or a bubble? |

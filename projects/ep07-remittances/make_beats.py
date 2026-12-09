@@ -102,7 +102,7 @@ beat([39, "Bu"], "scene", bg="bg_house_building", ev=[T([39, "uy"], "UY QURISH")
 beat([39, "to'y"], "scene", bg="bg_uzbek_wedding")
 # ---------------- 4-qism: nimani o'zgartiradi ----------------
 beat([40, "Endi"], "chapter", num="4-QISM", title="BU PUL NIMANI O'ZGARTIRADI?")
-beat([41, "Jahon"], "object", ev=[M([41, "Jahon"], "p_empty_wallet"), L([41, "Jahon"], "O'ZBEKISTONDA KAMBAG'ALLIK"), BIG([41, "9,6"], "9,6%", x=.36, y=.45)])
+beat([41, "Jahon"], "object", ev=[M([41, "Jahon"], "p_empty_wallet"), L([41, "kambag'allik"], "O'ZBEKISTONDA KAMBAG'ALLIK"), BIG([41, "9,6"], "9,6%", x=.36, y=.45)])
 beat([42, "Agar"], "object", ev=[L([42, "Agar"], "KAMBAG'ALLIK DARAJASI"),
      BARS([42, "Agar"], [{"label": "HOZIR", "value": 9.6, "hl": True}, {"label": "O'TKAZMALARSIZ", "value": 16.8, "text": "16,8%", "color": "red", "at": [42, "16,8"]}], suffix="%")])
 beat([43, "Ya'ni"], "scene", bg="bg_family_home", crop="right", ev=[ST([43, "ikki"], "×2 KAMBAG'AL OILA", x=.3, y=.8)])
@@ -119,7 +119,7 @@ beat([50, "2025-yilning"], "object", ev=[F([50, "Rossiyadan"], "ru"), L([50, "20
      PIE([50, "78"], [{"label": "ROSSIYA", "value": 78}, {"label": "BOSHQALAR", "value": 22}], x=.42, y=.55, r=.22)])
 beat([51, "Bu"], "scene", bg="bg_receive_money", crop="right", ev=[T([51, "Rossiyadagi"], "ROSSIYADAGI O'ZGARISH"), T([51, "hamyoniga"], "→ OILA HAMYONI", True)])
 beat([52, "Masalan"], "scene", bg="bg_rouble_dollar", ev=[T([52, "rubl"], "RUBL ↓"), T([52, "kamroq"], "UYGA KAMROQ $", True)])
-beat([53, "2026-yil"], "scene", bg="bg_migration_center", ev=[L([53, "2026-yil"], "ROSSIYA · 2026"), ST([53, "qattiqlashdi"], "QOIDALAR QATTIQLASHDI")])
+beat([53, "2026-yil"], "scene", bg="bg_migration_center", ev=[L([53, "migrantlar"], "ROSSIYA · 2026"), ST([53, "qattiqlashdi"], "QOIDALAR QATTIQLASHDI")])
 beat([54, "Moskvada"], "object", ev=[L([54, "Moskvada"], "MOSKVA · PATENT, OYIGA"),
      BARS([54, "8"], [{"label": "2025", "value": 8900}, {"label": "2026", "value": 10000, "color": "red", "at": [54, "10"]}], suffix=" ₽")])
 beat([55, "Qurilishda"], "object", ev=[L([55, "Qurilishda"], "QURILISH · CHET ELLIK ISHCHILAR CHEGARASI"),
@@ -158,7 +158,7 @@ beat([71, "Birinchi"], "object", ev=[L([71, "Birinchi"], "O'TKAZMALAR O'SISHI, 2
      BARS([71, "Birinchi"], [{"label": "1-YARIM YIL", "value": 13}, {"label": "3-CHORAK", "value": 2.9, "color": "red", "at": [71, "2,9"]}], prefix="+", suffix="%"),
      ST([71, "2,9"], "SEKINLASHDI", x=.84, y=.22)])
 # ---------------- Bahs ----------------
-beat([72, "Iqtisodchilar"], "scene", bg="bg_debate_scale", ev=[L([72, "Iqtisodchilar"], "IQTISODCHILAR"), T([72, "ikki"], "IKKI XIL FIKR", True)])
+beat([72, "Iqtisodchilar"], "scene", bg="bg_debate_scale", ev=[L([72, "fikr"], "IQTISODCHILAR"), T([72, "ikki"], "IKKI XIL FIKR", True)])
 beat([73, "Bir"], "scene", bg="bg_family_home", ev=[T([73, "kambag'allikdan"], "1-FIKR: KAMBAG'ALLIKDAN SAQLAYDI", True), ])
 beat([73, "so'mni"], "scene", bg="bg_tashkent_exchange", crop="left", ev=[T([73, "so'mni"], "SO'MNI QO'LLAYDI"), T([73, "yengillashtiradi"], "ISH MUAMMOSINI YENGILLASHTIRADI", True)])
 beat([74, "Ikkinchi"], "scene", bg="bg_airport_departure", crop="left", ev=[T([74, "kuchli"], "2-FIKR: ENG KUCHLI YOSH ISHCHILAR", True)])
