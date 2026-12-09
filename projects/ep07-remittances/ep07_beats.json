@@ -50,6 +50,7 @@
    }
   ]
  },
+ "yt_bar": false,
  "ui": {
   "subscribe": "OBUNA BO'LING",
   "subscribed": "OBUNA BO'LDINGIZ",
@@ -1046,7 +1047,17 @@
      "text": "100 SO'M — ISHLAB CHIQARAMIZ",
      "x": 0.36,
      "y": 0.4
-    },
+    }
+   ]
+  },
+  {
+   "at": [
+    26,
+    "chet"
+   ],
+   "type": "scene",
+   "bg": "bg_send_money",
+   "ev": [
     {
      "at": [
       26,
@@ -1054,8 +1065,6 @@
      ],
      "k": "tag",
      "text": "+14 SO'M — CHET ELDAN",
-     "x": 0.36,
-     "y": 0.56,
      "fg": "red"
     }
    ]
@@ -1088,10 +1097,20 @@
       "obuna"
      ],
      "k": "subscribe",
-     "x": 0.3,
-     "y": 0.55
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 3.4
     }
    ]
+  },
+  {
+   "at": [
+    28,
+    "Davom"
+   ],
+   "type": "scene",
+   "bg": "s_bank",
+   "ev": []
   },
   {
    "at": [
@@ -2071,6 +2090,24 @@
      ],
      "k": "label",
      "text": "2026 · 1-YARIM YIL"
+    }
+   ]
+  },
+  {
+   "at": [
+    58,
+    "rasmiy"
+   ],
+   "type": "scene",
+   "bg": "bg_construction_moscow",
+   "ev": [
+    {
+     "at": [
+      58,
+      "rasmiy"
+     ],
+     "k": "tag",
+     "text": "RASMIY HISOB"
     },
     {
      "at": [
@@ -3073,16 +3110,43 @@
        "value": 9.9
       }
      ]
+    }
+   ]
+  },
+  {
+   "at": [
+    83,
+    "millionlab"
+   ],
+   "type": "scene",
+   "bg": "bg_family_home",
+   "ev": [
+    {
+     "at": [
+      83,
+      "millionlab"
+     ],
+     "k": "tag",
+     "text": "MILLIONLAB OILA UCHUN"
     },
     {
      "at": [
       83,
       "asosiy"
      ],
+     "k": "tag",
+     "text": "ASOSIY DAROMAD",
+     "fg": "red"
+    },
+    {
+     "at": [
+      83,
+      "xizmat"
+     ],
      "k": "stamp",
      "text": "JUDA MUHIM",
-     "x": 0.84,
-     "y": 0.22
+     "x": 0.26,
+     "y": 0.24
     }
    ]
   },
@@ -3282,6 +3346,15 @@
      "x": 0.36,
      "y": 0.55,
      "fg": "red"
+    },
+    {
+     "at": [
+      88,
+      "sizningcha"
+     ],
+     "k": "like",
+     "x": 0.82,
+     "y": 0.2
     }
    ]
   },
@@ -3358,8 +3431,9 @@
       "obuna"
      ],
      "k": "subscribe",
-     "x": 0.455,
-     "y": 0.35
+     "x": 0.47,
+     "y": 0.35,
+     "dur": 3.4
     }
    ]
   }

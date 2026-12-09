@@ -76,9 +76,10 @@ beat([24, "Ya'ni"], "object", ev=[L([24, "Ya'ni"], "TOJIKISTON IQTISODI"),
 beat([25, "Qirg'izistonda"], "object", ev=[L([25, "Qirg'izistonda"], "O'TKAZMALAR, YIM'GA NISBATAN"),
      BARS([25, "Qirg'izistonda"], [{"label": "TOJIKISTON", "value": 45}, {"label": "QIRG'IZISTON", "value": 24, "at": [25, "24"]},
                                     {"label": "O'ZBEKISTON", "value": 14, "hl": True, "at": [25, "14"]}], suffix="%")])
-beat([26, "Oddiy"], "object", ev=[M([26, "Oddiy"], "p_banknotes"), T([26, "100"], "100 SO'M — ISHLAB CHIQARAMIZ", x=.36, y=.4),
-     T([26, "14"], "+14 SO'M — CHET ELDAN", True, x=.36, y=.56)])
-beat([27, "Shu"], "object", sfx=[[0, "ding"]], ev=[M([27, "Shu"], "p_pointer"), {"at": [27, "obuna"], "k": "subscribe", "x": .3, "y": .55}])
+beat([26, "Oddiy"], "object", ev=[M([26, "Oddiy"], "p_banknotes"), T([26, "100"], "100 SO'M — ISHLAB CHIQARAMIZ", x=.36, y=.4)])
+beat([26, "chet"], "scene", bg="bg_send_money", ev=[T([26, "14"], "+14 SO'M — CHET ELDAN", True)])
+beat([27, "Shu"], "object", sfx=[[0, "ding"]], ev=[M([27, "Shu"], "p_pointer"), {"at": [27, "obuna"], "k": "subscribe", "x": .4, "y": .45, "dur": 3.4}])
+beat([28, "Davom"], "scene", bg="s_bank", ev=[])
 # ---------------- 2-qism: nega odamlar ketadi ----------------
 beat([29, "Xo'sh"], "chapter", num="2-QISM", title="NEGA ODAMLAR KETADI?")
 beat([30, "Asosiy"], "scene", bg="bg_airport_departure", ev=[T([30, "farq"], "ASOSIY SABAB: MAOSH FARQI", True)])
@@ -127,7 +128,8 @@ beat([55, "qishloq"], "object", ev=[L([55, "qishloq"], "QISHLOQ XO'JALIGI · CHE
      BARS([55, "qishloq"], [{"label": "OLDIN", "value": 50}, {"label": "ENDI", "value": 40, "color": "red", "at": [55, "40"]}], suffix="%")])
 beat([56, "Moskvadan"], "scene", bg="bg_taxi_night", ev=[T([56, "spirtli"], "SPIRTLI ICHIMLIK, TAMAKI SAVDOSIDA ISHLASH", True), ST([56, "taqiqlandi"], "TAQIQ")])
 beat([57, "Davlat"], "scene", bg="bg_clinic_reception", ev=[T([57, "sug'urtasidan"], "DAVLAT TIBBIY SUG'URTASI"), T([57, "besh"], "3 YIL → 5 YIL", True)])
-beat([58, "Natijada"], "scene", bg="bg_train_migrants", ev=[L([58, "Natijada"], "2026 · 1-YARIM YIL"), T([58, "13"], "-13%+", True)])
+beat([58, "Natijada"], "scene", bg="bg_train_migrants", ev=[L([58, "Natijada"], "2026 · 1-YARIM YIL")])
+beat([58, "rasmiy"], "scene", bg="bg_construction_moscow", ev=[T([58, "rasmiy"], "RASMIY HISOB"), T([58, "13"], "-13%+", True)])
 beat([58, "million"], "scene", bg="bg_airport_departure", crop="right", ev=[T([58, "million"], "1,18 MLN KISHI", True)])
 beat([59, "Bu"], "scene", bg="bg_tashkent_far", ev=[T([59, "Toshkent"], "> TOSHKENT AHOLISINING 1/3 QISMI", True)])
 beat([60, "Rossiyadan"], "object", ev=[L([60, "Rossiyadan"], "ROSSIYA ULUSHI · 2026, 1-CHORAK"),
@@ -174,17 +176,18 @@ beat([81, "Uchinchidan"], "scene", bg="bg_youth_jobs", ev=[T([81, "yaxshi"], "3.
 # ---------------- Javob ----------------
 beat([82, "Demak"], "title", title="JAVOB", title2="PUL O'TKAZMALARI QANCHALIK MUHIM?")
 beat([83, "Juda"], "object", ev=[L([83, "Juda"], "VALYUTA MANBALARI, MLRD $"),
-     BARS([83, "oltin"], [{"label": "O'TKAZMALAR", "value": 18.9, "text": "18,9", "hl": True}, {"label": "OLTIN EKSPORTI", "value": 9.9}]), ST([83, "asosiy"], "JUDA MUHIM", x=.84, y=.22)])
+     BARS([83, "oltin"], [{"label": "O'TKAZMALAR", "value": 18.9, "text": "18,9", "hl": True}, {"label": "OLTIN EKSPORTI", "value": 9.9}])])
+beat([83, "millionlab"], "scene", bg="bg_family_home", ev=[T([83, "millionlab"], "MILLIONLAB OILA UCHUN"), T([83, "asosiy"], "ASOSIY DAROMAD", True), ST([83, "xizmat"], "JUDA MUHIM", x=.26, y=.24)])
 beat([84, "Agar"], "object", ev=[M([84, "Agar"], "p_newspaper"), T([84, "oilalar"], "1. OILALAR", x=.36, y=.42), T([84, "kursi"], "2. SO'M KURSI", True, x=.36, y=.57)])
 beat([85, "Shuning"], "map", bg="map_world", ev=[PIN([85, "Shuning"], UZ), AR([85, "bog'liqlikni"], RU, UZ), AR([85, "kamaytirish"], UK, UZ), AR([85, "kamaytirish"], KR, UZ),
      AR([85, "kamaytirish"], TR, UZ), T([85, "bog'liqlikni"], "BITTA DAVLATGA BOG'LIQLIK ↓", True)])
 beat([85, "uyda"], "scene", bg="bg_youth_jobs", crop="left", ev=[T([85, "yaxshi"], "UYDA YAXSHI ISH ↑", True)])
 beat([86, "Pul"], "title", title="PUL O'TKAZMALARI HAQIDA MEN HAM BILMAS EDIM", title2="ENDI ESA HAMMAMIZ BILAMIZ")
 beat([88, "Ana"], "object", ev=[M([88, "Ana"], "p_scale"), T([88, "foyda"], "FOYDAMI...", x=.36, y=.38),
-     T([88, "keltiradimi"], "...YOKI ZARARMI?", True, x=.36, y=.55)])
+     T([88, "keltiradimi"], "...YOKI ZARARMI?", True, x=.36, y=.55), {"at": [88, "sizningcha"], "k": "like", "x": .82, "y": .2}])
 beat([89, "Fikringizni"], "scene", bg="s_office", vfocus=.3, ev=[T([89, "izohlarda"], "IZOHDA YOZING", True)])
 beat([90, "Keyingi"], "object", ev=[M([90, "Keyingi"], "p_banknotes"), T([90, "banklar"], "KEYINGI QISM:", x=.36, y=.42), T([90, "yaratishini"], "BANKLAR PULNI QANDAY YARATADI?", True, x=.36, y=.57)])
-beat([91, "O'tkazib"], "end", pose=1, ev=[{"at": [91, "obuna"], "k": "subscribe", "x": .455, "y": .35}])
+beat([91, "O'tkazib"], "end", pose=1, ev=[{"at": [91, "obuna"], "k": "subscribe", "x": .47, "y": .35, "dur": 3.4}])
 
 VF = {}
 for _d in B:
@@ -195,7 +198,7 @@ cfg = {"layers": "layers", "auto_skip": ["remittance", "2025-yil", "2026-yil", "
        "music": {"curious": "../../assets/music/curious.mp3", "dramatic": "../../assets/music/dramatic.mp3", "calm": "../../assets/music/calm.mp3"},
        "mascot": {"img": "mascot_v2", "parts": 4, "full_body": True,
                   "more": [{"img": f"mascot_v3{s_}_{i_}", "parts": 1} for s_ in "ab" for i_ in range(4)]},
-       "ui": {"subscribe": "OBUNA BO'LING", "subscribed": "OBUNA BO'LDINGIZ", "like": "LAYK", "next": "KEYINGI VIDEO"},
+       "yt_bar": False, "ui": {"subscribe": "OBUNA BO'LING", "subscribed": "OBUNA BO'LDINGIZ", "like": "LAYK", "next": "KEYINGI VIDEO"},
        "sentences": S, "beats": B,
        "shorts": [{"name": "hook", "from": [0, "Har"], "to": [9, "Va"], "hook": ""},
                   {"name": "tajik", "from": [22, "Ba'zi"], "to": [26, "Oddiy"], "hook": "IQTISODNING YARMI CHET ELDAN"},

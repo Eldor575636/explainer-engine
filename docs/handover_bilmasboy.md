@@ -10,6 +10,12 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - Release-day reminders are scheduled tasks bound to the old big chat; the owner's manual YouTube Studio checklist is in CLAUDE.md.
 
 ## Next: E07 Remittances (release Fri Dec 18)
+- 2026-12-09: owner edited the script (11 lines, still 92 sentences) and it is on the Mac; voice text regenerated (~8.5k chars).
+  Fact fixes: Russia rule = migrants barred from WORKING in alcohol/tobacco sales outside Moscow; 1.18m = more than 1/3 of Tashkent.
+  Owner tried his own YouTube like/subscribe/bell clip (fx.YTBar), then chose the engine's drawn button for now: E07 cfg yt_bar False.
+  4 long beats split with existing layers (no new pictures): 26 'chet' bg_send_money, 28 'Davom' s_bank, 58 'rasmiy'
+  bg_construction_moscow, 83 'millionlab' bg_family_home. Estimated timing: no beat >10 s. Waiting: owner 'go' for voice +
+  answer on two wordings (s84 'davlat so'm kursi', s26 'qo'shimcha qiymat').
 - `projects/ep07-remittances/`: script.txt (Uzbek, 92 sentences), sources.md, ep07_sentences.json, ep07_voice.json,
   ep07_voice_chunks.json (6 parts, 8,339 chars; intro lines 10-12 are spliced from assets/voice/intro_bilmas_v2.mp3).
 - Owner has NOT reviewed the script yet (Mac copy unchanged since Nov 17: Explainer/AI Bilmas Boy/Season 1/E07 Remittances/1 Script).
