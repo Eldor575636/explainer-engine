@@ -30,7 +30,7 @@ Read CLAUDE.md first; this file is only the current status and next steps.
   NEW LIMIT: vidIQ free plan = 3 YouTube uploads/day. Shorts 3-5 YouTube parts are saved drafts, publish after midnight PT Dec 10;
   Shorts 6-7 after midnight Dec 11 (session reminders set). From E08 on, spread YouTube uploads over 3 days or upload by hand.
   NOT DONE: Telegram (Dec 18 04:15 announcement + 7 Shorts) and Facebook Reels: Claude in Chrome now caps an upload at 3.8 MB
-  per file (Shorts are 8-14 MB) and Telegram's attach input ignored the uploaded thumbnail. UPDATE 2026-12-10: Telegram DONE via Chrome (paste method, see CLAUDE.md): announcement Dec 18 04:15 + 7 Shorts (540p cover copies) Dec 18-24 06:00. The tg_poster zip for Ava must NOT be used for E07 (would double-post). YouTube Shorts 3-5 uploaded Dec 10; 6-7 upload after midnight Dec 11. FB Reels still open.
+  per file (Shorts are 8-14 MB) and Telegram's attach input ignored the uploaded thumbnail. UPDATE 2026-12-10: Telegram DONE via Chrome (paste method, see CLAUDE.md): announcement Dec 18 04:15 + 7 Shorts (540p cover copies) Dec 18-24 06:00. The tg_poster zip for Ava must NOT be used for E07 (would double-post). YouTube Shorts 3-5 uploaded Dec 10; 6-7 upload after midnight Dec 11. FB: no separate Reels any more (IG crosspost covers FB; owner 2026-12-10).
   Telegram announcement text (same format as E05): "7-qism chiqdi! 💸 / Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib
   kelmoqda. / 18,9 milliard dollar, Tojikiston, Rossiyaning yangi qoidalari va yangi yo'nalishlar. / 👉 https://youtu.be/-8O2uuwX754 /
   Bilmaganimizni birga bilib olamiz. / Hamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com)."

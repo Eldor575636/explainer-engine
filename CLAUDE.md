@@ -392,6 +392,13 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
 
 ## Facebook Reels via Meta Business Suite (2026-11-16)
 
+- DECISION 2026-12-10 (owner): NO separate Facebook-only Reels from E07 on. Every Instagram Reel posted via vidIQ is auto-crossposted
+  to the Bilmas Boy FB Page and gets 3-6x the views of the Business Suite copy (Dec 7-9: 4,514/2,062/3,769 vs 1,049/585/645).
+  E07's four FB-only Reels were moved to Drafts; old duplicates are kept. If FB Reels are ever needed again: Business Suite builds its
+  file picker on click, so add a temporary input, file_upload into it, and hand the File to the picker by patching
+  HTMLInputElement.prototype.click; check the step (Create/Edit/Share) before every Next click, because a late page load once put a click
+  on Share and published a Reel immediately (deleted, Dec 10).
+
 - vidIQ never imports the Bilmas Boy Page (only Pages the profile manages directly), so FB Reels are scheduled in Business Suite
   (reels_composer?asset_id=1417098538157897): untick Instagram in "Post to" every time, first suggested thumbnail = cover,
   turn off auto closed captions, Schedule 06:00 America/Los_Angeles. Caption ends with the @california.uzbek partners line.
