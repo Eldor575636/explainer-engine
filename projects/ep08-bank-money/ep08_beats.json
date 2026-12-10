@@ -349,7 +349,10 @@
    ],
    "type": "scene",
    "bg": "s_bank",
-   "vfocus": 0.6,
+   "vfocus": [
+    0.28,
+    0.62
+   ],
    "ev": [
     {
      "at": [
@@ -606,9 +609,36 @@
     17,
     "2026-yil"
    ],
+   "type": "scene",
+   "bg": "bg_cash_vs_digital",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      17,
+      "O'zbekistonda"
+     ],
+     "k": "flag",
+     "code": "uz"
+    },
+    {
+     "at": [
+      17,
+      "2026-yil"
+     ],
+     "k": "label",
+     "text": "2026-YIL, SENTABR"
+    }
+   ]
+  },
+  {
+   "at": [
+    17,
+    "437"
+   ],
    "type": "number",
    "prop": "prop_banknote_stack",
-   "value": "437,7 TRLN SO'M",
+   "value": "437,7 TRLN SÖM",
    "sub": "O'ZBEKISTON · PUL MASSASI · 2026",
    "show": [
     17,
@@ -675,11 +705,22 @@
      ],
      "k": "tag",
      "text": "$23,4 TRLN — PUL MASSASI"
-    },
+    }
+   ]
+  },
+  {
+   "at": [
+    19,
+    "naqd"
+   ],
+   "type": "scene",
+   "bg": "bg_fed_building",
+   "crop": "right",
+   "ev": [
     {
      "at": [
       19,
-      "2"
+      "naqd"
      ],
      "k": "tag",
      "text": "$2,5 TRLN — NAQD",
@@ -795,6 +836,10 @@
      "text": "KREDIT QAYERDAN KELADI?",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.75
    ]
   },
   {
@@ -1051,6 +1096,10 @@
      "k": "tag",
      "text": "MAKTAB · UNIVERSITET"
     }
+   ],
+   "vfocus": [
+    0.22,
+    0.55
    ]
   },
   {
@@ -1393,7 +1442,7 @@
    ],
    "type": "number",
    "prop": "prop_banknote_stack",
-   "value": "+100 MLN SO'M",
+   "value": "+100 MLN SÖM",
    "sub": "YANGI PUL PAYDO BO'LDI",
    "show": [
     48,
@@ -1528,6 +1577,10 @@
      "k": "tag",
      "text": "PROF. RICHARD VERNER"
     }
+   ],
+   "vfocus": [
+    0.35,
+    0.76
    ]
   },
   {
@@ -1696,6 +1749,24 @@
      "k": "tag",
      "text": "2. BANK KAPITALI",
      "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    59,
+    "ayni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      59,
+      "ayni"
+     ],
+     "k": "mascot",
+     "pose": "p_book",
+     "side": "right"
     },
     {
      "at": [
@@ -1703,7 +1774,10 @@
       "talab"
      ],
      "k": "tag",
-     "text": "QONUN TALABI"
+     "text": "QONUN TALABI: YETARLI KAPITAL",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
     }
    ]
   },
@@ -1714,7 +1788,7 @@
    ],
    "type": "number",
    "prop": "prop_banknote_stack",
-   "value": "500 MLRD SO'M",
+   "value": "500 MLRD SÖM",
    "sub": "O'ZBEKISTON · MINIMAL USTAV KAPITALI",
    "show": [
     60,
@@ -1963,6 +2037,10 @@
      "text": "OMONAT KAFOLATI",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.6
    ]
   },
   {
@@ -2009,7 +2087,7 @@
    ],
    "type": "number",
    "prop": "prop_banknote_stack",
-   "value": "200 MLN SO'M",
+   "value": "200 MLN SÖM",
    "sub": "O'ZBEKISTON · 1 OMONATCHI · 1 BANK",
    "show": [
     73,
@@ -2132,6 +2210,10 @@
      "text": "≈ 208 MLRD SO'M",
      "fg": "red"
     }
+   ],
+   "vfocus": [
+    0.3,
+    0.72
    ]
   },
   {
@@ -2213,16 +2295,44 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "at": [
+    80,
+    "ya'ni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      80,
+      "ya'ni"
+     ],
+     "k": "mascot",
+     "pose": "p_calculator",
+     "side": "right"
     },
     {
      "at": [
       80,
       "37"
      ],
-     "k": "stamp",
+     "k": "bigtext",
      "text": "+37%",
-     "x": 0.84,
-     "y": 0.25
+     "x": 0.36,
+     "y": 0.42
+    },
+    {
+     "at": [
+      80,
+      "oshdi"
+     ],
+     "k": "tag",
+     "text": "BIR YILDA",
+     "x": 0.36,
+     "y": 0.62
     }
    ]
   },
@@ -2566,7 +2676,18 @@
      ],
      "k": "label",
      "text": "ISLOMIY MOLIYA"
-    },
+    }
+   ]
+  },
+  {
+   "at": [
+    93,
+    "ya'ni"
+   ],
+   "type": "scene",
+   "bg": "bg_real_trade",
+   "crop": "right",
+   "ev": [
     {
      "at": [
       93,

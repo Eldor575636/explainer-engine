@@ -227,7 +227,7 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
 - Owner (2026-12-09): every `subscribe` event now plays Eldor's own YouTube like + subscribe + bell clip (the one on the poem
   videos; Mac: Media Projects/00 Content Center/Shared Assets/Follow buttons). Keyed once into assets/follow_buttons/yt_bar_rgba.npz
   (fx.YTBar, 7.6 s, clip audio muted, engine pop/click/click/bell at 0.3/2.95/4.25/5.25 s). Default on; cfg `yt_bar: false` = old
-  drawn button. Width `w` (16:9 default 0.34 W). Used at the mid-video ask (put it in empty space, E07: x .3 y .55) and on the end
+  drawn button. Owner (E07, 2026-12-10): back to the drawn button; E07 and E08 use `yt_bar: false`. Width `w` (16:9 default 0.34 W). Used at the mid-video ask (put it in empty space, E07: x .3 y .55) and on the end
   screen (x .455 y .35); the red ring + footer wait until the clip has finished. The clip already likes, so no separate like pill.
   Its origin/licence is not recorded yet (owner to note it in SOURCE.md there).
 - "Which topic next?" goes in the pinned comment and as end-screen text, not in the voice:
@@ -300,6 +300,7 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
 - Before every full render, audit one PREVIEW still per beat (end of beat, all events on) as numbered contact sheets,
   both 16:9 and 9:16. Look for: text over faces/subjects, words cut by the frame, missing glyphs, unreadable stamps.
 - Beat `tagpos: [x, y]` moves the default tag column (and auto-director tags) off faces; stamps take x/y.
+- Number beat values go through new_alphabet too (E08: "SO'M" showed with an apostrophe before 2026-12-10).
 - Fonts carry →←✓✗✔✘≈★ (copied from DejaVu by `fonts/patch_symbols.py`; originals in *.orig.ttf). ✓/✗ render as ✔/✘.
 - Bars: each item can have `at` (word trigger) so a bar rises when its number is spoken; set it for every chart.
 - Stamps (112 px) sit on a cream paper patch; bigtext (default 240) fits the frame around its x and gets a cream card on pictures.

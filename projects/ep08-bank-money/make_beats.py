@@ -53,10 +53,12 @@ beat([14, "Lekin"], "object", ev=[M([14, "Lekin"], "p_piggy"), T([14, "saqlab"],
 beat([15, "Demak"], "title", title="BUGUNGI MAVZU", title2="BANKLAR PULNI QANDAY YARATADI?")
 # ---------------- 1-qism ----------------
 beat([16, "Avval"], "chapter", num="1-QISM", title="PUL BUGUN QANDAY KO'RINISHDA?")
-beat([17, "2026-yil"], "number", prop="prop_banknote_stack", value="437,7 TRLN SO'M", sub="O'ZBEKISTON · PUL MASSASI · 2026", show=[17, "437"])
+beat([17, "2026-yil"], "scene", bg="bg_cash_vs_digital", crop="left", ev=[F([17, "O'zbekistonda"], "uz"), L([17, "2026-yil"], "2026-YIL, SENTABR")])
+beat([17, "437"], "number", prop="prop_banknote_stack", value="437,7 TRLN SÖM", sub="O'ZBEKISTON · PUL MASSASI · 2026", show=[17, "437"])
 beat([18, "Shundan"], "object", ev=[L([18, "Shundan"], "PUL MASSASI · 2026, SENTABR"),
      PIE([18, "76"], [{"label": "NAQD", "value": 17.5}, {"label": "BANK HISOBLARIDA", "value": 82.5}], x=.42, y=.55, r=.22)])
-beat([19, "AQShda"], "scene", bg="bg_fed_building", ev=[F([19, "AQShda"], "us"), T([19, "23"], "$23,4 TRLN — PUL MASSASI"), T([19, "2"], "$2,5 TRLN — NAQD", True)])
+beat([19, "AQShda"], "scene", bg="bg_fed_building", ev=[F([19, "AQShda"], "us"), T([19, "23"], "$23,4 TRLN — PUL MASSASI")])
+beat([19, "naqd"], "scene", bg="bg_fed_building", crop="right", ev=[T([19, "naqd"], "$2,5 TRLN — NAQD", True)])
 beat([20, "Ya'ni"], "object", ev=[L([20, "Ya'ni"], "AMERIKA · HAR $100"),
      BARS([20, "11"], [{"label": "NAQD", "value": 11, "hl": True}, {"label": "BANK HISOBLARIDA", "value": 89, "at": [20, "muomalada"]}], prefix="$")])
 beat([21, "Qolgani"], "scene", bg="bg_cash_vs_digital", crop="right", ev=[T([21, "elektron"], "ELEKTRON RAQAMLAR", True)])
@@ -91,7 +93,7 @@ beat([44, "Tasavvur"], "scene", bg="bg_car_loan", ev=[T([44, "100"], "100 MLN SO
 beat([45, "Bank"], "scene", bg="bg_bank_desk", ev=[T([45, "hisobidan"], "BOSHQALARNING HISOBI ✗", True)])
 beat([46, "U"], "scene", bg="bg_phone_card", crop="right", ev=[T([46, "hisobingizga"], "HISOBINGIZ: +100 MLN SO'M", True)])
 beat([47, "Shu"], "scene", bg="bg_ledger", ev=[T([47, "qarzdor"], "SIZ BANKKA QARZDORSIZ: 100 MLN")])
-beat([48, "Natijada"], "number", prop="prop_banknote_stack", value="+100 MLN SO'M", sub="YANGI PUL PAYDO BO'LDI", show=[48, "yangi"])
+beat([48, "Natijada"], "number", prop="prop_banknote_stack", value="+100 MLN SÖM", sub="YANGI PUL PAYDO BO'LDI", show=[48, "yangi"])
 beat([49, "Kreditni"], "object", ev=[M([49, "Kreditni"], "p_empty_wallet"), T([49, "qaytarganingizda"], "QARZ QAYTDI", x=.36, y=.38),
      T([49, "yo'q"], "→ PUL YO'Q BO'LDI", True, x=.36, y=.54)])
 beat([50, "Angliya"], "scene", bg="bg_boe_building", crop="right", ev=[T([50, "boylik"], "BOYLIK EMAS ✗"), T([50, "pul"], "PUL YARATADI ✓", True)])
@@ -104,8 +106,9 @@ beat([55, "Pul"], "scene", bg="bg_cash_vs_digital", crop="right", ev=[ST([55, "y
 beat([56, "O'shanda"], "object", ev=[M([56, "O'shanda"], "p_book"), T([56, "yo'qdan"], "PULNI YO'QDAN YARATADI", True, x=.36, y=.45)])
 beat([57, "Xo'sh"], "object", ev=[M([57, "Xo'sh"], "p_scale"), T([57, "cheksiz"], "NEGA CHEKSIZ EMAS?", True, x=.36, y=.45)])
 beat([58, "Birinchidan"], "scene", bg="bg_central_bank_control", ev=[T([58, "foiz"], "1. FOIZ STAVKASI", True)])
-beat([59, "Ikkinchidan"], "scene", bg="s_vault", vfocus=.6, ev=[T([59, "kapitalidan"], "2. BANK KAPITALI", True), T([59, "talab"], "QONUN TALABI")])
-beat([60, "Misol"], "number", prop="prop_banknote_stack", value="500 MLRD SO'M", sub="O'ZBEKISTON · MINIMAL USTAV KAPITALI", show=[60, "500"])
+beat([59, "Ikkinchidan"], "scene", bg="s_vault", vfocus=.6, ev=[T([59, "kapitalidan"], "2. BANK KAPITALI", True)])
+beat([59, "ayni"], "object", ev=[M([59, "ayni"], "p_book"), T([59, "talab"], "QONUN TALABI: YETARLI KAPITAL", True, x=.36, y=.45)])
+beat([60, "Misol"], "number", prop="prop_banknote_stack", value="500 MLRD SÖM", sub="O'ZBEKISTON · MINIMAL USTAV KAPITALI", show=[60, "500"])
 beat([61, "Uchinchidan"], "scene", bg="bg_small_business", ev=[T([61, "ishonchli"], "3. ISHONCHLI QARZ OLUVCHI", True)])
 # ---------------- 4-qism ----------------
 beat([62, "Umuman"], "chapter", num="4-QISM", title="TIZIMNING ZAIF JOYI")
@@ -121,7 +124,7 @@ beat([69, "Bu"], "number", prop="prop_dollar", value="$1 MLN+", sub="HAR SONIYAD
 beat([70, "Ertasi"], "scene", bg="bg_bank_closed", ev=[ST([70, "yopildi"], "YOPILDI")])
 beat([71, "Bunday"], "scene", bg="s_vault", ev=[T([71, "kafolatlaydi"], "OMONAT KAFOLATI", True)])
 beat([72, "AQShda"], "object", ev=[L([72, "AQShda"], "OMONAT KAFOLATI"), T([72, "250"], "AQSH: $250 000", x=.5, y=.38), T([72, "120"], "BRITANIYA: £120 000", x=.5, y=.52)])
-beat([73, "O'zbekistonda"], "number", prop="prop_banknote_stack", value="200 MLN SO'M", sub="O'ZBEKISTON · 1 OMONATCHI · 1 BANK", show=[73, "200"])
+beat([73, "O'zbekistonda"], "number", prop="prop_banknote_stack", value="200 MLN SÖM", sub="O'ZBEKISTON · 1 OMONATCHI · 1 BANK", show=[73, "200"])
 beat([74, "Xo'sh"], "scene", bg="bg_bank_closed", crop="right", ev=[T([74, "yopilsa"], "BANK YOPILSA?", True)])
 beat([75, "2026-yil"], "scene", bg="bg_tashkent_cb", ev=[L([75, "2026-yil"], "2026-YIL 15-YANVAR"), ST([75, "litsenziyasini"], "LITSENZIYA BEKOR")])
 beat([76, "Bankning"], "object", ev=[L([76, "Bankning"], "USTAV KAPITALI, MLRD SO'M"),
@@ -131,7 +134,8 @@ beat([78, "Omonatchilarning"], "number", prop="prop_banknote_stack", value="86%"
 # ---------------- Pul ko'payishi ----------------
 beat([79, "Banklar"], "scene", bg="bg_money_supply_up", ev=[T([79, "kredit"], "KREDIT ↑"), T([79, "ko'payadi"], "PUL ↑", True)])
 beat([80, "O'zbekistonda"], "object", ev=[L([80, "O'zbekistonda"], "PUL MASSASI, TRLN SO'M"),
-     BARS([80, "277"], [{"label": "2025 BOSHI", "value": 277}, {"label": "2026 BOSHI", "value": 379, "hl": True, "at": [80, "379"]}]), ST([80, "37"], "+37%", x=.84, y=.25)])
+     BARS([80, "277"], [{"label": "2025 BOSHI", "value": 277}, {"label": "2026 BOSHI", "value": 379, "hl": True, "at": [80, "379"]}])])
+beat([80, "ya'ni"], "object", ev=[M([80, "ya'ni"], "p_calculator"), BIG([80, "37"], "+37%", x=.36, y=.42), T([80, "oshdi"], "BIR YILDA", x=.36, y=.62)])
 beat([81, "Bu"], "scene", bg="bg_bank_card", ev=[T([81, "depozitlari"], "ASOSAN BANK DEPOZITLARI", True)])
 beat([82, "Agar"], "scene", bg="bg_bazaar", ev=[T([82, "narxlar"], "NARXLAR ↑", True)])
 beat([83, "Biz"], "object", ev=[M([83, "Biz"], "p_basket"), L([83, "inflyatsiya"], "5-QISM: INFLYATSIYA"), T([83, "YouTube"], "YOUTUBE'DA KO'RING", x=.36, y=.45)])
@@ -146,7 +150,8 @@ beat([90, "Natijada"], "object", ev=[L([90, "Natijada"], "REFERENDUM NATIJASI"),
      PIE([90, "75,7"], [{"label": "QARSHI", "value": 75.7}, {"label": "YOQLADI", "value": 24.3}], x=.42, y=.55, r=.22)])
 beat([91, "Ikkinchi"], "scene", bg="bg_small_business", crop="left", ev=[T([91, "biznes"], "2-FIKR: BIZNES"), T([91, "uy"], "UY · MASHINA", True)])
 beat([92, "Shveytsariya"], "scene", bg="bg_central_bank_control", crop="right", ev=[F([92, "Shveytsariya"], "ch"), T([92, "inflyatsiyani"], "INFLYATSIYANI BOSHQARISH QIYIN", True)])
-beat([93, "Bunday"], "scene", bg="bg_real_trade", ev=[L([93, "Islomiy"], "ISLOMIY MOLIYA"), T([93, "real"], "REAL TOVAR · SAVDO", True)])
+beat([93, "Bunday"], "scene", bg="bg_real_trade", ev=[L([93, "Islomiy"], "ISLOMIY MOLIYA")])
+beat([93, "ya'ni"], "scene", bg="bg_real_trade", crop="right", ev=[T([93, "real"], "REAL TOVAR · SAVDO", True)])
 # ---------------- Biz uchun ----------------
 beat([94, "Xo'sh"], "chapter", num="BIZ UCHUN", title="NIMA UCHUN MUHIM?")
 beat([95, "Birinchidan"], "object", ev=[M([95, "Birinchidan"], "p_piggy"), T([95, "qarzdir"], "1. OMONAT = BANKKA QARZ", True, x=.36, y=.38),
@@ -165,7 +170,14 @@ beat([105, "Fikringizni"], "scene", bg="s_office", vfocus=.3, ev=[T([105, "izohl
 beat([106, "Keyingi"], "object", ev=[M([106, "Keyingi"], "p_receipt"), T([106, "qarz"], "KEYINGI QISM:", x=.36, y=.42), T([106, "to'lashini"], "DAVLAT QARZINI KIM TO'LAYDI?", True, x=.36, y=.57)])
 beat([107, "O'tkazib"], "end", pose=1, ev=[{"at": [107, "obuna"], "k": "subscribe", "x": .47, "y": .35, "dur": 3.4}])
 
-VF = {}
+VF = {
+    (6, "Javob"): {"vfocus": [0.28, 0.62]},
+    (23, "Bankdan"): {"vfocus": [0.3, 0.75]},
+    (33, "maktab"): {"vfocus": [0.22, 0.55]},
+    (52, "2013-yilning"): {"vfocus": [0.35, 0.76]},
+    (71, "Bunday"): {"vfocus": [0.3, 0.6]},
+    (77, "Omonatlarni"): {"vfocus": [0.3, 0.72]},
+}
 for _d in B:
     if _d['type'] in ('scene', 'portrait', 'map'):
         _d.update(VF.get(tuple(_d['at']), {}))

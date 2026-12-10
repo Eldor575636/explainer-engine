@@ -678,7 +678,7 @@ def main():
                 shakes.append(b["t0"] + at + 0.14)
         if typ == "number":
             b["_prop"] = sticker(layers / f"{b['prop']}.jpg", cache, H * 0.55)
-            b["_val"] = text_sprite(b["value"], motion.ANTON, 300, MUSTARD, 12)
+            b["_val"] = text_sprite(new_alphabet(b["value"]), motion.ANTON, 300, MUSTARD, 12)
             b["_sub"] = seeded(motion.tag_sprite, new_alphabet(b["sub"]), 50)
             b["_show"] = wt(b["show"]) - b["t0"]
             sfx.append((b["t0"] + b["_show"], "thud"))
