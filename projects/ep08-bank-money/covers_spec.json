@@ -1,0 +1,44 @@
+[
+ {
+  "video": "/home/claude/work/ep08/E08_Banklar_va_pul_short_printed.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep08-bank-money/covers/raw_1_printed.png",
+  "tag": "83% ÇOP ETILMAGAN",
+  "out": "covers/E08_1_printed"
+ },
+ {
+  "video": "/home/claude/work/ep08/E08_Banklar_va_pul_short_loan.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep08-bank-money/covers/raw_2_loan.png",
+  "tag": "KREDIT QAYERDAN?",
+  "out": "covers/E08_2_loan"
+ },
+ {
+  "video": "/home/claude/work/ep08/E08_Banklar_va_pul_short_textbook.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep08-bank-money/covers/raw_3_textbook.png",
+  "tag": "DARSLIK ESKIRGAN",
+  "out": "covers/E08_3_textbook"
+ },
+ {
+  "video": "/home/claude/work/ep08/E08_Banklar_va_pul_short_werner.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep08-bank-money/covers/raw_4_werner.png",
+  "tag": "€200 000 TAJRIBA",
+  "out": "covers/E08_4_werner"
+ },
+ {
+  "video": "/home/claude/work/ep08/E08_Banklar_va_pul_short_bankrun.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep08-bank-money/covers/raw_5_bankrun.png",
+  "tag": "1 KUNDA $42 MLRD",
+  "out": "covers/E08_5_bankrun"
+ },
+ {
+  "video": "/home/claude/work/ep08/E08_Banklar_va_pul_short_yangibank.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep08-bank-money/covers/raw_6_yangibank.png",
+  "tag": "BANK YOPILSA?",
+  "out": "covers/E08_6_yangibank"
+ },
+ {
+  "video": "/home/claude/work/ep08/E08_Banklar_va_pul_short_debate.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep08-bank-money/covers/raw_7_debate.png",
+  "tag": "TAQIQLAŞMI?",
+  "out": "covers/E08_7_debate"
+ }
+]

@@ -54,6 +54,13 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - Next: owner approves script -> voice (6 parts, gen count 1) -> check_voice -> transcribe -> render -> 7 Shorts + covers,
   3 thumbnails A/B/C with topic mascot poses, quiz, upload texts, scheduling.
 
+## E08 Bank Money status (2026-12-10)
+- PRODUCED: owner's edited script (108 sentences) voiced (ElevenLabs 6 parts, 4,502 credits), render 10:00
+  (work/ep08/E08_Banklar_va_pul.mp4), 114 beats, 7 Shorts, thumbs A/B/C, 7 Shorts covers + _tiktok copies, upload_texts.txt
+  (titles, chapters, quiz, Shorts/Telegram captions). All on the Mac (E08 Bank Money/1-6 + E08_upload_texts.txt).
+- NOT YET: scheduling (needs owner yes): YouTube long Fri Dec 25 04:00 + Shorts Dec 25-31 06:00 via vidIQ (3 YouTube uploads/day
+  max), TikTok/IG with _tiktok copies, Telegram via Chrome paste method (540p copies). No FB-only Reels. Schedule xlsx rows/AB tests/Quizzes.
+
 ## Next scripts (written 2026-12-07, owner review pending)
 - E08 Bank Money (release Dec 25): projects/ep08-bank-money/ (master.md, sources.md, uz/script.txt 108 sentences ~8.1k chars,
   clips.md = 7 Shorts). E09 National Debt (release Jan 1): projects/ep09-national-debt/ (101 sentences ~7.5k chars).
