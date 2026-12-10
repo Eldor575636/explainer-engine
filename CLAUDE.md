@@ -374,6 +374,12 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   the upload tool caps at 10 MB; files must sit under /home/claude), captions pasted from the schedule's Telegram column with the
   real episode link, announcement at 4:15 AM with thumbnail A, Shorts at 6:00 AM. Telegram picks its own preview frame (no cover option on web).
   Wait ~8 s after each schedule click before the next upload, or captions merge into the draft. E03-E05 done (24 posts).
+- FIX 2026-12-10: Telegram ignores a file set on its hidden attach input (no trusted click), so no send window opens.
+  Working method: file_upload into the composer's hidden file input, catch the File with a capture-phase 'change' listener
+  (stopImmediatePropagation), then dispatch a ClipboardEvent('paste') with that File on the visible message input -> "Send Photo/
+  Video" window opens; paste the caption the same way (text/plain), then send button -> schedule picker (in Scheduled Messages
+  view the send button opens the picker directly). Upload cap 3.8 MB per file: Shorts go as 540p copies of the cover-opening
+  *_tiktok.mp4 (two-pass, ~3.4 MB, /home/claude/tg/enc540.sh). Splitting files to get around the cap is not allowed.
 - 2026-11-26: extra link-only posts (Short's YouTube link + same caption, ~06:08-06:11) appeared on Nov 16 and Nov 26. Not from
   our schedule (queue checked: one video post per day). Only other channel admin = the owner's VPS agent "Ava · CEO — HQ";
   it is the likely source (Nov 26 post came right after Ava's server came back from an outage). Fix is on Ava's side.
