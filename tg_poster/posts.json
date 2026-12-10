@@ -1,258 +1,108 @@
 {
- "note": "Times are UTC. Built from Bilmasboy_content_schedule.xlsx by make_posts.py.",
+ "note": "Times are UTC. E07: Shorts are video posts (Telegram fetches the mp4 from the URL) with a cover from photos/.",
  "posts": [
   {
-   "id": "E02_episode",
-   "at_utc": "2026-11-13T12:15:00",
-   "video_title": [
-    "Sanksiyalar qanday ishlaydi? Mir kartasidan 300 milliard dollargacha",
-    "Sanksiyalar ishlaydimi? Amerikaning eng kuchli quroli",
-    "Sanksiya nima va u O'zbekistonga qanday ta'sir qiladi?"
-   ],
-   "text": "2-qism chiqdi! 🎬\nSanksiyalar qanday ishlaydi va ular haqiqatan ishlaydimi?\nMir kartasi, Eron, Rossiyaning 300 milliard dollari va O'zbekiston.\n👉 {link}\nBilmaganimizni birga bilib olamiz.\n\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
-   "photo": "photos/E02_thumb_A.jpg"
-  },
-  {
-   "id": "E02_2_types",
-   "at_utc": "2026-11-14T14:05:00",
-   "video_title": "Sanksiyaning 4 turi",
+   "id": "E07_episode",
+   "at_utc": "2026-12-18T12:15:00",
    "full_title": [
-    "Sanksiyalar qanday ishlaydi? Mir kartasidan 300 milliard dollargacha",
-    "Sanksiyalar ishlaydimi? Amerikaning eng kuchli quroli",
-    "Sanksiya nima va u O'zbekistonga qanday ta'sir qiladi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "Embargo, shaxsiy, moliyaviy va eng kuchlisi: ikkilamchi sanksiyalar.\n{link}\nTo'liq video: {full}\n#sanksiya #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "photo": "photos/E07_thumb_A.jpg",
+   "text": "7-qism chiqdi! 💸\nMigrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda.\n18,9 milliard dollar, Tojikiston, Rossiyaning yangi qoidalari va yangi yo'nalishlar.\n👉 {full}\nBilmaganimizni birga bilib olamiz.\n\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   },
   {
-   "id": "E02_3_ofac",
-   "at_utc": "2026-11-15T14:05:00",
-   "video_title": "Nega Amerika sanksiyalari bunchalik kuchli?",
+   "id": "E07_1_hook",
+   "at_utc": "2026-12-18T14:00:00",
    "full_title": [
-    "Sanksiyalar qanday ishlaydi? Mir kartasidan 300 milliard dollargacha",
-    "Sanksiyalar ishlaydimi? Amerikaning eng kuchli quroli",
-    "Sanksiya nima va u O'zbekistonga qanday ta'sir qiladi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "Javob: dollar. Va Vashingtondagi bitta idora, OFAK.\n{link}\nTo'liq video: {full}\n#dollar #sanksiya #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FbvzPQ97OscGh7itaIMGXFRzbY/1eeda10e-d527-4dde-af38-f9e0df51f5de.mp4",
+   "cover": "photos/E07_1_hook.jpg",
+   "text": "2025-yilda chet eldagi yurtdoshlarimiz uyga 18,9 milliard dollar jo'natdi: oltin eksportidan qariyb ikki barobar ko'p. Lekin bu pulning to'rtdan uch qismi bitta davlatdan keladi.\nTo'liq video: {full}\n#pulotkazmalari #migratsiya #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   },
   {
-   "id": "E02_4_iran",
-   "at_utc": "2026-11-16T14:05:00",
-   "video_title": "Eron SWIFT'dan uzilganda nima bo'ldi?",
+   "id": "E07_2_tajik",
+   "at_utc": "2026-12-19T14:00:00",
    "full_title": [
-    "Sanksiyalar qanday ishlaydi? Mir kartasidan 300 milliard dollargacha",
-    "Sanksiyalar ishlaydimi? Amerikaning eng kuchli quroli",
-    "Sanksiya nima va u O'zbekistonga qanday ta'sir qiladi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "2012-yil: 30 ga yaqin bank tizimdan uzildi, neft eksporti yarmiga tushdi.\n{link}\nTo'liq video: {full}\n#eron #swift #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FbvzPQ97OscGh7itaIMGXFRzbY/d6ecdf57-a144-463c-b447-3664f48f90b2.mp4",
+   "cover": "photos/E07_2_tajik.jpg",
+   "text": "Jahon banki: 2024-yilda Tojikistonda pul o'tkazmalari iqtisodning (YIM) 45 foiziga teng bo'lgan. Qirg'izistonda 24, O'zbekistonda 14 foiz.\nTo'liq video: {full}\n#tojikiston #iqtisod #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   },
   {
-   "id": "E02_5_russia",
-   "at_utc": "2026-11-17T14:05:00",
-   "video_title": "300 milliard dollar qanday muzlatildi?",
+   "id": "E07_3_why",
+   "at_utc": "2026-12-20T14:00:00",
    "full_title": [
-    "Sanksiyalar qanday ishlaydi? Mir kartasidan 300 milliard dollargacha",
-    "Sanksiyalar ishlaydimi? Amerikaning eng kuchli quroli",
-    "Sanksiya nima va u O'zbekistonga qanday ta'sir qiladi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "Tarixdagi eng katta sanksiyalar va nega Rossiya iqtisodi qulamadi.\n{link}\nTo'liq video: {full}\n#rossiya #sanksiya #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FbvzPQ97OscGh7itaIMGXFRzbY/7ac605f3-9de1-4a02-9cf2-28732115b94d.mp4",
+   "cover": "photos/E07_3_why.jpg",
+   "text": "Maosh uydagidan bir necha barobar yuqori, uyda esa har yili mehnat bozoriga kiradigan yuz minglab yoshlarga yetarli ish o'rni yo'q. Migrantlarning 57 foizi Rossiyada, 15 foizi Qozog'istonda.\nTo'liq video: {full}\n#migratsiya #yoshlar #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   },
   {
-   "id": "E02_6_works",
-   "at_utc": "2026-11-18T14:05:00",
-   "video_title": "Sanksiyalar umuman ishlaydimi?",
+   "id": "E07_4_som",
+   "at_utc": "2026-12-21T14:00:00",
    "full_title": [
-    "Sanksiyalar qanday ishlaydi? Mir kartasidan 300 milliard dollargacha",
-    "Sanksiyalar ishlaydimi? Amerikaning eng kuchli quroli",
-    "Sanksiya nima va u O'zbekistonga qanday ta'sir qiladi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "Har uchtadan bittasigina maqsadiga erishgan. Kuba, Janubiy Afrika va oddiy odamlar.\n{link}\nTo'liq video: {full}\n#sanksiya #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FbvzPQ97OscGh7itaIMGXFRzbY/0fecf700-94d3-4be9-ba63-13608f2e2b4b.mp4",
+   "cover": "photos/E07_4_som.jpg",
+   "text": "Jahon banki: O'zbekistonda kambag'allik 9,6 foiz. Pul o'tkazmalari bo'lmaganida 16,8 foiz bo'lishi mumkin edi. Bu pul so'm kursini ham ushlab turadi.\nTo'liq video: {full}\n#kambagallik #som #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   },
   {
-   "id": "E02_7_uzbekistan",
-   "at_utc": "2026-11-19T14:05:00",
-   "video_title": "Sanksiyalar O'zbekistonga qanday ta'sir qiladi?",
+   "id": "E07_5_russia",
+   "at_utc": "2026-12-22T14:00:00",
    "full_title": [
-    "Sanksiyalar qanday ishlaydi? Mir kartasidan 300 milliard dollargacha",
-    "Sanksiyalar ishlaydimi? Amerikaning eng kuchli quroli",
-    "Sanksiya nima va u O'zbekistonga qanday ta'sir qiladi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "Mir kartalari, qora ro'yxatdagi kompaniyalar va migrantlar pul o'tkazmalari.\n{link}\nTo'liq video: {full}\n#ozbekiston #sanksiya #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FbvzPQ97OscGh7itaIMGXFRzbY/54114472-b35c-42b9-aefc-7d0afda8c53f.mp4",
+   "cover": "photos/E07_5_russia.jpg",
+   "text": "2026-yildan Moskvada patent qimmatladi, qurilishda kvota 50 foizgacha qisqardi, tibbiy sug'urta uchun endi 5 yil yashash kerak. Rossiyaga ishlashga borganlar 13 foizdan ko'proq kamaydi.\nTo'liq video: {full}\n#rossiya #migrantlar #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   },
   {
-   "id": "E03_episode",
-   "at_utc": "2026-11-20T12:15:00",
-   "video_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
-   ],
-   "text": "3-qism chiqdi! 🎬\nResurssiz kichik orol qanday qilib dunyoning eng boy davlatlaridan biriga aylandi?\nLi Kuan Yu, to'rt qaror va bu yo'lning narxi.\n👉 {link}\nBilmaganimizni birga bilib olamiz.\n\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
-   "photo": "photos/E03_thumb_A.jpg"
-  },
-  {
-   "id": "E03_1_hook",
-   "at_utc": "2026-11-20T14:05:00",
-   "video_title": "Mustaqillik kuni yig'lagan rahbar",
+   "id": "E07_6_newmap",
+   "at_utc": "2026-12-23T14:00:00",
    "full_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "1965-yil: Singapur mustaqil bo'ldi, lekin unda deyarli hech narsa yo'q edi.\n{link}\nTo'liq video: {full}\n#singapur #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FbvzPQ97OscGh7itaIMGXFRzbY/4f441652-09a0-431f-812b-39c53124b920.mp4",
+   "cover": "photos/E07_6_newmap.jpg",
+   "text": "Britaniyadan kelgan pul 2026-yilning birinchi yarmida 62 foizga oshdi. Janubiy Koreyada 102 ming, Turkiyada qariyb 70 ming O'zbekiston fuqarosi yashaydi.\nTo'liq video: {full}\n#britaniya #koreya #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   },
   {
-   "id": "E03_2_independence",
-   "at_utc": "2026-11-21T14:05:00",
-   "video_title": "Mustaqillikka majbur qilingan davlat",
+   "id": "E07_7_debate",
+   "at_utc": "2026-12-24T14:00:00",
    "full_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
+    "Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda",
+    "Pul o'tkazmalari to'xtasa O'zbekistonda nima bo'ladi?",
+    "19 milliard dollar: chet eldagi yurtdoshlarimiz iqtisodni qanday ushlab turibdi?"
    ],
-   "text": "Singapur mustaqillikni so'ramagan: uni Malayziya federatsiyadan chiqargan.\n{link}\nTo'liq video: {full}\n#singapur #tarix #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E03_3_doors",
-   "at_utc": "2026-11-22T14:05:00",
-   "video_title": "Singapur xorijiy sarmoyani qanday jalb qildi?",
-   "full_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
-   ],
-   "text": "Boshqalar xorijiy zavodlarni milliylashtirganda, Singapur \"Kelinglar!\" dedi.\n{link}\nTo'liq video: {full}\n#singapur #investitsiya #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E03_4_corruption",
-   "at_utc": "2026-11-23T14:05:00",
-   "video_title": "Korrupsiyaga qarshi Singapur usuli",
-   "full_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
-   ],
-   "text": "Halol ishlaganga yaxshi maosh, pora olganga qattiq jazo. Hatto vazirlarga ham.\n{link}\nTo'liq video: {full}\n#korrupsiya #singapur #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E03_5_housing",
-   "at_utc": "2026-11-24T14:05:00",
-   "video_title": "10 kishidan 8 tasi davlat qurgan uyda",
-   "full_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
-   ],
-   "text": "Ijara emas, sotib olish: Singapur qanday qilib uy egalari davlatiga aylandi.\n{link}\nTo'liq video: {full}\n#uyjoy #singapur #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E03_6_price",
-   "at_utc": "2026-11-25T14:05:00",
-   "video_title": "Singapur muvaffaqiyatining narxi",
-   "full_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
-   ],
-   "text": "Bir partiya, nazoratdagi OAV, qattiq qonunlar va hatto saqich taqiqi.\n{link}\nTo'liq video: {full}\n#singapur #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E03_7_lesson",
-   "at_utc": "2026-11-26T14:05:00",
-   "video_title": "Singapur va O'zbekiston: qanday saboq?",
-   "full_title": [
-    "Resurssiz kichik orol qanday boyib ketdi? Singapur va Li Kuan Yu",
-    "500 dollardan 80 ming dollargacha: Singapur mo'jizasi va uning narxi",
-    "Mustaqillik kuni yig'lagan bosh vazir: Li Kuan Yu Singapurni qanday qurdi?"
-   ],
-   "text": "Saboq yer ostida emas: qonun, korrupsiyaga qarshi kurash, ta'lim va investorga ishonch.\n{link}\nTo'liq video: {full}\n#ozbekiston #singapur #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E04_episode",
-   "at_utc": "2026-11-27T12:15:00",
-   "video_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "4-qism chiqdi! 💎\nNega bir parcha tosh uydan ham qimmat bo'lishi mumkin?\nDe Beers, \"A diamond is forever\" va laboratoriya olmoslari.\n👉 {link}\nBilmaganimizni birga bilib olamiz.\n\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
-   "photo": "photos/E04_thumb_A.jpg"
-  },
-  {
-   "id": "E04_1_hook",
-   "at_utc": "2026-11-27T14:05:00",
-   "video_title": "Ikki oylik maoshga olingan uzuk, yarim narx",
-   "full_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "Olmos uzukni sotib ko'ring: do'kon narxining yarmini ham bermaydi. Nega?\n{link}\nTo'liq video: {full}\n#olmos #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E04_2_cartel",
-   "at_utc": "2026-11-28T14:05:00",
-   "video_title": "Bitta kompaniya dunyo olmosining 90 foizini nazorat qilgan",
-   "full_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "De Beers qoidasi: ko'p qazib ol, oz-ozdan sot. Shunda olmos noyob ko'rinadi.\n{link}\nTo'liq video: {full}\n#debeers #tarix #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E04_3_ad",
-   "at_utc": "2026-11-29T14:05:00",
-   "video_title": "Mahsulot emas, g'oya sotgan reklama",
-   "full_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "1938-yil: De Beers do'konni emas, \"haqiqiy sevgi = olmos uzuk\" g'oyasini sotdi.\n{link}\nTo'liq video: {full}\n#reklama #marketing #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E04_4_forever",
-   "at_utc": "2026-11-30T14:05:00",
-   "video_title": "Dunyoni o'zgartirgan 4 so'z",
-   "full_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "1947-yil, \"A diamond is forever\". Bu shiorning ikkinchi, yashirin ma'nosi bor edi.\n{link}\nTo'liq video: {full}\n#olmos #reklama #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E04_5_japan",
-   "at_utc": "2026-12-01T14:05:00",
-   "video_title": "Yangi an'ana 20 yilda: Yaponiya va olmos uzuk",
-   "full_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "1960-yilda yapon kelinlarining 5 foizidan kami olmos uzuk olardi. 1981-yilda esa 60 foizi.\n{link}\nTo'liq video: {full}\n#yaponiya #olmos #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E04_6_blood",
-   "at_utc": "2026-12-02T14:05:00",
-   "video_title": "Qonli olmoslar va Rossiya olmoslariga taqiq",
-   "full_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "Urushni moliyalashtirgan olmoslar, Kimberli jarayoni va G7 taqiqi.\n{link}\nTo'liq video: {full}\n#olmos #sanksiya #bilmasboy\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
-  },
-  {
-   "id": "E04_7_lab",
-   "at_utc": "2026-12-03T14:05:00",
-   "video_title": "Laboratoriya olmosi bozorni qanday o'zgartirdi?",
-   "full_title": [
-    "Olmos abadiymi? Dunyodagi eng muvaffaqiyatli reklama hikoyasi",
-    "Olmos nega qimmat va nega uni qaytib sotib bo'lmaydi?",
-    "To'rtta so'z dunyoni o'zgartirdi: De Beers va olmos uzuk afsonasi"
-   ],
-   "text": "Amerikadagi yangi uzuklarning yarmidan ko'pida endi laboratoriya olmosi bor. De Beers esa sotuvda.\n{link}\nTo'liq video: {full}\n#olmos #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy"
+   "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FbvzPQ97OscGh7itaIMGXFRzbY/fa72fd3f-3627-4b3f-bb57-87eaae9cf1dd.mp4",
+   "cover": "photos/E07_7_debate.jpg",
+   "text": "Bir tomon: o'tkazmalar millionlab oilani kambag'allikdan saqlaydi. Ikkinchi tomon: eng kuchli yoshlar boshqa davlat iqtisodini quradi. Siz qaysi tarafdasiz?\nTo'liq video: {full}\n#bahs #migratsiya #bilmasboy #ozbekcha\nHamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com).\n@bilmas_boy",
+   "full_known": "https://youtu.be/-8O2uuwX754"
   }
  ]
 }

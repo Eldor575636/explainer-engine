@@ -53,3 +53,24 @@ Claude sends a new `posts.json` (and the new thumbnail in `photos/`). Replace th
 ## Not in scope
 - Telegram Stories: bots can't post channel Stories. Eldor posts those himself.
 - Instagram, TikTok, YouTube posting: separate.
+
+## UPDATE 2026-12-09: E07 (Remittances), Shorts now go out as VIDEO posts
+Replace `poster.py`, `posts.json` and add the new files in `photos/` (E07_thumb_A.jpg + E07_1_hook.jpg ... E07_7_debate.jpg).
+Keep `sent.json`. Nothing else changes (same cron line, same bot token).
+
+What is new:
+- Shorts are sent with `sendVideo`: Telegram downloads the mp4 itself from the `video` URL in posts.json (public CDN link,
+  8-15 MB each), the `cover` picture from photos/ is uploaded as the video's cover, and the text is the caption.
+- Every post waits until the full episode is public on YouTube (title match in the RSS feed, 3 titles tried). If it can't
+  match within 3 hours it posts anyway with the episode link already in posts.json (`full_known`).
+- A failed send is logged as `FAILED` and retried on the next run; it no longer stops the other posts.
+- Do not post anything else to @bilmas_boy for E07 (no extra link-only posts). Only what is in posts.json.
+
+Queue (San Francisco time):
+| Post | Time (SF) | Type |
+|---|---|---|
+| E07 episode announcement | Fri Dec 18, 4:15 AM | photo (thumbnail A) + caption + episode link |
+| E07 Shorts 1-7 | Dec 18-24, 6:00 AM daily | video + cover + caption + episode link |
+
+Before Dec 18: run `python3 poster.py --dry` and send Eldor the output (8 posts listed). Test sendVideo once on a private
+test channel if you can (any one Short, with its cover), so we know the bot API on the VPS accepts URL video + cover.

@@ -59,24 +59,39 @@ def find(titles, videos):
     return None
 
 
-def send(text, photo=None):
-    if DRY:
-        print("---- would post" + (f" with photo {photo}" if photo else "") + " ----\n" + text + "\n")
-        return
-    if photo:                                   # photo post with the text as caption (max 1024 chars)
-        path = os.path.join(HERE, photo); boundary = "----bilmasboy"
-        parts = []
-        for k, v in (("chat_id", CHANNEL), ("caption", text)):
-            parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
-        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; filename="{os.path.basename(path)}"\r\n'
+def multipart(fields, files):
+    boundary = "----bilmasboy"; parts = []
+    for k, v in fields.items():
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    for k, path in files.items():
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"; filename="{os.path.basename(path)}"\r\n'
                      f'Content-Type: image/jpeg\r\n\r\n'.encode() + open(path, "rb").read() + b"\r\n")
-        parts.append(f"--{boundary}--\r\n".encode())
-        req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendPhoto", b"".join(parts),
-                                     {"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    parts.append(f"--{boundary}--\r\n".encode())
+    return b"".join(parts), {"Content-Type": f"multipart/form-data; boundary={boundary}"}
+
+
+def send(text, photo=None, video=None, cover=None):
+    """photo: local jpg -> photo post. video: public https URL of the mp4 (Telegram fetches it, max 20 MB)
+    with cover: local jpg shown as the video's cover. Otherwise a text post. Text = caption (max 1024 chars)."""
+    if DRY:
+        print("---- would post" + (f" photo {photo}" if photo else "") + (f" video {video} cover {cover}" if video else "")
+              + " ----\n" + text + "\n")
+        return
+    if video:
+        fields = {"chat_id": CHANNEL, "caption": text, "video": video, "supports_streaming": "true",
+                  "width": "1080", "height": "1920"}
+        files = {}
+        if cover:
+            fields["cover"] = "attach://cover"; files["cover"] = os.path.join(HERE, cover)
+        body, head = multipart(fields, files)
+        req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendVideo", body, head)
+    elif photo:
+        body, head = multipart({"chat_id": CHANNEL, "caption": text}, {"photo": os.path.join(HERE, photo)})
+        req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendPhoto", body, head)
     else:
         req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendMessage",
                                      urllib.parse.urlencode({"chat_id": CHANNEL, "text": text}).encode())
-    r = json.loads(urllib.request.urlopen(req, timeout=60).read())
+    r = json.loads(urllib.request.urlopen(req, timeout=120).read())
     if not r.get("ok"):
         raise RuntimeError(r)
 
@@ -92,14 +107,17 @@ def main():
         if p["id"] in sent or p.get("skip") or (now < due and not DRY):
             continue
         videos = videos if videos is not None else feed()
-        link = p.get("link") or find(p["video_title"], videos)
+        link = p.get("link") or (find(p["video_title"], videos) if p.get("video_title") else None)
         full = p.get("full_link") or (find(p["full_title"], videos) if p.get("full_title") else None)
         late = now - due > GIVE_UP
-        if (not link or (p.get("full_title") and not full)) and not late and not DRY:
+        if ((p.get("video_title") and not link) or (p.get("full_title") and not full)) and not late and not DRY:
             print(p["id"], "video not live yet, will retry"); continue
         fallback = f"https://www.youtube.com/@{HANDLE}"
-        text = p["text"].replace("{link}", link or fallback).replace("{full}", full or fallback)
-        send(text, p.get("photo"))
+        text = p["text"].replace("{link}", link or p.get("link_known") or fallback).replace("{full}", full or p.get("full_known") or fallback)
+        try:
+            send(text, p.get("photo"), p.get("video"), p.get("cover"))
+        except Exception as e:                  # log and move on; it is retried on the next run
+            print(p["id"], "FAILED:", e); continue
         if not DRY:
             sent[p["id"]] = datetime.now(timezone.utc).isoformat()
             json.dump(sent, open(SENT, "w"), indent=1)
