@@ -24,6 +24,16 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - 2026-12-09: owner edited the script (11 lines, still 92 sentences) and it is on the Mac; voice text regenerated (~8.5k chars).
   Fact fixes: Russia rule = migrants barred from WORKING in alcohol/tobacco sales outside Moscow; 1.18m = more than 1/3 of Tashkent.
   Owner tried his own YouTube like/subscribe/bell clip (fx.YTBar), then chose the engine's drawn button for now: E07 cfg yt_bar False.
+- E07 SCHEDULING (2026-12-09): vidIQ: long video uploaded, public Dec 18 04:00 PST, https://youtu.be/-8O2uuwX754 (title A, thumb A).
+  YouTube Shorts 1 hook (https://youtu.be/HTdzC-vkhus) + 2 tajik (https://youtu.be/rAlfwB9DXTU) uploaded, public Dec 18/19 06:00.
+  TikTok + Instagram (collab california_uzbek): all 7 Shorts scheduled Dec 18-24 06:00 PST.
+  NEW LIMIT: vidIQ free plan = 3 YouTube uploads/day. Shorts 3-5 YouTube parts are saved drafts, publish after midnight PT Dec 10;
+  Shorts 6-7 after midnight Dec 11 (session reminders set). From E08 on, spread YouTube uploads over 3 days or upload by hand.
+  NOT DONE: Telegram (Dec 18 04:15 announcement + 7 Shorts) and Facebook Reels: Claude in Chrome now caps an upload at 3.8 MB
+  per file (Shorts are 8-14 MB) and Telegram's attach input ignored the uploaded thumbnail. Owner does these by hand, or Ava posts Telegram.
+  Telegram announcement text (same format as E05): "7-qism chiqdi! 💸 / Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib
+  kelmoqda. / 18,9 milliard dollar, Tojikiston, Rossiyaning yangi qoidalari va yangi yo'nalishlar. / 👉 https://youtu.be/-8O2uuwX754 /
+  Bilmaganimizni birga bilib olamiz. / Hamkorlarimiz: @california_uzbek va @bysmillahcom loyihalari (californiauzbek.com, bysmillah.com)."
   4 long beats split with existing layers (no new pictures): 26 'chet' bg_send_money, 28 'Davom' s_bank, 58 'rasmiy'
   bg_construction_moscow, 83 'millionlab' bg_family_home. Estimated timing: no beat >10 s. Waiting: owner 'go' for voice +
   answer on two wordings (s84 'davlat so'm kursi', s26 'qo'shimcha qiymat').
