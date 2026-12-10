@@ -10,6 +10,10 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - Release-day reminders are scheduled tasks bound to the old big chat; the owner's manual YouTube Studio checklist is in CLAUDE.md.
 
 ## Next: E07 Remittances (release Fri Dec 18)
+- 2026-12-09 night: owner OK'd E07 ('good enough'). Everything is on the Mac (FINAL render via Higgsfield CloudFront
+  media 5819ece8-f1e0-41e4-adff-c1d1c3e449f1, md5 6bef3d5b...; 6 Shorts + TikTok Instagram copies; 2 Pictures).
+  Schedule workbook updated (Posting calendar rows 62-71, AB tests, Quizzes, Season 1 plan E07-E14 to the new topics).
+  Waiting: owner yes to schedule on vidIQ (YouTube long + 7 Shorts, TikTok, IG), Telegram, FB Reels. Then E08.
 - 2026-12-09 (later): VOICE DONE (ElevenLabs flow PSzY7Uh7ScC2tgX3hxxy, 6 parts, 8,551 credits, takes in voice_takes.json;
   every sentence + number verified against a Whisper transcript; Whisper hallucinated 0:30-0:56, re-transcribed that slice).
   RENDER DONE: /home/claude/work/ep07/E07_Pul_otkazmalari.mp4 (9:38) + 7 Shorts (som/russia/debate re-cut after moving
