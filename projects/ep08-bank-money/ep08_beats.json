@@ -1,0 +1,3023 @@
+{
+ "layers": "layers",
+ "auto_skip": [
+  "2025-yil",
+  "2026-yil",
+  "AQSh",
+  "Northern",
+  "Silicon",
+  "YouTube"
+ ],
+ "music": {
+  "curious": "../../assets/music/curious.mp3",
+  "dramatic": "../../assets/music/dramatic.mp3",
+  "calm": "../../assets/music/calm.mp3"
+ },
+ "mascot": {
+  "img": "mascot_v2",
+  "parts": 4,
+  "full_body": true,
+  "more": [
+   {
+    "img": "mascot_v3a_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_3",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_3",
+    "parts": 1
+   }
+  ]
+ },
+ "yt_bar": false,
+ "ui": {
+  "subscribe": "OBUNA BO'LING",
+  "subscribed": "OBUNA BO'LDINGIZ",
+  "like": "LAYK",
+  "next": "KEYINGI VIDEO"
+ },
+ "sentences": [
+  "Telefoningizdagi bank kartasiga qarang.",
+  "U yerdagi pulning katta qismi hech qachon qog'oz pul sifatida chop etilmagan.",
+  "O'zbekistonda har 100 so'mning atigi 17 so'mi naqd pul ko'rinishida.",
+  "Qolgan 83 so'm faqat bank hisoblaridagi raqamlardan iborat.",
+  "Buyuk Britaniyada esa har 100 funtning atigi 3 funti banknota va tanga ko'rinishida.",
+  "Xo'sh, qolgan pulni kim yaratgan?",
+  "Javob ko'pchilikni hayron qoldiradi: uni oddiy tijorat banklari yaratadi.",
+  "Bugun bir professor, bank pulni qanday yaratishini isbotlash uchun 200 ming yevro qarz olganini ko'rasiz.",
+  "Shuningdek, Shveytsariya xalqidan banklarga pul yaratishni taqiqlash haqida so'ralganda ular nima deb javob berganini ham bilib olasiz.",
+  "Mening ismim Bilmas, negadir meni Bilmasboy deb tanishadi.",
+  "Bilganlarim meni boy qilgan bo'lsa, bilmaganlarim ustida hanuzgacha savollar so'rayman, izlanaman.",
+  "Hamda shu yo'lda topganlarimni siz bilan ulashib boraman.",
+  "O'tgan safar chet eldan keladigan pul o'tkazmalari O'zbekiston uchun qanchalik muhimligini bilib olgandik.",
+  "Bu jo'natma pullari ayni banklarga kelib tushadi, kartaga o'tadi va so'mga almashtiriladi.",
+  "Lekin bank pulni faqat saqlab berish faoliyati bilan cheklanmaydi.",
+  "Demak, bugungi mavzu: banklar pulni qanday yaratadi?",
+  "Avval bugungi pul qanday ko'rinishda ekanini ko'raylik.",
+  "2026-yil sentabr holatiga O'zbekistonda keng ma'nodagi pul massasi 437 trillion 700 milliard so'm bo'lgan.",
+  "Shundan naqd pul atigi 76 trillion 500 milliard so'm, ya'ni qariyb 17,5 foiz.",
+  "AQShda bu ulush yanada kichik: 23 trillion 400 milliard dollarlik pul massasining atigi 2 trillion 500 milliard dollari naqd pul ko'rinishida.",
+  "Ya'ni Amerikada har 100 dollarning qariyb 11 dollarigina naqd ko'rinishda muomalada.",
+  "Qolgani esa bank hisoblaridagi oddiy elektron raqamlar.",
+  "Endi bir savol beraman, javobini o'ylab ko'ring.",
+  "Bankdan kredit olganingizda, bu pul qayerdan keladi?",
+  "Birinchi variant: boshqa odamlarning bankdagi omonatlaridan.",
+  "Ikkinchi variant: Markaziy bank chop etgan puldan.",
+  "Uchinchi variant: bank uni o'sha zahoti yaratadi.",
+  "To'g'ri javob esa... uchinchi variant edi.",
+  "Buni Angliya banki 2014-yilda o'zining rasmiy maqolasida ochiq yozgan.",
+  "Unga ko'ra, bank kredit berganda qarz oluvchining hisobiga yangi depozit yozadi va shu bilan yangi pul paydo bo'ladi.",
+  "O'sha maqolada bu pul kredit berilishidan oldin hech qayerda mavjud bo'lmagani keltirilgan.",
+  "Shu o'rinda, bir soniya to'xtab: agar bunday mavzular sizga qiziq bo'lsa, kanalga obuna bo'lishni unutmang.",
+  "Davom etamiz.",
+  "Ko'pchiligimiz maktab yoki universitetda boshqacha tushuntirishni eshitganmiz.",
+  "Darsliklarga ko'ra, siz bankka 100 so'm qo'yasiz, bank uning 10 so'mini zaxirada saqlab, 90 so'mini boshqa odamga qarzga beradi.",
+  "Bu pul yana bankka qaytadi, bank uning bir qismini yana qarzga beradi va shu tarzda pul ko'payib boradi.",
+  "Bu nazariya pul multiplikatori deb ataladi.",
+  "Unga ko'ra, bankni majburiy zaxira normasi cheklab turadi.",
+  "Lekin amalda hammasi boshqacha.",
+  "AQShda 2020-yil 26-martdan boshlab majburiy zaxira normasi nolga tushirilgan.",
+  "Ya'ni Amerika banklari omonatlarning hech qanday qismini majburiy zaxirada saqlashi shart emas.",
+  "Shunga qaramay, ular cheksiz pul yaratib yubormadi.",
+  "Demak, banklarni boshqa narsalar cheklab turadi.",
+  "Unda bank pulni amalda qanday yaratadi?",
+  "Tasavvur qiling, siz bankdan mashina uchun 100 million so'm kredit oldingiz.",
+  "Bank hech kimning hisobidan pul olmaydi.",
+  "U shunchaki sizning hisobingizga 100 million so'm yozib qo'yadi.",
+  "Shu bilan birga, bank hujjatlarida siz bankka 100 million so'm qarzdor ekaningiz qayd etiladi.",
+  "Natijada iqtisodiyotda 100 million so'mlik yangi pul paydo bo'ladi.",
+  "Kreditni qaytarganingizda esa bu pul yo'q bo'lib ketadi.",
+  "Angliya banki buni shunday ta'riflaydi: banklar boylik emas, pul yaratadi.",
+  "Bu shunchaki nazariya emasmi, deb so'rashingiz mumkin.",
+  "2013-yilning avgust oyida nemis iqtisodchisi, professor Richard Verner buni amalda tekshirib ko'rdi.",
+  "U Germaniyadagi kichik bir bankdan 200 ming yevro qarz oldi va bankning ichki hisob-kitoblarini kuzatib bordi.",
+  "Natija aniq bo'ldi: bank bu pulni boshqa hisoblardan olmadi.",
+  "Pul kredit berilgan paytda yangidan paydo bo'ldi.",
+  "O'shanda Verner o'z maqolasida shunday xulosa qilgan: har bir bank pulni yo'qdan yaratadi va muomalaga kiritadi.",
+  "Xo'sh, unda nega banklar cheksiz pul yaratmaydi?",
+  "Birinchidan, Markaziy bank foiz stavkasini belgilaydi va kredit qanchalik qimmat bo'lishini boshqaradi.",
+  "Ikkinchidan, kredit qaytmasa, bank zararni o'z kapitalidan qoplaydi, ayni shuning uchun ham qonun banklardan doimo yetarli kapitalga ega bo'lishni talab qiladi.",
+  "Misol uchun, O'zbekistonda 2025-yildan boshlab bankning ustav kapitali kamida 500 milliard so'm bo'lishi kerak.",
+  "Uchinchidan, kredit berish uchun uni qaytara oladigan ishonchli qarz oluvchi kerak bo'ladi.",
+  "Umuman olganda, bu tizimning bitta zaif joyi bor.",
+  "Bank hisoblardagi pulning faqat kichik qismini naqd yoki tez sotiladigan aktiv ko'rinishida ushlab turadi.",
+  "Agar hamma omonatchilar bir vaqtda pulini so'rasa, hech bir bank bunga dosh berolmaydi.",
+  "Bunday holat bankdan ommaviy pul olib ketish deb ataladi.",
+  "2007-yil sentabrida Britaniyadagi \"Northern Rock\" banki oldida uzun navbatlar paydo bo'ldi.",
+  "Bu 1866-yildan beri Britaniyada bankdan ommaviy pul olib ketishning birinchi holati edi.",
+  "2023-yilning 9-martida esa Amerikadagi \"Silicon Valley Bank\" mijozlari bir kunda 42 milliard dollar olib chiqishga urindi.",
+  "Bu o'n soat davomida har soniyada 1 million dollardan ko'proq degani edi.",
+  "Ertasi kuni esa bank yopildi.",
+  "Bunday vahimani to'xtatish uchun davlatlar omonatlarni kafolatlaydi.",
+  "AQShda bir bankdagi omonat 250 ming dollargacha, Britaniyada esa 120 ming funtgacha kafolatlanadi.",
+  "O'zbekistonda yangi qonunga ko'ra bir omonatchiga bir bankda 200 million so'mgacha kafolat beriladi.",
+  "Xo'sh, bank yopilsa, omonatchilarning puli bilan amaliyotda nima sodir bo'ladi?",
+  "2026-yil 15-yanvarda Markaziy bank \"Yangi bank\"ning litsenziyasini chaqirib oldi.",
+  "Bankning ustav kapitali talab qilingan 500 milliard so'm o'rniga 355 milliard so'm bo'lgan.",
+  "Omonatlarni kafolatlash agentligi 31 ming 500 nafar omonatchiga 208 milliard so'm atrofida kompensatsiya ajratdi.",
+  "Omonatchilarning 86 foizi 11 ish kuni ichida pulini olish imkoniga ega bo'ldi.",
+  "Banklar ko'proq kredit bergan sari, iqtisodiyotdagi pul ham ko'payadi.",
+  "O'zbekistonda pul massasi 2025-yil davomida 277 trillion so'mdan 379 trillion so'mga, ya'ni 37 foizga oshdi.",
+  "Bu o'sishning asosiy qismi bank depozitlari hisobidan bo'lgan.",
+  "Agar pul tovar va xizmatlardan tezroq ko'paysa, narxlar o'sadi.",
+  "Biz bu haqda inflyatsiya mavzusidagi qismda batafsil gaplashgandik, u qismni YouTube sahifamizda tomosha qilishingiz mumkin.",
+  "Xullas, iqtisodchilar orasida bu borada juda katta bahs bor.",
+  "Bahs asosan bitta savol atrofida: banklarga pul yaratishni taqiqlash kerakmi?",
+  "Bir tomon fikricha, xususiy banklarga pul yaratish huquqini berish xavfli.",
+  "Ular foyda uchun haddan tashqari ko'p kredit beradi, bu esa narxlarning sun'iy ko'tarilishi va inqirozlarga olib keladi.",
+  "Ularning taklifi oddiy: pulni faqat Markaziy bank yaratsin.",
+  "2018-yil 10-iyunda Shveytsariya aynan shu g'oyani umumxalq referendumiga qo'ydi.",
+  "Natijada saylovchilarning 75,7 foizi bu taklifga qarshi ovoz berdi.",
+  "Ikkinchi tomon fikricha, bank krediti biznes ochish, uy va mashina sotib olish uchun zarur.",
+  "Shveytsariya Markaziy banki ham bunday tizim inflyatsiyani boshqarishni qiyinlashtirishini aytgan.",
+  "Bunday moliyalash tizimlaridan farqli ravishda, Islomiy moliya butunlay boshqa yondashuvni taklif qiladi: ya'ni moliyalash real tovar yoki savdo bilan bog'liq bo'lishi kerak.",
+  "Xo'sh, bu bizga nima uchun muhim?",
+  "Birinchidan, bankdagi omonatingiz aslida siz bankka bergan qarzdir, shuning uchun qonun uni qancha miqdorgacha kafolatlashini bilish muhim.",
+  "Ikkinchidan, kredit olganingizda bank yangi pul yaratadi, siz esa uni foizi bilan qaytarasiz.",
+  "Uchinchidan, butun mamlakatda kreditlar tez o'ssa, bu narxlarga ham ta'sir qiladi.",
+  "Demak, ko'rsatuv avvalidagi savolga qaytsak, kartangizdagi pulni kim yaratgan?",
+  "Uning katta qismini Markaziy bank emas, tijorat banklari kredit berish orqali yaratgan.",
+  "Markaziy bank esa foiz stavkalari va qoidalar orqali bu jarayonni boshqaradi.",
+  "Bu tizim iqtisodiyotga tez o'sish imkonini beradi, lekin ishonch yo'qolsa, juda tez qulashi ham mumkin.",
+  "Banklar pulni qanday yaratishi haqida men ham bilmas edim.",
+  "Endi esa hammamiz bilamiz.",
+  "Ana endi sizga savol: sizningcha, pulni faqat Markaziy bank yaratishi kerakmi yoki banklar bu huquqni saqlab qolishi kerakmi?",
+  "Fikringizni izohlarda yozib qoldiring.",
+  "Keyingi qismda esa davlatlar nega qarz olishini va bu qarzni oxir-oqibat kim to'lashini bilib olamiz.",
+  "O'tkazib yubormaslik uchun obuna bo'ling, qo'ng'iroqchani bosing va ko'rsatuvni do'stlaringizga ulashing."
+ ],
+ "beats": [
+  {
+   "at": [
+    0,
+    "Telefoningizdagi"
+   ],
+   "type": "scene",
+   "bg": "bg_phone_card",
+   "mood": "curious",
+   "ev": [
+    {
+     "at": [
+      0,
+      "kartasiga"
+     ],
+     "k": "tag",
+     "text": "KARTANGIZDAGI PUL"
+    }
+   ]
+  },
+  {
+   "at": [
+    1,
+    "U"
+   ],
+   "type": "scene",
+   "bg": "bg_money_press",
+   "ev": [
+    {
+     "at": [
+      1,
+      "chop"
+     ],
+     "k": "stamp",
+     "text": "CHOP ETILMAGAN"
+    }
+   ]
+  },
+  {
+   "at": [
+    2,
+    "O'zbekistonda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      2,
+      "O'zbekistonda"
+     ],
+     "k": "label",
+     "text": "O'ZBEKISTON · HAR 100 SO'M"
+    },
+    {
+     "at": [
+      2,
+      "17"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "NAQD",
+       "value": 17
+      },
+      {
+       "label": "BANK HISOBLARIDA",
+       "value": 83
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    3,
+    "Qolgan"
+   ],
+   "type": "scene",
+   "bg": "bg_cash_vs_digital",
+   "ev": [
+    {
+     "at": [
+      3,
+      "83"
+     ],
+     "k": "tag",
+     "text": "83 SO'M — FAQAT RAQAM",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    "Buyuk"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      4,
+      "Buyuk"
+     ],
+     "k": "flag",
+     "code": "gb"
+    },
+    {
+     "at": [
+      4,
+      "Buyuk"
+     ],
+     "k": "label",
+     "text": "BRITANIYA · HAR 100 FUNT"
+    },
+    {
+     "at": [
+      4,
+      "3"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "NAQD",
+       "value": 3,
+       "hl": true
+      },
+      {
+       "label": "BANK HISOBLARIDA",
+       "value": 97,
+       "at": [
+        4,
+        "banknota"
+       ]
+      }
+     ],
+     "suffix": " £"
+    }
+   ]
+  },
+  {
+   "at": [
+    5,
+    "Xo'sh"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      5,
+      "Xo'sh"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      5,
+      "kim"
+     ],
+     "k": "tag",
+     "text": "KIM YARATGAN?",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    6,
+    "Javob"
+   ],
+   "type": "scene",
+   "bg": "s_bank",
+   "vfocus": 0.6,
+   "ev": [
+    {
+     "at": [
+      6,
+      "tijorat"
+     ],
+     "k": "stamp",
+     "text": "TIJORAT BANKLARI",
+     "x": 0.66,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    7,
+    "Bugun"
+   ],
+   "type": "scene",
+   "bg": "bg_german_bank",
+   "ev": [
+    {
+     "at": [
+      7,
+      "professor"
+     ],
+     "k": "tag",
+     "text": "PROFESSOR"
+    },
+    {
+     "at": [
+      7,
+      "200"
+     ],
+     "k": "tag",
+     "text": "€200 000 QARZ",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    8,
+    "Shuningdek"
+   ],
+   "type": "scene",
+   "bg": "bg_swiss_vote",
+   "ev": [
+    {
+     "at": [
+      8,
+      "Shveytsariya"
+     ],
+     "k": "flag",
+     "code": "ch"
+    },
+    {
+     "at": [
+      8,
+      "taqiqlash"
+     ],
+     "k": "tag",
+     "text": "BANKLARGA TAQIQ?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    9,
+    "Mening"
+   ],
+   "type": "intro",
+   "pose": 3
+  },
+  {
+   "at": [
+    10,
+    "Bilganlarim"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      10,
+      "Bilganlarim"
+     ],
+     "k": "mascot",
+     "pose": "p_book",
+     "side": "right"
+    },
+    {
+     "at": [
+      10,
+      "Bilganlarim"
+     ],
+     "k": "tag",
+     "text": "BILIM = BOYLIK",
+     "x": 0.32,
+     "y": 0.3
+    },
+    {
+     "at": [
+      10,
+      "savollar"
+     ],
+     "k": "tag",
+     "text": "SO'RAYMAN",
+     "x": 0.32,
+     "y": 0.45
+    },
+    {
+     "at": [
+      10,
+      "izlanaman"
+     ],
+     "k": "tag",
+     "text": "IZLANAMAN",
+     "x": 0.32,
+     "y": 0.58
+    }
+   ]
+  },
+  {
+   "at": [
+    11,
+    "Hamda"
+   ],
+   "type": "scene",
+   "bg": "s_library",
+   "vfocus": 0.33,
+   "ev": [
+    {
+     "at": [
+      11,
+      "topganlarimni"
+     ],
+     "k": "tag",
+     "text": "TOPGANLARIMNI"
+    },
+    {
+     "at": [
+      11,
+      "ulashib"
+     ],
+     "k": "tag",
+     "text": "SIZ BILAN ULASHAMAN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    "O'tgan"
+   ],
+   "type": "scene",
+   "bg": "bg_send_money",
+   "ev": [
+    {
+     "at": [
+      12,
+      "O'tgan"
+     ],
+     "k": "label",
+     "text": "7-QISM: PUL O'TKAZMALARI"
+    }
+   ]
+  },
+  {
+   "at": [
+    13,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_card",
+   "ev": [
+    {
+     "at": [
+      13,
+      "banklarga"
+     ],
+     "k": "tag",
+     "text": "BANK"
+    },
+    {
+     "at": [
+      13,
+      "kartaga"
+     ],
+     "k": "tag",
+     "text": "→ KARTA"
+    },
+    {
+     "at": [
+      13,
+      "so'mga"
+     ],
+     "k": "tag",
+     "text": "→ SO'M",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    14,
+    "Lekin"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      14,
+      "Lekin"
+     ],
+     "k": "mascot",
+     "pose": "p_piggy",
+     "side": "right"
+    },
+    {
+     "at": [
+      14,
+      "saqlab"
+     ],
+     "k": "tag",
+     "text": "FAQAT SAQLAYDIMI?",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    15,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "BUGUNGI MAVZU",
+   "title2": "BANKLAR PULNI QANDAY YARATADI?"
+  },
+  {
+   "at": [
+    16,
+    "Avval"
+   ],
+   "type": "chapter",
+   "num": "1-QISM",
+   "title": "PUL BUGUN QANDAY KO'RINISHDA?"
+  },
+  {
+   "at": [
+    17,
+    "2026-yil"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "437,7 TRLN SO'M",
+   "sub": "O'ZBEKISTON · PUL MASSASI · 2026",
+   "show": [
+    17,
+    "437"
+   ]
+  },
+  {
+   "at": [
+    18,
+    "Shundan"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      18,
+      "Shundan"
+     ],
+     "k": "label",
+     "text": "PUL MASSASI · 2026, SENTABR"
+    },
+    {
+     "at": [
+      18,
+      "76"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "NAQD",
+       "value": 17.5
+      },
+      {
+       "label": "BANK HISOBLARIDA",
+       "value": 82.5
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    19,
+    "AQShda"
+   ],
+   "type": "scene",
+   "bg": "bg_fed_building",
+   "ev": [
+    {
+     "at": [
+      19,
+      "AQShda"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      19,
+      "23"
+     ],
+     "k": "tag",
+     "text": "$23,4 TRLN — PUL MASSASI"
+    },
+    {
+     "at": [
+      19,
+      "2"
+     ],
+     "k": "tag",
+     "text": "$2,5 TRLN — NAQD",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    20,
+    "Ya'ni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      20,
+      "Ya'ni"
+     ],
+     "k": "label",
+     "text": "AMERIKA · HAR $100"
+    },
+    {
+     "at": [
+      20,
+      "11"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "NAQD",
+       "value": 11,
+       "hl": true
+      },
+      {
+       "label": "BANK HISOBLARIDA",
+       "value": 89,
+       "at": [
+        20,
+        "muomalada"
+       ]
+      }
+     ],
+     "prefix": "$"
+    }
+   ]
+  },
+  {
+   "at": [
+    21,
+    "Qolgani"
+   ],
+   "type": "scene",
+   "bg": "bg_cash_vs_digital",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      21,
+      "elektron"
+     ],
+     "k": "tag",
+     "text": "ELEKTRON RAQAMLAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    22,
+    "Endi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      22,
+      "Endi"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      22,
+      "savol"
+     ],
+     "k": "tag",
+     "text": "SAVOL",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    23,
+    "Bankdan"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_desk",
+   "ev": [
+    {
+     "at": [
+      23,
+      "qayerdan"
+     ],
+     "k": "tag",
+     "text": "KREDIT QAYERDAN KELADI?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    24,
+    "Birinchi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      24,
+      "Birinchi"
+     ],
+     "k": "mascot",
+     "pose": "p_piggy",
+     "side": "right"
+    },
+    {
+     "at": [
+      24,
+      "omonatlaridan"
+     ],
+     "k": "tag",
+     "text": "A) BOSHQALARNING OMONATI",
+     "x": 0.36,
+     "y": 0.32
+    }
+   ]
+  },
+  {
+   "at": [
+    25,
+    "Ikkinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_money_press",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      25,
+      "Markaziy"
+     ],
+     "k": "tag",
+     "text": "B) MARKAZIY BANK CHOP ETGAN PUL"
+    }
+   ]
+  },
+  {
+   "at": [
+    26,
+    "Uchinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_ledger",
+   "ev": [
+    {
+     "at": [
+      26,
+      "yaratadi"
+     ],
+     "k": "tag",
+     "text": "C) BANK O'ZI YARATADI"
+    }
+   ]
+  },
+  {
+   "at": [
+    27,
+    "To'g'ri"
+   ],
+   "type": "object",
+   "sfx": [
+    [
+     0,
+     "ding"
+    ]
+   ],
+   "ev": [
+    {
+     "at": [
+      27,
+      "To'g'ri"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      27,
+      "uchinchi"
+     ],
+     "k": "bigtext",
+     "text": "C ✓",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    28,
+    "Buni"
+   ],
+   "type": "scene",
+   "bg": "bg_boe_building",
+   "ev": [
+    {
+     "at": [
+      28,
+      "Angliya"
+     ],
+     "k": "flag",
+     "code": "gb"
+    },
+    {
+     "at": [
+      28,
+      "Angliya"
+     ],
+     "k": "label",
+     "text": "ANGLIYA BANKI · 2014"
+    }
+   ]
+  },
+  {
+   "at": [
+    29,
+    "Unga"
+   ],
+   "type": "object",
+   "props": [
+    {
+     "img": "prop_dossier",
+     "x": 0.3,
+     "y": 0.5,
+     "h": 0.55,
+     "at": [
+      29,
+      "Unga"
+     ]
+    }
+   ],
+   "ev": [
+    {
+     "at": [
+      29,
+      "depozit"
+     ],
+     "k": "tag",
+     "text": "KREDIT = YANGI DEPOZIT",
+     "x": 0.68,
+     "y": 0.4,
+     "fg": "red"
+    },
+    {
+     "at": [
+      29,
+      "yangi"
+     ],
+     "k": "tag",
+     "text": "= YANGI PUL",
+     "x": 0.68,
+     "y": 0.56
+    }
+   ]
+  },
+  {
+   "at": [
+    30,
+    "O'sha"
+   ],
+   "type": "scene",
+   "bg": "bg_ledger",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      30,
+      "mavjud"
+     ],
+     "k": "stamp",
+     "text": "OLDIN YO'Q EDI"
+    }
+   ]
+  },
+  {
+   "at": [
+    31,
+    "Shu"
+   ],
+   "type": "object",
+   "sfx": [
+    [
+     0,
+     "ding"
+    ]
+   ],
+   "ev": [
+    {
+     "at": [
+      31,
+      "Shu"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      31,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 3.4
+    }
+   ]
+  },
+  {
+   "at": [
+    32,
+    "Davom"
+   ],
+   "type": "scene",
+   "bg": "s_bank",
+   "ev": []
+  },
+  {
+   "at": [
+    33,
+    "Ko'pchiligimiz"
+   ],
+   "type": "chapter",
+   "num": "2-QISM",
+   "title": "DARSLIKLARDA QANDAY YOZILGAN?"
+  },
+  {
+   "at": [
+    33,
+    "maktab"
+   ],
+   "type": "scene",
+   "bg": "bg_lecture_hall",
+   "ev": [
+    {
+     "at": [
+      33,
+      "universitetda"
+     ],
+     "k": "tag",
+     "text": "MAKTAB · UNIVERSITET"
+    }
+   ]
+  },
+  {
+   "at": [
+    34,
+    "Darsliklarga"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      34,
+      "Darsliklarga"
+     ],
+     "k": "label",
+     "text": "DARSLIKDAGI SXEMA"
+    },
+    {
+     "at": [
+      34,
+      "10"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "ZAXIRA",
+       "value": 10,
+       "at": [
+        34,
+        "10"
+       ]
+      },
+      {
+       "label": "QARZGA",
+       "value": 90,
+       "hl": true,
+       "at": [
+        34,
+        "90"
+       ]
+      }
+     ],
+     "suffix": " SO'M"
+    }
+   ]
+  },
+  {
+   "at": [
+    35,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_lecture_hall",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      35,
+      "yana"
+     ],
+     "k": "tag",
+     "text": "YANA BANKKA → YANA QARZGA"
+    },
+    {
+     "at": [
+      35,
+      "ko'payib"
+     ],
+     "k": "tag",
+     "text": "PUL KO'PAYADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    36,
+    "Bu"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      36,
+      "Bu"
+     ],
+     "k": "mascot",
+     "pose": "p_book",
+     "side": "right"
+    },
+    {
+     "at": [
+      36,
+      "multiplikatori"
+     ],
+     "k": "bigtext",
+     "text": "PUL MULTIPLIKATORI",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    37,
+    "Unga"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      37,
+      "Unga"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      37,
+      "majburiy"
+     ],
+     "k": "tag",
+     "text": "MAJBURIY ZAXIRA NORMASI",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    38,
+    "Lekin"
+   ],
+   "type": "scene",
+   "bg": "bg_fed_building",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      38,
+      "boshqacha"
+     ],
+     "k": "stamp",
+     "text": "AMALDA BOSHQACHA"
+    }
+   ]
+  },
+  {
+   "at": [
+    39,
+    "AQShda"
+   ],
+   "type": "number",
+   "prop": "prop_dollar",
+   "value": "0%",
+   "sub": "AQSH · ZAXIRA NORMASI · 2020-YIL 26-MART",
+   "show": [
+    39,
+    "nolga"
+   ]
+  },
+  {
+   "at": [
+    40,
+    "Ya'ni"
+   ],
+   "type": "scene",
+   "bg": "bg_fed_building",
+   "ev": [
+    {
+     "at": [
+      40,
+      "Amerika"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      40,
+      "shart"
+     ],
+     "k": "tag",
+     "text": "ZAXIRA SHART EMAS",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    41,
+    "Shunga"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      41,
+      "Shunga"
+     ],
+     "k": "mascot",
+     "pose": "p_banknotes",
+     "side": "right"
+    },
+    {
+     "at": [
+      41,
+      "cheksiz"
+     ],
+     "k": "tag",
+     "text": "CHEKSIZ PUL? ✗",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    42,
+    "Demak"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      42,
+      "Demak"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      42,
+      "boshqa"
+     ],
+     "k": "tag",
+     "text": "BOSHQA CHEKLOVLAR BOR",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    43,
+    "Unda"
+   ],
+   "type": "chapter",
+   "num": "3-QISM",
+   "title": "AMALDA QANDAY ISHLAYDI?"
+  },
+  {
+   "at": [
+    44,
+    "Tasavvur"
+   ],
+   "type": "scene",
+   "bg": "bg_car_loan",
+   "ev": [
+    {
+     "at": [
+      44,
+      "100"
+     ],
+     "k": "tag",
+     "text": "100 MLN SO'M KREDIT",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    45,
+    "Bank"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_desk",
+   "ev": [
+    {
+     "at": [
+      45,
+      "hisobidan"
+     ],
+     "k": "tag",
+     "text": "BOSHQALARNING HISOBI ✗",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    46,
+    "U"
+   ],
+   "type": "scene",
+   "bg": "bg_phone_card",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      46,
+      "hisobingizga"
+     ],
+     "k": "tag",
+     "text": "HISOBINGIZ: +100 MLN SO'M",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    47,
+    "Shu"
+   ],
+   "type": "scene",
+   "bg": "bg_ledger",
+   "ev": [
+    {
+     "at": [
+      47,
+      "qarzdor"
+     ],
+     "k": "tag",
+     "text": "SIZ BANKKA QARZDORSIZ: 100 MLN"
+    }
+   ]
+  },
+  {
+   "at": [
+    48,
+    "Natijada"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "+100 MLN SO'M",
+   "sub": "YANGI PUL PAYDO BO'LDI",
+   "show": [
+    48,
+    "yangi"
+   ]
+  },
+  {
+   "at": [
+    49,
+    "Kreditni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      49,
+      "Kreditni"
+     ],
+     "k": "mascot",
+     "pose": "p_empty_wallet",
+     "side": "right"
+    },
+    {
+     "at": [
+      49,
+      "qaytarganingizda"
+     ],
+     "k": "tag",
+     "text": "QARZ QAYTDI",
+     "x": 0.36,
+     "y": 0.38
+    },
+    {
+     "at": [
+      49,
+      "yo'q"
+     ],
+     "k": "tag",
+     "text": "→ PUL YO'Q BO'LDI",
+     "x": 0.36,
+     "y": 0.54,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    50,
+    "Angliya"
+   ],
+   "type": "scene",
+   "bg": "bg_boe_building",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      50,
+      "boylik"
+     ],
+     "k": "tag",
+     "text": "BOYLIK EMAS ✗"
+    },
+    {
+     "at": [
+      50,
+      "pul"
+     ],
+     "k": "tag",
+     "text": "PUL YARATADI ✓",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    51,
+    "Bu"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      51,
+      "Bu"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      51,
+      "nazariya"
+     ],
+     "k": "tag",
+     "text": "SHUNCHAKI NAZARIYAMI?",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    52,
+    "2013-yilning"
+   ],
+   "type": "scene",
+   "bg": "bg_german_bank",
+   "ev": [
+    {
+     "at": [
+      52,
+      "nemis"
+     ],
+     "k": "flag",
+     "code": "de"
+    },
+    {
+     "at": [
+      52,
+      "2013-yilning"
+     ],
+     "k": "label",
+     "text": "GERMANIYA · 2013, AVGUST"
+    },
+    {
+     "at": [
+      52,
+      "Verner"
+     ],
+     "k": "tag",
+     "text": "PROF. RICHARD VERNER"
+    }
+   ]
+  },
+  {
+   "at": [
+    53,
+    "U"
+   ],
+   "type": "number",
+   "prop": "prop_huge_note",
+   "value": "€200 000",
+   "sub": "KICHIK BANKDAN QARZ",
+   "show": [
+    53,
+    "200"
+   ]
+  },
+  {
+   "at": [
+    53,
+    "ichki"
+   ],
+   "type": "scene",
+   "bg": "bg_ledger",
+   "ev": [
+    {
+     "at": [
+      53,
+      "kuzatib"
+     ],
+     "k": "tag",
+     "text": "BANK HISOB-KITOBINI KUZATDI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    54,
+    "Natija"
+   ],
+   "type": "scene",
+   "bg": "bg_ledger",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      54,
+      "boshqa"
+     ],
+     "k": "tag",
+     "text": "BOSHQA HISOBLARDAN ✗",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    55,
+    "Pul"
+   ],
+   "type": "scene",
+   "bg": "bg_cash_vs_digital",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      55,
+      "yangidan"
+     ],
+     "k": "stamp",
+     "text": "YANGIDAN PAYDO BO'LDI"
+    }
+   ]
+  },
+  {
+   "at": [
+    56,
+    "O'shanda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      56,
+      "O'shanda"
+     ],
+     "k": "mascot",
+     "pose": "p_book",
+     "side": "right"
+    },
+    {
+     "at": [
+      56,
+      "yo'qdan"
+     ],
+     "k": "tag",
+     "text": "PULNI YO'QDAN YARATADI",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    57,
+    "Xo'sh"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      57,
+      "Xo'sh"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      57,
+      "cheksiz"
+     ],
+     "k": "tag",
+     "text": "NEGA CHEKSIZ EMAS?",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    58,
+    "Birinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_central_bank_control",
+   "ev": [
+    {
+     "at": [
+      58,
+      "foiz"
+     ],
+     "k": "tag",
+     "text": "1. FOIZ STAVKASI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    59,
+    "Ikkinchidan"
+   ],
+   "type": "scene",
+   "bg": "s_vault",
+   "vfocus": 0.6,
+   "ev": [
+    {
+     "at": [
+      59,
+      "kapitalidan"
+     ],
+     "k": "tag",
+     "text": "2. BANK KAPITALI",
+     "fg": "red"
+    },
+    {
+     "at": [
+      59,
+      "talab"
+     ],
+     "k": "tag",
+     "text": "QONUN TALABI"
+    }
+   ]
+  },
+  {
+   "at": [
+    60,
+    "Misol"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "500 MLRD SO'M",
+   "sub": "O'ZBEKISTON · MINIMAL USTAV KAPITALI",
+   "show": [
+    60,
+    "500"
+   ]
+  },
+  {
+   "at": [
+    61,
+    "Uchinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_small_business",
+   "ev": [
+    {
+     "at": [
+      61,
+      "ishonchli"
+     ],
+     "k": "tag",
+     "text": "3. ISHONCHLI QARZ OLUVCHI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    62,
+    "Umuman"
+   ],
+   "type": "chapter",
+   "num": "4-QISM",
+   "title": "TIZIMNING ZAIF JOYI"
+  },
+  {
+   "at": [
+    63,
+    "Bank"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      63,
+      "Bank"
+     ],
+     "k": "label",
+     "text": "BANK ICHIDA"
+    },
+    {
+     "at": [
+      63,
+      "kichik"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "NAQD / TEZ SOTILADIGAN",
+       "value": 15
+      },
+      {
+       "label": "KREDITLAR VA BOSHQA",
+       "value": 85
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    64,
+    "Agar"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_run_queue",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      64,
+      "hamma"
+     ],
+     "k": "tag",
+     "text": "HAMMA BIR VAQTDA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    65,
+    "Bunday"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      65,
+      "Bunday"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      65,
+      "ommaviy"
+     ],
+     "k": "bigtext",
+     "text": "BANK RUN",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    66,
+    "2007-yil"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_run_queue",
+   "ev": [
+    {
+     "at": [
+      66,
+      "Britaniyadagi"
+     ],
+     "k": "flag",
+     "code": "gb"
+    },
+    {
+     "at": [
+      66,
+      "2007-yil"
+     ],
+     "k": "label",
+     "text": "NORTHERN ROCK · 2007"
+    }
+   ]
+  },
+  {
+   "at": [
+    67,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_run_queue",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      67,
+      "1866-yildan"
+     ],
+     "k": "stamp",
+     "text": "1866-YILDAN BERI BIRINCHI"
+    }
+   ]
+  },
+  {
+   "at": [
+    68,
+    "2023-yilning"
+   ],
+   "type": "scene",
+   "bg": "bg_svb_panic",
+   "ev": [
+    {
+     "at": [
+      68,
+      "Amerikadagi"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      68,
+      "2023-yilning"
+     ],
+     "k": "label",
+     "text": "SILICON VALLEY BANK · 2023"
+    },
+    {
+     "at": [
+      68,
+      "42"
+     ],
+     "k": "tag",
+     "text": "1 KUNDA $42 MLRD",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    69,
+    "Bu"
+   ],
+   "type": "number",
+   "prop": "prop_dollar",
+   "value": "$1 MLN+",
+   "sub": "HAR SONIYADA · 10 SOAT",
+   "show": [
+    69,
+    "1"
+   ]
+  },
+  {
+   "at": [
+    70,
+    "Ertasi"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_closed",
+   "ev": [
+    {
+     "at": [
+      70,
+      "yopildi"
+     ],
+     "k": "stamp",
+     "text": "YOPILDI"
+    }
+   ]
+  },
+  {
+   "at": [
+    71,
+    "Bunday"
+   ],
+   "type": "scene",
+   "bg": "s_vault",
+   "ev": [
+    {
+     "at": [
+      71,
+      "kafolatlaydi"
+     ],
+     "k": "tag",
+     "text": "OMONAT KAFOLATI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    72,
+    "AQShda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      72,
+      "AQShda"
+     ],
+     "k": "label",
+     "text": "OMONAT KAFOLATI"
+    },
+    {
+     "at": [
+      72,
+      "250"
+     ],
+     "k": "tag",
+     "text": "AQSH: $250 000",
+     "x": 0.5,
+     "y": 0.38
+    },
+    {
+     "at": [
+      72,
+      "120"
+     ],
+     "k": "tag",
+     "text": "BRITANIYA: £120 000",
+     "x": 0.5,
+     "y": 0.52
+    }
+   ]
+  },
+  {
+   "at": [
+    73,
+    "O'zbekistonda"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "200 MLN SO'M",
+   "sub": "O'ZBEKISTON · 1 OMONATCHI · 1 BANK",
+   "show": [
+    73,
+    "200"
+   ]
+  },
+  {
+   "at": [
+    74,
+    "Xo'sh"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_closed",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      74,
+      "yopilsa"
+     ],
+     "k": "tag",
+     "text": "BANK YOPILSA?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    75,
+    "2026-yil"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_cb",
+   "ev": [
+    {
+     "at": [
+      75,
+      "2026-yil"
+     ],
+     "k": "label",
+     "text": "2026-YIL 15-YANVAR"
+    },
+    {
+     "at": [
+      75,
+      "litsenziyasini"
+     ],
+     "k": "stamp",
+     "text": "LITSENZIYA BEKOR"
+    }
+   ]
+  },
+  {
+   "at": [
+    76,
+    "Bankning"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      76,
+      "Bankning"
+     ],
+     "k": "label",
+     "text": "USTAV KAPITALI, MLRD SO'M"
+    },
+    {
+     "at": [
+      76,
+      "500"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "TALAB",
+       "value": 500,
+       "at": [
+        76,
+        "500"
+       ]
+      },
+      {
+       "label": "YANGI BANK",
+       "value": 355,
+       "color": "red",
+       "at": [
+        76,
+        "355"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": [
+    77,
+    "Omonatlarni"
+   ],
+   "type": "scene",
+   "bg": "bg_compensation",
+   "ev": [
+    {
+     "at": [
+      77,
+      "31"
+     ],
+     "k": "tag",
+     "text": "31 500 OMONATCHI"
+    },
+    {
+     "at": [
+      77,
+      "208"
+     ],
+     "k": "tag",
+     "text": "≈ 208 MLRD SO'M",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    78,
+    "Omonatchilarning"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "86%",
+   "sub": "11 ISH KUNI ICHIDA OLDI",
+   "show": [
+    78,
+    "86"
+   ]
+  },
+  {
+   "at": [
+    79,
+    "Banklar"
+   ],
+   "type": "scene",
+   "bg": "bg_money_supply_up",
+   "ev": [
+    {
+     "at": [
+      79,
+      "kredit"
+     ],
+     "k": "tag",
+     "text": "KREDIT ↑"
+    },
+    {
+     "at": [
+      79,
+      "ko'payadi"
+     ],
+     "k": "tag",
+     "text": "PUL ↑",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    80,
+    "O'zbekistonda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      80,
+      "O'zbekistonda"
+     ],
+     "k": "label",
+     "text": "PUL MASSASI, TRLN SO'M"
+    },
+    {
+     "at": [
+      80,
+      "277"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "2025 BOSHI",
+       "value": 277
+      },
+      {
+       "label": "2026 BOSHI",
+       "value": 379,
+       "hl": true,
+       "at": [
+        80,
+        "379"
+       ]
+      }
+     ]
+    },
+    {
+     "at": [
+      80,
+      "37"
+     ],
+     "k": "stamp",
+     "text": "+37%",
+     "x": 0.84,
+     "y": 0.25
+    }
+   ]
+  },
+  {
+   "at": [
+    81,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_card",
+   "ev": [
+    {
+     "at": [
+      81,
+      "depozitlari"
+     ],
+     "k": "tag",
+     "text": "ASOSAN BANK DEPOZITLARI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    82,
+    "Agar"
+   ],
+   "type": "scene",
+   "bg": "bg_bazaar",
+   "ev": [
+    {
+     "at": [
+      82,
+      "narxlar"
+     ],
+     "k": "tag",
+     "text": "NARXLAR ↑",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    83,
+    "Biz"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      83,
+      "Biz"
+     ],
+     "k": "mascot",
+     "pose": "p_basket",
+     "side": "right"
+    },
+    {
+     "at": [
+      83,
+      "inflyatsiya"
+     ],
+     "k": "label",
+     "text": "5-QISM: INFLYATSIYA"
+    },
+    {
+     "at": [
+      83,
+      "YouTube"
+     ],
+     "k": "tag",
+     "text": "YOUTUBE'DA KO'RING",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    84,
+    "Xullas"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_scale",
+   "ev": [
+    {
+     "at": [
+      84,
+      "iqtisodchilar"
+     ],
+     "k": "label",
+     "text": "IQTISODCHILAR"
+    },
+    {
+     "at": [
+      84,
+      "bahs"
+     ],
+     "k": "tag",
+     "text": "KATTA BAHS",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    85,
+    "Bahs"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      85,
+      "Bahs"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      85,
+      "taqiqlash"
+     ],
+     "k": "tag",
+     "text": "BANKLARGA TAQIQLASH KERAKMI?",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    86,
+    "Bir"
+   ],
+   "type": "scene",
+   "bg": "bg_money_supply_up",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      86,
+      "xavfli"
+     ],
+     "k": "tag",
+     "text": "1-FIKR: XAVFLI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    87,
+    "Ular"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_run_queue",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      87,
+      "narxlarning"
+     ],
+     "k": "tag",
+     "text": "NARX ↑"
+    },
+    {
+     "at": [
+      87,
+      "inqirozlarga"
+     ],
+     "k": "tag",
+     "text": "INQIROZ",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    88,
+    "Ularning"
+   ],
+   "type": "scene",
+   "bg": "bg_central_bank",
+   "ev": [
+    {
+     "at": [
+      88,
+      "faqat"
+     ],
+     "k": "tag",
+     "text": "PULNI FAQAT MARKAZIY BANK",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    89,
+    "2018-yil"
+   ],
+   "type": "scene",
+   "bg": "bg_swiss_vote",
+   "ev": [
+    {
+     "at": [
+      89,
+      "Shveytsariya"
+     ],
+     "k": "flag",
+     "code": "ch"
+    },
+    {
+     "at": [
+      89,
+      "2018-yil"
+     ],
+     "k": "label",
+     "text": "SHVEYTSARIYA · 2018-YIL 10-IYUN"
+    },
+    {
+     "at": [
+      89,
+      "referendumiga"
+     ],
+     "k": "tag",
+     "text": "REFERENDUM",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    90,
+    "Natijada"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      90,
+      "Natijada"
+     ],
+     "k": "label",
+     "text": "REFERENDUM NATIJASI"
+    },
+    {
+     "at": [
+      90,
+      "75,7"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "QARSHI",
+       "value": 75.7
+      },
+      {
+       "label": "YOQLADI",
+       "value": 24.3
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    91,
+    "Ikkinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_small_business",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      91,
+      "biznes"
+     ],
+     "k": "tag",
+     "text": "2-FIKR: BIZNES"
+    },
+    {
+     "at": [
+      91,
+      "uy"
+     ],
+     "k": "tag",
+     "text": "UY · MASHINA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    92,
+    "Shveytsariya"
+   ],
+   "type": "scene",
+   "bg": "bg_central_bank_control",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      92,
+      "Shveytsariya"
+     ],
+     "k": "flag",
+     "code": "ch"
+    },
+    {
+     "at": [
+      92,
+      "inflyatsiyani"
+     ],
+     "k": "tag",
+     "text": "INFLYATSIYANI BOSHQARISH QIYIN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    93,
+    "Bunday"
+   ],
+   "type": "scene",
+   "bg": "bg_real_trade",
+   "ev": [
+    {
+     "at": [
+      93,
+      "Islomiy"
+     ],
+     "k": "label",
+     "text": "ISLOMIY MOLIYA"
+    },
+    {
+     "at": [
+      93,
+      "real"
+     ],
+     "k": "tag",
+     "text": "REAL TOVAR · SAVDO",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    94,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "BIZ UCHUN",
+   "title": "NIMA UCHUN MUHIM?"
+  },
+  {
+   "at": [
+    95,
+    "Birinchidan"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      95,
+      "Birinchidan"
+     ],
+     "k": "mascot",
+     "pose": "p_piggy",
+     "side": "right"
+    },
+    {
+     "at": [
+      95,
+      "qarzdir"
+     ],
+     "k": "tag",
+     "text": "1. OMONAT = BANKKA QARZ",
+     "x": 0.36,
+     "y": 0.38,
+     "fg": "red"
+    },
+    {
+     "at": [
+      95,
+      "kafolatlashini"
+     ],
+     "k": "tag",
+     "text": "KAFOLAT CHEGARASINI BILING",
+     "x": 0.36,
+     "y": 0.54
+    }
+   ]
+  },
+  {
+   "at": [
+    96,
+    "Ikkinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_car_loan",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      96,
+      "yaratadi"
+     ],
+     "k": "tag",
+     "text": "2. KREDIT = YANGI PUL"
+    },
+    {
+     "at": [
+      96,
+      "foizi"
+     ],
+     "k": "tag",
+     "text": "FOIZI BILAN QAYTADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    97,
+    "Uchinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_bazaar",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      97,
+      "kreditlar"
+     ],
+     "k": "tag",
+     "text": "3. KREDIT ↑ → NARX ↑",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    98,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "JAVOB",
+   "title2": "KARTANGIZDAGI PULNI KIM YARATGAN?"
+  },
+  {
+   "at": [
+    99,
+    "Uning"
+   ],
+   "type": "scene",
+   "bg": "s_bank",
+   "vfocus": 0.6,
+   "ev": [
+    {
+     "at": [
+      99,
+      "tijorat"
+     ],
+     "k": "stamp",
+     "text": "TIJORAT BANKLARI",
+     "x": 0.66,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    100,
+    "Markaziy"
+   ],
+   "type": "scene",
+   "bg": "bg_central_bank_control",
+   "ev": [
+    {
+     "at": [
+      100,
+      "foiz"
+     ],
+     "k": "tag",
+     "text": "FOIZ VA QOIDALAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    101,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_money_supply_up",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      101,
+      "o'sish"
+     ],
+     "k": "tag",
+     "text": "TEZ O'SISH ✓"
+    },
+    {
+     "at": [
+      101,
+      "qulashi"
+     ],
+     "k": "tag",
+     "text": "ISHONCH YO'QOLSA — QULASH",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    102,
+    "Banklar"
+   ],
+   "type": "title",
+   "title": "BANKLAR PULNI QANDAY YARATISHI HAQIDA MEN HAM BILMAS EDIM",
+   "title2": "ENDI ESA HAMMAMIZ BILAMIZ"
+  },
+  {
+   "at": [
+    104,
+    "Ana"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      104,
+      "Ana"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      104,
+      "Markaziy"
+     ],
+     "k": "tag",
+     "text": "FAQAT MARKAZIY BANKMI...",
+     "x": 0.36,
+     "y": 0.38
+    },
+    {
+     "at": [
+      104,
+      "banklar"
+     ],
+     "k": "tag",
+     "text": "...YOKI BANKLAR HAMMI?",
+     "x": 0.36,
+     "y": 0.55,
+     "fg": "red"
+    },
+    {
+     "at": [
+      104,
+      "sizningcha"
+     ],
+     "k": "like",
+     "x": 0.82,
+     "y": 0.2
+    }
+   ]
+  },
+  {
+   "at": [
+    105,
+    "Fikringizni"
+   ],
+   "type": "scene",
+   "bg": "s_office",
+   "vfocus": 0.3,
+   "ev": [
+    {
+     "at": [
+      105,
+      "izohlarda"
+     ],
+     "k": "tag",
+     "text": "IZOHDA YOZING",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    106,
+    "Keyingi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      106,
+      "Keyingi"
+     ],
+     "k": "mascot",
+     "pose": "p_receipt",
+     "side": "right"
+    },
+    {
+     "at": [
+      106,
+      "qarz"
+     ],
+     "k": "tag",
+     "text": "KEYINGI QISM:",
+     "x": 0.36,
+     "y": 0.42
+    },
+    {
+     "at": [
+      106,
+      "to'lashini"
+     ],
+     "k": "tag",
+     "text": "DAVLAT QARZINI KIM TO'LAYDI?",
+     "x": 0.36,
+     "y": 0.57,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    107,
+    "O'tkazib"
+   ],
+   "type": "end",
+   "pose": 1,
+   "ev": [
+    {
+     "at": [
+      107,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.47,
+     "y": 0.35,
+     "dur": 3.4
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "name": "printed",
+   "from": [
+    0,
+    "Telefoningizdagi"
+   ],
+   "to": [
+    6,
+    "Javob"
+   ],
+   "hook": "PULINGIZ CHOP ETILMAGAN"
+  },
+  {
+   "name": "loan",
+   "from": [
+    23,
+    "Bankdan"
+   ],
+   "to": [
+    30,
+    "O'sha"
+   ],
+   "hook": "KREDITINGIZ QAYERDAN KELADI?"
+  },
+  {
+   "name": "textbook",
+   "from": [
+    33,
+    "Ko'pchiligimiz"
+   ],
+   "to": [
+    42,
+    "Demak"
+   ],
+   "hook": "DARSLIKDAGI QOIDA ESKIRGAN"
+  },
+  {
+   "name": "werner",
+   "from": [
+    52,
+    "2013-yilning"
+   ],
+   "to": [
+    56,
+    "O'shanda"
+   ],
+   "hook": "200 MING YEVROLIK TAJRIBA"
+  },
+  {
+   "name": "bankrun",
+   "from": [
+    66,
+    "2007-yil"
+   ],
+   "to": [
+    73,
+    "O'zbekistonda"
+   ],
+   "hook": "1 SONIYADA 1 MLN DOLLAR"
+  },
+  {
+   "name": "yangibank",
+   "from": [
+    74,
+    "Xo'sh"
+   ],
+   "to": [
+    78,
+    "Omonatchilarning"
+   ],
+   "hook": "BANK YOPILSA PULINGIZ NIMA BO'LADI?"
+  },
+  {
+   "name": "debate",
+   "from": [
+    85,
+    "Bahs"
+   ],
+   "to": [
+    93,
+    "Bunday"
+   ],
+   "hook": "BANKLARGA PUL YARATISHNI TAQIQLASHMI?"
+  }
+ ],
+ "end_hold": 9,
+ "pauses": {
+  "31": 1.2,
+  "32": 1.1
+ },
+ "end_slots": 2,
+ "end_next": "DAVLAT QARZI",
+ "series_label": "8-QISM: BANKLAR VA PUL",
+ "partners": "Hamkorlarimiz: californiauzbek.com va bysmillah.com loyihalari.",
+ "partner_logos": [
+  {
+   "img": "assets/partners/californiauzbek.png",
+   "anim": "assets/partners/californiauzbek_anim.webm",
+   "site": "californiauzbek.com"
+  },
+  {
+   "img": "assets/partners/bysmillah.png",
+   "anim": "assets/partners/bysmillah_anim.mp4",
+   "loop": true,
+   "site": "bysmillah.com",
+   "round": true
+  }
+ ],
+ "handle": "@bilmasboy",
+ "socials": [
+  [
+   "youtube",
+   "@bilmasboy"
+  ],
+  [
+   "instagram",
+   "@bilmas.boy"
+  ],
+  [
+   "tiktok",
+   "@bilmas.boy"
+  ],
+  [
+   "facebook",
+   "@bilmas.boy"
+  ],
+  [
+   "telegram",
+   "@bilmas_boy"
+  ]
+ ]
+}
