@@ -345,7 +345,9 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   publish only after the owner approves the list. Scheduled videos show as private (oEmbed 403) until their time.
 - vidIQ free tier: credits ran out on 2026-11-15 (renew Nov 22); drafting, publishing and post status are free.
 - vidIQ free plan (2026-12-09): max 3 YouTube uploads/day (resets midnight PT); publishing a draft is what uploads, so spread an
-  episode's 8 YouTube uploads over 3 days. Claude in Chrome file_upload now caps at 3.8 MB per file: Shorts can't go to Telegram/FB that way.
+  episode's 8 YouTube uploads over 3 days. After TikTok/IG of a draft are published, its YouTube destination loses its time (draft_get shows
+  scheduledFor null): re-send that YouTube destination alone with publishAt via draft_update before publishing it, then verify
+  scheduledPublishAt with vidiq_user_videos (private + scheduled). Claude in Chrome file_upload now caps at 3.8 MB per file: Shorts can't go to Telegram/FB that way.
 - TikTok: connect @bilmas.boy in a private browser window (it lives under the California Uzbek login, and OAuth otherwise
   reuses California Uzbek). Settings the owner chose: public, comments on, AI-generated label, music confirmation accepted.
 - **Every Short/Reel gets a cover picture (owner, standing rule).** Style = the owner's Gemini covers in
