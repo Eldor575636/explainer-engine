@@ -58,8 +58,10 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 - PRODUCED: owner's edited script (108 sentences) voiced (ElevenLabs 6 parts, 4,502 credits), render 10:00
   (work/ep08/E08_Banklar_va_pul.mp4), 114 beats, 7 Shorts, thumbs A/B/C, 7 Shorts covers + _tiktok copies, upload_texts.txt
   (titles, chapters, quiz, Shorts/Telegram captions). All on the Mac (E08 Bank Money/1-6 + E08_upload_texts.txt).
-- NOT YET: scheduling (needs owner yes): YouTube long Fri Dec 25 04:00 + Shorts Dec 25-31 06:00 via vidIQ (3 YouTube uploads/day
-  max), TikTok/IG with _tiktok copies, Telegram via Chrome paste method (540p copies). No FB-only Reels. Schedule xlsx rows/AB tests/Quizzes.
+- SCHEDULING (owner OK 2026-12-10): TikTok + Instagram for all 7 Shorts SCHEDULED Dec 25-31 06:00 PST (IG collab california_uzbek).
+  YouTube parts are vidIQ drafts (ids in projects/ep08-bank-money/vidiq_drafts.json), published by session reminders:
+  Dec 11 00:40 long video (then Telegram in Chrome with its real link), Dec 12 Shorts 1-3, Dec 13 Shorts 4-6, Dec 14 Short 7.
+  Reminder Dec 24 18:00: release-eve checklist. Cards: 1:00 E07, 7:27 E05 (hjmaAFAWi5g), 9:38 playlist; end screen E07 + E05.
 
 ## Next scripts (written 2026-12-07, owner review pending)
 - E08 Bank Money (release Dec 25): projects/ep08-bank-money/ (master.md, sources.md, uz/script.txt 108 sentences ~8.1k chars,
