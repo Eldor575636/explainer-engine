@@ -31,6 +31,10 @@ Bu videoda:
 08:35 Bu biz uchun nima uchun muhim?
 08:58 Javob
 
+Videoda tilga olingan qismlar:
+01:00 O'tgan qism: Migrantlar O'zbekistonga oltindan ikki barobar ko'p pul olib kelmoqda 👉 https://youtu.be/-8O2uuwX754
+07:27 Inflyatsiya haqidagi qism: Narxlar nega har yili oshadi? 👉 https://youtu.be/hjmaAFAWi5g
+
 Sizningcha, pulni faqat Markaziy bank yaratishi kerakmi yoki banklar bu huquqni saqlab qolishi kerakmi? Izohda yozing.
 Keyingi qismda: davlatlar nega qarz oladi va davlat qarzini oxir-oqibat kim to'laydi.
 
@@ -54,7 +58,12 @@ SETTINGS:
 - Language: Uzbek (video + title). Category: Education. Not made for kids.
 - Altered or synthetic content: Yes (AI clone of your own voice).
 - Collaboration: invite California Uzbek, accept before publishing.
-- End screen (from 9:45, last ~15 s): place the 2 video elements exactly over the 2 dashed frames on the right (E07 Pul o'tkazmalari on top, E06 Oltin below) and the Subscribe element inside the red ring in the middle.
+- Cards (YouTube Studio > Editor > Cards), each with a short teaser:
+    1:00  Video card -> E07 Pul o'tkazmalari (https://youtu.be/-8O2uuwX754), teaser "O'tgan qism"
+    7:27  Video card -> E05 Inflyatsiya (https://youtu.be/hjmaAFAWi5g), teaser "Inflyatsiya haqida to'liq"
+    9:38  Playlist card -> Bilmasboy - Barcha Qismlar, teaser "Barcha qismlar" (E09 Davlat qarzi is not out yet)
+- End screen (from 9:45, last ~15 s): the 2 video elements on the 2 dashed frames on the right = the two videos the episode
+  mentions (top: E07 Pul o'tkazmalari, bottom: E05 Inflyatsiya), Subscribe element inside the red ring in the middle.
 - Pinned comment: Keyingi qismda kim yoki nima haqida bilishni xohlaysiz? Yozing, eng ko'p layk to'plagan mavzuni albatta yoritamiz 👇
 
 QUIZ (Show at):
