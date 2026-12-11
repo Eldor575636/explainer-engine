@@ -773,7 +773,7 @@ def main():
                 e["_o"] = mk(e, W, H)
                 if k == "subscribe" and b.get("type") == "end":   # end screen: ring + footer wait until the clip is gone
                     END_SUBEND[0] = max(END_SUBEND[0], e["t"] + getattr(e["_o"], "dur", 0) + 0.2)
-                vert = {"bars": dict(x=0.5, y=0.42, w=0.9, h=0.32), "pie": dict(x=0.25, y=0.4, r=0.12),
+                vert = {"bars": dict(x=0.5, y=0.42, w=0.9, h=0.32), "pie": dict(x=0.5, y=0.34, r=0.12, legend="below"),
                         "subscribe": dict(x=0.5, y=0.8, w=0.66) if cfg.get("yt_bar", True) else dict(x=0.42, y=0.84), "like": dict(x=0.5, y=0.9), "news": {}}[k]
                 e["_ov"] = mk(dict(e, **vert), VW, VH)
                 xsfx += e["_o"].sounds(b["t0"] + e["t"])

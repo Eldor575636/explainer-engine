@@ -218,10 +218,12 @@ class Pie:
             cv2.ellipse(c, (int(cx), int(cy)), (int(self.r), int(self.r)), 0, start, start + 360 * f * p, c01(cols[k % len(cols)]), -1, cv2.LINE_AA)
             start += 360 * f
         cv2.circle(c, (int(self.x), int(self.y)), int(self.r * 0.55), c01(CREAM), -1, cv2.LINE_AA)
+        below = self.e.get("legend") == "below"          # Shorts: legend stacked under the donut, centred
+        lw = max(l.width for l in self.legend) + 96
         for k, lg in enumerate(self.legend):
             a = min(1, max(0, (lt - 0.45 * k) / 0.3))
-            lx = self.x + self.r + 60
-            ly = self.y - self.r * 0.6 + k * 80
+            lx = self.x - lw / 2 if below else self.x + self.r + 60
+            ly = self.y + self.r + 90 + k * 80 if below else self.y - self.r * 0.6 + k * 80
             cv2.rectangle(c, (int(lx), int(ly - 18)), (int(lx + 36), int(ly + 18)), c01(cols[k % len(cols)]), -1)
             paste(c, lg, lx + 60 + lg.width / 2, ly, 1.0, a)
 

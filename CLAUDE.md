@@ -311,6 +311,8 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   `vfocus` x (tight crop, ~0.32 of the width), `vfocus: [a, b]` (pan from subject a to b: hold, glide, hold),
   `vzoom` 1.2-2.0 (medium shot: wider window, blurred bands). Shorts skip the 16:9 camera and use a gentle push-in.
   Saliency models (rembg u2net / human_seg) were tested and miss second characters in these drawings: don't rely on them.
+- Shorts pie charts (E09 fix): donut centred at y .34 with the legend stacked under it (fx.Pie `legend: "below"`); the old side legend was cut off at the right edge.
+- Whisper hallucinations over a region (Armenian script, words repeated for seconds): re-transcribe only that window with the `small` model, `vad_filter=True`, `condition_on_previous_text=False`, no initial_prompt, and splice it into words.json (E09: an initial_prompt made it repeat the prompt).
 - Shorts: stamps sit at 0.62 height (off faces), long tags shrink to 92% width, charts on pictures get a cream card.
 
 ## Delivery (2026-11-12, owner)

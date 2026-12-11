@@ -1,0 +1,44 @@
+[
+ {
+  "video": "/home/claude/work/ep09/E09_Davlat_qarzi_short_persecond.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep09-national-debt/covers/raw_1_persecond.png",
+  "tag": "$76 000 / SONIYA",
+  "out": "covers/E09_1_persecond"
+ },
+ {
+  "video": "/home/claude/work/ep09/E09_Davlat_qarzi_short_lender.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep09-national-debt/covers/raw_2_lender.png",
+  "tag": "KIM ENG KÖP?",
+  "out": "covers/E09_2_lender"
+ },
+ {
+  "video": "/home/claude/work/ep09/E09_Davlat_qarzi_short_interest.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep09-national-debt/covers/raw_3_interest.png",
+  "tag": "FOIZ > ARMIYA",
+  "out": "covers/E09_3_interest"
+ },
+ {
+  "video": "/home/claude/work/ep09/E09_Davlat_qarzi_short_japan.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep09-national-debt/covers/raw_4_japan.png",
+  "tag": "QARZ 207%",
+  "out": "covers/E09_4_japan"
+ },
+ {
+  "video": "/home/claude/work/ep09/E09_Davlat_qarzi_short_srilanka.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep09-national-debt/covers/raw_5_srilanka.png",
+  "tag": "TÖLAY OLMADI",
+  "out": "covers/E09_5_srilanka"
+ },
+ {
+  "video": "/home/claude/work/ep09/E09_Davlat_qarzi_short_uzbekistan.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep09-national-debt/covers/raw_6_uzbekistan.png",
+  "tag": "$48,86 MLRD",
+  "out": "covers/E09_6_uzbekistan"
+ },
+ {
+  "video": "/home/claude/work/ep09/E09_Davlat_qarzi_short_debate.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep09-national-debt/covers/raw_7_debate.png",
+  "tag": "YOMONMI?",
+  "out": "covers/E09_7_debate"
+ }
+]

@@ -190,7 +190,8 @@
      "text": "$76 000 / SONIYA",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.45
   },
   {
    "at": [
@@ -778,7 +779,7 @@
     {
      "at": [
       25,
-      "Xitoy"
+      "Birinchi"
      ],
      "k": "flag",
      "code": "cn"
@@ -786,7 +787,7 @@
     {
      "at": [
       25,
-      "Xitoy"
+      "Birinchi"
      ],
      "k": "tag",
      "text": "A) XITOY",
@@ -919,7 +920,7 @@
       "Ikkinchi"
      ],
      "k": "label",
-     "text": "AQSH OBLIGATSIYALARI · 2026, SENTABR"
+     "text": "AQSH OBLIGATSIYALARI · MLRD $ · 2026, SENTABR"
     },
     {
      "at": [
@@ -953,7 +954,7 @@
       }
      ],
      "prefix": "$",
-     "suffix": " MLRD"
+     "suffix": ""
     }
    ]
   },
@@ -1085,7 +1086,7 @@
     {
      "at": [
       36,
-      "oddiy"
+      "Nazariyada"
      ],
      "k": "tag",
      "text": "NAZARIYADA — ODDIY",
@@ -1600,9 +1601,19 @@
       "eng"
      ],
      "k": "tag",
-     "text": "RIVOJLANGAN DAVLATLAR ICHIDA ENG YUQORI",
+     "text": "RIVOJLANGANLAR ORASIDA",
      "x": 0.36,
-     "y": 0.45,
+     "y": 0.4
+    },
+    {
+     "at": [
+      57,
+      "eng"
+     ],
+     "k": "tag",
+     "text": "ENG YUQORI",
+     "x": 0.36,
+     "y": 0.52,
      "fg": "red"
     }
    ]
@@ -1826,7 +1837,18 @@
      ],
      "k": "stamp",
      "text": "1948-YILDAN BERI BIRINCHI"
-    },
+    }
+   ]
+  },
+  {
+   "at": [
+    66,
+    "o'sha"
+   ],
+   "type": "scene",
+   "bg": "bg_sri_lanka_queue",
+   "crop": "left",
+   "ev": [
     {
      "at": [
       66,
@@ -2048,6 +2070,26 @@
   },
   {
    "at": [
+    74,
+    "ularning"
+   ],
+   "type": "scene",
+   "bg": "bg_lenders_projects",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      74,
+      "8"
+     ],
+     "k": "tag",
+     "text": "HAR BIRI $8 MLRD+",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
     75,
     "Qonunga"
    ],
@@ -2237,7 +2279,8 @@
      "text": "2-FIKR: QARZ O'Z-O'ZIDAN YOMON EMAS",
      "fg": "red"
     }
-   ]
+   ],
+   "vfocus": 0.78
   },
   {
    "at": [
@@ -2423,7 +2466,7 @@
       "so'm"
      ],
      "k": "tag",
-     "text": "3. SO'M KURSI ↔ QARZ YUKI",
+     "text": "3. SO'M KURSI → QARZ YUKI",
      "fg": "red"
     }
    ]
@@ -2503,13 +2546,43 @@
     {
      "at": [
       95,
+      "miqdor"
+     ],
+     "k": "tag",
+     "text": "MIQDORI EMAS",
+     "x": 0.36,
+     "y": 0.4
+    }
+   ]
+  },
+  {
+   "at": [
+    95,
+    "qanday"
+   ],
+   "type": "scene",
+   "bg": "bg_som_dollar",
+   "ev": [
+    {
+     "at": [
+      95,
       "valyutada"
      ],
      "k": "tag",
      "text": "QAYSI VALYUTADA?",
-     "x": 0.36,
-     "y": 0.4
-    },
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    95,
+    "qayerga"
+   ],
+   "type": "scene",
+   "bg": "bg_infrastructure",
+   "crop": "right",
+   "ev": [
     {
      "at": [
       95,
@@ -2517,8 +2590,6 @@
      ],
      "k": "tag",
      "text": "QAYERGA SARFLANADI?",
-     "x": 0.36,
-     "y": 0.56,
      "fg": "red"
     }
    ]
