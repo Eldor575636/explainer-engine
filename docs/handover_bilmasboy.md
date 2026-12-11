@@ -56,6 +56,7 @@ Read CLAUDE.md first; this file is only the current status and next steps.
   3 thumbnails A/B/C with topic mascot poses, quiz, upload texts, scheduling.
 
 ## E08 Bank Money status (2026-12-10)
+- 2026-12-11: long video uploaded https://youtu.be/FVKOGDUD1Mk (private, scheduledPublishAt 2026-12-25 12:00Z verified).
 - PRODUCED: owner's edited script (108 sentences) voiced (ElevenLabs 6 parts, 4,502 credits), render 10:00
   (work/ep08/E08_Banklar_va_pul.mp4), 114 beats, 7 Shorts, thumbs A/B/C, 7 Shorts covers + _tiktok copies, upload_texts.txt
   (titles, chapters, quiz, Shorts/Telegram captions). All on the Mac (E08 Bank Money/1-6 + E08_upload_texts.txt).

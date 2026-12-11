@@ -348,7 +348,7 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
 - vidIQ free plan (2026-12-09): max 3 YouTube uploads/day (resets midnight PT); publishing a draft is what uploads, so spread an
   episode's 8 YouTube uploads over 3 days. After TikTok/IG of a draft are published, its YouTube destination loses its time (draft_get shows
   scheduledFor null): re-send that YouTube destination alone with publishAt via draft_update before publishing it, then verify
-  scheduledPublishAt with vidiq_user_videos (private + scheduled). Claude in Chrome file_upload now caps at 3.8 MB per file: Shorts can't go to Telegram/FB that way.
+  scheduledPublishAt with vidiq_user_videos (private + scheduled). E08 (Dec 11): even a YouTube-only draft that was never published showed scheduledFor null a day later: ALWAYS re-send publishAt in draft_update right before publishing any YouTube destination. Claude in Chrome file_upload now caps at 3.8 MB per file: Shorts can't go to Telegram/FB that way.
 - TikTok: connect @bilmas.boy in a private browser window (it lives under the California Uzbek login, and OAuth otherwise
   reuses California Uzbek). Settings the owner chose: public, comments on, AI-generated label, music confirmation accepted.
 - **Every Short/Reel gets a cover picture (owner, standing rule).** Style = the owner's Gemini covers in
