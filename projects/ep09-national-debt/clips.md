@@ -6,6 +6,6 @@
 | 2 | lender | 24 | 32 | AMERIKAGA KIM ENG KO'P QARZ BERGAN? | Japan, not China; foreigners < 1/4 |
 | 3 | interest | 45 | 53 | FOIZLARGA ARMIYADAN KO'P PUL | ~1 of every 5 tax dollars |
 | 4 | japan | 55 | 61 | QARZ 207%, LEKIN INQIROZ YO'Q | owes itself, in its own currency |
-| 5 | srilanka | 64 | 67 | DAVLAT QARZINI TO'LAY OLMASA NIMA BO'LADI? | $7 bn due vs $1.9 bn reserves |
-| 6 | uzbekistan | 68 | 77 | O'ZBEKISTON QANCHA QARZDOR? | 58% in dollars, so the so'm rate matters |
-| 7 | debate | 79 | 86 | DAVLAT QARZI YOMONMI? | both camps: purpose matters more than size |
+| 5 | srilanka | 62 | 67 | DAVLAT QARZINI TO'LAY OLMASA NIMA BO'LADI? | $7 bn due vs $1.9 bn reserves |
+| 6 | uzbekistan | 68 | 78 | O'ZBEKISTON QANCHA QARZDOR? | 58% in dollars, so the so'm rate matters |
+| 7 | debate | 79 | 87 | DAVLAT QARZI YOMONMI? | both camps: purpose matters more than size |
