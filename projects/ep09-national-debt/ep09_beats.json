@@ -1,0 +1,2795 @@
+{
+ "layers": "layers",
+ "auto_skip": [
+  "2025-yil",
+  "2026-yil",
+  "AQSh",
+  "Shri-Lanka",
+  "Xalqaro",
+  "2021-moliya"
+ ],
+ "music": {
+  "curious": "../../assets/music/curious.mp3",
+  "dramatic": "../../assets/music/dramatic.mp3",
+  "calm": "../../assets/music/calm.mp3"
+ },
+ "mascot": {
+  "img": "mascot_v2",
+  "parts": 4,
+  "full_body": true,
+  "more": [
+   {
+    "img": "mascot_v3a_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_3",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_3",
+    "parts": 1
+   }
+  ]
+ },
+ "yt_bar": false,
+ "ui": {
+  "subscribe": "OBUNA BO'LING",
+  "subscribed": "OBUNA BO'LDINGIZ",
+  "like": "LAYK",
+  "next": "KEYINGI VIDEO"
+ },
+ "sentences": [
+  "Amerika har soniyada qariyb 76 ming dollar yangi qarzga botmoqda.",
+  "2026-yil avgust oyida AQSh davlat qarzi tarixda ilk bor 40 trillion dollardan oshdi.",
+  "Bu har bir amerikalikning qariyb 118 ming dollar qarzi bor degani.",
+  "Faqat qarzning foizlari uchungina Amerika bir yilda 1 trillion dollardan ko'proq to'laydi.",
+  "Bu uning butun armiyasiga sarflaydigan puldan ham ko'proqdir.",
+  "Lekin qarz faqat Amerikada emas.",
+  "Deyarli har bir davlat, jumladan O'zbekiston ham qarz oladi.",
+  "Xo'sh, davlatlar nega qarz oladi va bu qarzni oxir-oqibat kim to'laydi?",
+  "Bugun Amerikaga eng ko'p qarz bergan davlat Xitoy emasligini ko'rasiz.",
+  "Shuningdek, qarzi iqtisodiyotidan ikki barobar katta bo'lgan davlat qanday qilib hali ham inqirozga yuz tutmaganini bilib olasiz.",
+  "Mening ismim Bilmas, negadir meni Bilmasboy deb tanishadi.",
+  "Bilganlarim meni boy qilgan bo'lsa, bilmaganlarim ustida hanuzgacha savollar so'rayman, izlanaman.",
+  "Hamda shu yo'lda topganlarimni siz bilan ulashib boraman.",
+  "O'tgan safar banklar kredit berish orqali pulni qanday yaratishini bilib olgandik.",
+  "Lekin bankdan faqat oddiy odamlar va bizneslar emas, davlatlar ham qarz oladi.",
+  "Demak, bugungi mavzu: davlat qarzi haqida bo'ladi.",
+  "Avval tushunchani aniqlab olaylik.",
+  "Davlat soliqlardan topgan pulidan ko'proq sarflasa, farqni qarz olib qoplaydi.",
+  "Bu farq byudjet taqchilligi deb ataladi.",
+  "Har yilgi taqchilliklar yig'ilib, davlat qarzini hosil qiladi.",
+  "Davlat qarzni asosan obligatsiyalar orqali oladi.",
+  "Obligatsiya bu davlatning tilxati: ya'ni davlat hozir pulingizni oladi va keyin uni foizi bilan qaytarishi haqida tilxat beradi.",
+  "Odatda bu tilxatlarni banklar, pensiya jamg'armalari, oddiy odamlar va boshqa davlatlar sotib oladi.",
+  "Endi bir savol beraman, javobini o'ylab ko'ring.",
+  "Chet davlatlar orasida Amerikaga eng ko'p qarz bergan davlat qaysi?",
+  "Birinchi variant: Xitoy.",
+  "Ikkinchi variant: Saudiya Arabistoni.",
+  "Uchinchi variant: Yaponiya.",
+  "Ko'pchilik Xitoy deb o'ylaydi, lekin to'g'ri javob Yaponiya.",
+  "2026-yil sentabr holatiga ko'ra, Yaponiyada qariyb 1 trillion 60 milliard dollarlik Amerika obligatsiyasi bor edi.",
+  "Ikkinchi o'rinda Buyuk Britaniya, Xitoy esa qariyb 564 milliard dollar bilan faqat uchinchi o'rinda.",
+  "Eng qizig'i, Amerika qarzining katta qismini chet elliklar emas, amerikaliklarning o'zi ushlab turadi.",
+  "Chet el investorlari qo'lida qariyb 9 trillion 240 milliard dollar, ya'ni umumiy qarzning to'rtdan biridan ham kamrog'i bor.",
+  "Shu o'rinda, bir soniya to'xtab: agar bunday mavzular sizga qiziq bo'lsa, kanalga obuna bo'lishni unutmang.",
+  "Davom etamiz.",
+  "Xo'sh, umuman olganda, davlatlar nega qarz oladi?",
+  "Nazariyada sabab oddiy.",
+  "Yo'l, maktab yoki elektr stansiyasi bugun quriladi, lekin o'nlab yillar foyda beradi.",
+  "Shuning uchun uning xarajatini ham bir necha avlod o'rtasida taqsimlash adolatli hisoblanadi.",
+  "Bu oilaning uy uchun ipoteka olishiga o'xshaydi.",
+  "Urush, pandemiya yoki inqiroz paytida esa davlat qarz olib, aholi va biznesni qo'llab-quvvatlaydi.",
+  "Yana bir muhim farq bor: davlatlar qarzni odatda butunlay to'lab qo'ymaydi.",
+  "Misol uchun, muddati kelgan obligatsiya, ya'ni qarz qog'ozi, yangi obligatsiya chiqarish orqali qaytariladi.",
+  "Asosiy savol qarz bor-yo'qligida emas, balki uning foizi iqtisodiyot o'sishidan tezroq o'sayaptimi yoki yo'qmi, shunda.",
+  "Endi amalda nima bo'layotganini ko'raylik.",
+  "2017-yilda Amerika davlat qarzi qariyb 20 trillion dollar edi.",
+  "Oradan o'n yil ham o'tmasdan, bu qarz ikki barobar oshib, 40 trillion dollarga yetdi.",
+  "So'nggi bir yilda qarz kuniga o'rtacha 6 milliard 550 million dollarga ko'paygan.",
+  "Qarz bilan birga foiz stavkalari ham ko'tarildi.",
+  "2021-moliya yilida Amerika qarz foizlariga qariyb 392 milliard dollar to'lagan bo'lsa, 2026-yilda bu summa qariyb 1 trillion 100 milliard dollarga yetdi.",
+  "Ya'ni besh yilda deyarli uch barobar oshdi.",
+  "Bu kuniga qariyb 3 milliard dollar degani.",
+  "Endi foizlar Amerika byudjetidagi uchinchi eng katta xarajat bo'lib, mudofaa xarajatlaridan ham oshib ketdi.",
+  "Har 5 dollarlik soliqning qariyb 1 dollari faqat qarz foizlariga ketmoqda.",
+  "Lekin bu kabi qarz munosabatlarida yana bir o'ziga xos jumboq bor.",
+  "U ham bo'lsa: agar katta qarz shunchalik xavfli bo'lsa, misol uchun, Yaponiya nega hali ham inqirozga yuz tutmagan?",
+  "Axir, Xalqaro valyuta jamg'armasi ma'lumotiga ko'ra, Yaponiya davlat qarzi iqtisodiyotining qariyb 207 foiziga teng.",
+  "Bu rivojlangan davlatlar orasidagi eng yuqori qarz darajasi hisoblanadi.",
+  "Sir shundaki, Yaponiya qarzining asosiy qismini Yaponiyaning o'zi ushlab turadi.",
+  "Uning obligatsiyalarining katta qismi Yaponiya markaziy banki, banklari, sug'urta kompaniyalari va pensiya jamg'armalarida.",
+  "Chet el investorlari esa atigi qariyb 12 foizga egalik qiladi.",
+  "Bundan tashqari, Yaponiya qarzni o'z valyutasi, iyenada oladi.",
+  "Xo'p, unda qarz rostdan ham muammomi?",
+  "Agar shunday bo'lsa, u qachon haqiqiy muammoga aylanadi?",
+  "Ko'pincha davlatlar chet el valyutasida qarz olib, uni qaytarishga valyuta topa olmay qolganda, bunday qarz haqiqiy muammoga aylanadi.",
+  "Masalan, 2022-yil 12-aprelda Shri-Lanka 51 milliard dollarlik tashqi qarzini to'lashni to'xtatdi.",
+  "Bu mamlakat 1948-yilda mustaqillikka erishganidan beri birinchi marta qarzini to'lay olmadi, o'sha paytda mamlakatda yoqilg'i, elektr va dori-darmon yetishmay qolgandi.",
+  "O'sha yili Shri-Lanka qarzga 7 milliard dollar to'lashi kerak edi, uning valyuta zaxirasida esa atigi 1 milliard 900 million dollar qolgandi.",
+  "Xo'sh, O'zbekistonda-chi?",
+  "Vaziyat qanday?",
+  "Iqtisodiyot va moliya vazirligi ma'lumotiga ko'ra, 2026-yil 1-oktabr holatiga O'zbekistonning davlat qarzi 48 milliard 860 million dollarni tashkil etdi.",
+  "Bu har bir fuqaroga qariyb 1 300 dollar degani.",
+  "2025-yil oxirida davlat qarzi yalpi ichki mahsulotning qariyb 32 foiziga teng bo'lgan.",
+  "Taqqoslash uchun, Amerikada bu ko'rsatkich 100 foizdan, Yaponiyada esa 200 foizdan oshadi.",
+  "O'zbekistonga eng ko'p qarz bergan tashkilotlar Jahon banki va Osiyo taraqqiyot banki bo'lib, ularning har biri 8 milliard dollardan ortiq kredit ajratgan.",
+  "Qonunga ko'ra, O'zbekistonning davlat qarzi yalpi ichki mahsulotning 60 foizidan oshmasligi kerak.",
+  "Lekin bir muhim jihat bor: davlat tashqi qarzining katta qismi dollarda olinadi.",
+  "2026-yilning birinchi choragida davlat qarzining 58 foizi aynan AQSh dollarida bo'lgan.",
+  "Shuning uchun so'm kursi qarzni to'lash qanchalik og'ir bo'lishiga bevosita ta'sir ko'rsatib turadi.",
+  "Iqtisodchilar orasida bu borada katta bahs bor.",
+  "Davlat qarzi yomonmi yoki foydalimi?",
+  "Bir tomon fikricha, katta qarz kelajak avlodlar zimmasiga yuk bo'ladi.",
+  "Foizlar o'sgan sari maktab, shifoxona va yo'llar uchun kamroq pul qola boshlaydi.",
+  "Shri-Lanka misoli esa qarz nazoratdan chiqsa, oddiy odamlar eng ko'p jabr ko'rishini ko'rsatadi.",
+  "Ikkinchi tomon fikricha, qarz o'z-o'zidan yomon emas.",
+  "Agar qarz yo'l, energetika va ta'lim kabi kelajakda daromad keltiradigan sohalarga sarflansa, u o'zini o'zi oqlaydi.",
+  "Ular Yaponiya misolini keltirib: to'g'ri boshqarilsa, katta qarz bilan ham yashash mumkin deyishadi.",
+  "Ikkala tomon ko'pincha bitta narsada kelishadi: qarz nima uchun olinayotgani uning miqdoridan ham muhimroq.",
+  "Xo'sh, bu bizga nima uchun muhim?",
+  "Birinchidan, davlat qarzi oxir-oqibat soliqlar hisobidan qaytariladi, ya'ni uni barchamiz to'laymiz.",
+  "Ikkinchidan, qarz foizlariga ketgan har bir so'm yig'ilgan soliqlardan to'lanadi, bu degani, u pullar boshqa ehtiyojlarga sarflanmaydi.",
+  "Uchinchidan, tashqi qarz dollarda bo'lgani uchun so'm kursi o'zgarsa, qarz yuki ham o'zgaradi.",
+  "Demak, ko'rsatuv avvalidagi savolga qaytsak, davlatlar o'zi nega qarz oladi va uni kim to'laydi?",
+  "Davlatlar odatda, kelajakda foyda beradigan loyihalar va inqirozlar uchun qarz oladi.",
+  "Uni esa soliq to'lovchilar soliqlar bilan to'laydi: bugun siz-u biz, ertaga esa kelajak avlodlar to'lashda davom etishadi.",
+  "Qaytarib ta'kidlash joizki, qarzning xavfli yoki xavfsiz bo'lishi uning miqdoridan ko'ra, qanday valyutada olingani va qayerga sarflangani bilan chambarchas bog'liq.",
+  "Davlat qarzi haqida men ham bilmas edim.",
+  "Endi esa hammamiz bilamiz.",
+  "Ana endi sizga savol: sizningcha, davlat yangi yo'l va zavodlar uchun qarz olishi kerakmi yoki qarzsiz, sekinroq rivojlangani ma'qulroqmi?",
+  "Fikrlaringizni izohlarda yozib qoldiring.",
+  "Keyingi qismda esa bitkoin haqida gaplashamiz: u haqiqiy pulmi yoki yo'qmi?",
+  "O'tkazib yubormaslik uchun obuna bo'ling, qo'ng'iroqchani bosing va ko'rsatuvni do'stlaringizga ulashing."
+ ],
+ "beats": [
+  {
+   "at": [
+    0,
+    "Amerika"
+   ],
+   "type": "scene",
+   "bg": "bg_debt_counter",
+   "mood": "dramatic",
+   "ev": [
+    {
+     "at": [
+      0,
+      "Amerika"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      0,
+      "76"
+     ],
+     "k": "tag",
+     "text": "$76 000 / SONIYA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    1,
+    "2026-yil"
+   ],
+   "type": "number",
+   "prop": "prop_huge_note",
+   "value": "$40 TRLN",
+   "sub": "AQSH DAVLAT QARZI · 2026, AVGUST",
+   "show": [
+    1,
+    "40"
+   ]
+  },
+  {
+   "at": [
+    2,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_capitol_money",
+   "ev": [
+    {
+     "at": [
+      2,
+      "118"
+     ],
+     "k": "tag",
+     "text": "$118 000 — HAR BIR AMERIKALIKKA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    3,
+    "Faqat"
+   ],
+   "type": "scene",
+   "bg": "bg_interest_vs_army",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      3,
+      "foizlari"
+     ],
+     "k": "tag",
+     "text": "FOIZLAR: $1 TRLN+ / YIL",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_interest_vs_army",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      4,
+      "armiyasiga"
+     ],
+     "k": "stamp",
+     "text": "ARMIYADAN KO'P"
+    }
+   ]
+  },
+  {
+   "at": [
+    5,
+    "Lekin"
+   ],
+   "type": "scene",
+   "bg": "bg_world_borrowers",
+   "ev": [
+    {
+     "at": [
+      5,
+      "faqat"
+     ],
+     "k": "tag",
+     "text": "HAMMA QARZ OLADI"
+    }
+   ]
+  },
+  {
+   "at": [
+    6,
+    "Deyarli"
+   ],
+   "type": "scene",
+   "bg": "bg_world_borrowers",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      6,
+      "O'zbekiston"
+     ],
+     "k": "flag",
+     "code": "uz"
+    },
+    {
+     "at": [
+      6,
+      "O'zbekiston"
+     ],
+     "k": "tag",
+     "text": "O'ZBEKISTON HAM",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    7,
+    "Xo'sh"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      7,
+      "Xo'sh"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      7,
+      "nega"
+     ],
+     "k": "tag",
+     "text": "NEGA QARZ OLADI?",
+     "x": 0.36,
+     "y": 0.38
+    },
+    {
+     "at": [
+      7,
+      "kim"
+     ],
+     "k": "tag",
+     "text": "KIM TO'LAYDI?",
+     "x": 0.36,
+     "y": 0.54,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    8,
+    "Bugun"
+   ],
+   "type": "scene",
+   "bg": "bg_bond_buyers",
+   "ev": [
+    {
+     "at": [
+      8,
+      "Xitoy"
+     ],
+     "k": "flag",
+     "code": "cn"
+    },
+    {
+     "at": [
+      8,
+      "emasligini"
+     ],
+     "k": "stamp",
+     "text": "XITOY EMAS",
+     "x": 0.7,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    9,
+    "Shuningdek"
+   ],
+   "type": "scene",
+   "bg": "bg_japan_savers",
+   "ev": [
+    {
+     "at": [
+      9,
+      "ikki"
+     ],
+     "k": "tag",
+     "text": "QARZ = 2 × IQTISODIYOT",
+     "fg": "red"
+    },
+    {
+     "at": [
+      9,
+      "inqirozga"
+     ],
+     "k": "tag",
+     "text": "INQIROZ YO'Q"
+    }
+   ]
+  },
+  {
+   "at": [
+    10,
+    "Mening"
+   ],
+   "type": "intro",
+   "pose": 3
+  },
+  {
+   "at": [
+    11,
+    "Bilganlarim"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      11,
+      "Bilganlarim"
+     ],
+     "k": "mascot",
+     "pose": "p_book",
+     "side": "right"
+    },
+    {
+     "at": [
+      11,
+      "Bilganlarim"
+     ],
+     "k": "tag",
+     "text": "BILIM = BOYLIK",
+     "x": 0.32,
+     "y": 0.3
+    },
+    {
+     "at": [
+      11,
+      "savollar"
+     ],
+     "k": "tag",
+     "text": "SO'RAYMAN",
+     "x": 0.32,
+     "y": 0.45
+    },
+    {
+     "at": [
+      11,
+      "izlanaman"
+     ],
+     "k": "tag",
+     "text": "IZLANAMAN",
+     "x": 0.32,
+     "y": 0.58
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    "Hamda"
+   ],
+   "type": "scene",
+   "bg": "s_library",
+   "vfocus": 0.33,
+   "ev": [
+    {
+     "at": [
+      12,
+      "topganlarimni"
+     ],
+     "k": "tag",
+     "text": "TOPGANLARIMNI"
+    },
+    {
+     "at": [
+      12,
+      "ulashib"
+     ],
+     "k": "tag",
+     "text": "SIZ BILAN ULASHAMAN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    13,
+    "O'tgan"
+   ],
+   "type": "scene",
+   "bg": "bg_ledger",
+   "ev": [
+    {
+     "at": [
+      13,
+      "O'tgan"
+     ],
+     "k": "label",
+     "text": "8-QISM: BANKLAR VA PUL"
+    }
+   ]
+  },
+  {
+   "at": [
+    14,
+    "Lekin"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_desk",
+   "ev": [
+    {
+     "at": [
+      14,
+      "davlatlar"
+     ],
+     "k": "tag",
+     "text": "DAVLATLAR HAM QARZ OLADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    15,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "BUGUNGI MAVZU",
+   "title2": "DAVLAT QARZI"
+  },
+  {
+   "at": [
+    16,
+    "Avval"
+   ],
+   "type": "chapter",
+   "num": "1-QISM",
+   "title": "DAVLAT QARZI NIMA?"
+  },
+  {
+   "at": [
+    17,
+    "Davlat"
+   ],
+   "type": "scene",
+   "bg": "bg_budget_gap",
+   "ev": [
+    {
+     "at": [
+      17,
+      "soliqlardan"
+     ],
+     "k": "tag",
+     "text": "SOLIQ < XARAJAT"
+    },
+    {
+     "at": [
+      17,
+      "qarz"
+     ],
+     "k": "tag",
+     "text": "FARQ = QARZ",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    18,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_budget_gap",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      18,
+      "taqchilligi"
+     ],
+     "k": "stamp",
+     "text": "BYUDJET TAQCHILLIGI"
+    }
+   ]
+  },
+  {
+   "at": [
+    19,
+    "Har"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      19,
+      "Har"
+     ],
+     "k": "mascot",
+     "pose": "p_calculator",
+     "side": "right"
+    },
+    {
+     "at": [
+      19,
+      "taqchilliklar"
+     ],
+     "k": "tag",
+     "text": "TAQCHILLIK + TAQCHILLIK + ...",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      19,
+      "qarzini"
+     ],
+     "k": "tag",
+     "text": "= DAVLAT QARZI",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    20,
+    "Davlat"
+   ],
+   "type": "scene",
+   "bg": "bg_bond_iou",
+   "ev": [
+    {
+     "at": [
+      20,
+      "obligatsiyalar"
+     ],
+     "k": "tag",
+     "text": "OBLIGATSIYA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    21,
+    "Obligatsiya"
+   ],
+   "type": "scene",
+   "bg": "bg_bond_iou",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      21,
+      "tilxati"
+     ],
+     "k": "tag",
+     "text": "= DAVLATNING TILXATI"
+    },
+    {
+     "at": [
+      21,
+      "foizi"
+     ],
+     "k": "tag",
+     "text": "+ FOIZI BILAN QAYTADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    22,
+    "Odatda"
+   ],
+   "type": "scene",
+   "bg": "bg_bond_buyers",
+   "ev": [
+    {
+     "at": [
+      22,
+      "banklar"
+     ],
+     "k": "tag",
+     "text": "BANKLAR · PENSIYA FONDLARI"
+    },
+    {
+     "at": [
+      22,
+      "oddiy"
+     ],
+     "k": "tag",
+     "text": "ODDIY ODAMLAR · DAVLATLAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    23,
+    "Endi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      23,
+      "Endi"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      23,
+      "savol"
+     ],
+     "k": "tag",
+     "text": "SAVOL",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    24,
+    "Chet"
+   ],
+   "type": "scene",
+   "bg": "bg_world_borrowers",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      24,
+      "Amerikaga"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      24,
+      "eng"
+     ],
+     "k": "tag",
+     "text": "AMERIKAGA KIM ENG KO'P QARZ BERGAN?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    25,
+    "Birinchi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      25,
+      "Birinchi"
+     ],
+     "k": "mascot",
+     "pose": "p_globe",
+     "side": "right"
+    },
+    {
+     "at": [
+      25,
+      "Xitoy"
+     ],
+     "k": "flag",
+     "code": "cn"
+    },
+    {
+     "at": [
+      25,
+      "Xitoy"
+     ],
+     "k": "tag",
+     "text": "A) XITOY",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    26,
+    "Ikkinchi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      26,
+      "Ikkinchi"
+     ],
+     "k": "mascot",
+     "pose": "p_banknotes",
+     "side": "right"
+    },
+    {
+     "at": [
+      26,
+      "Saudiya"
+     ],
+     "k": "flag",
+     "code": "sa"
+    },
+    {
+     "at": [
+      26,
+      "Saudiya"
+     ],
+     "k": "tag",
+     "text": "B) SAUDIYA ARABISTONI",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    27,
+    "Uchinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_tokyo_bonds",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      27,
+      "Yaponiya"
+     ],
+     "k": "flag",
+     "code": "jp"
+    },
+    {
+     "at": [
+      27,
+      "Yaponiya"
+     ],
+     "k": "tag",
+     "text": "C) YAPONIYA"
+    }
+   ]
+  },
+  {
+   "at": [
+    28,
+    "Ko'pchilik"
+   ],
+   "type": "object",
+   "sfx": [
+    [
+     0,
+     "ding"
+    ]
+   ],
+   "ev": [
+    {
+     "at": [
+      28,
+      "Ko'pchilik"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      28,
+      "Yaponiya"
+     ],
+     "k": "bigtext",
+     "text": "C ✓",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    29,
+    "2026-yil"
+   ],
+   "type": "number",
+   "prop": "prop_huge_note",
+   "value": "$1,06 TRLN",
+   "sub": "YAPONIYA · AQSH OBLIGATSIYALARI",
+   "show": [
+    29,
+    "1"
+   ]
+  },
+  {
+   "at": [
+    30,
+    "Ikkinchi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      30,
+      "Ikkinchi"
+     ],
+     "k": "label",
+     "text": "AQSH OBLIGATSIYALARI · 2026, SENTABR"
+    },
+    {
+     "at": [
+      30,
+      "Ikkinchi"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "YAPONIYA",
+       "value": 1063
+      },
+      {
+       "label": "BRITANIYA",
+       "value": 986,
+       "at": [
+        30,
+        "Britaniya"
+       ]
+      },
+      {
+       "label": "XITOY",
+       "value": 564,
+       "hl": true,
+       "at": [
+        30,
+        "564"
+       ]
+      }
+     ],
+     "prefix": "$",
+     "suffix": " MLRD"
+    }
+   ]
+  },
+  {
+   "at": [
+    31,
+    "Eng"
+   ],
+   "type": "scene",
+   "bg": "bg_capitol_money",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      31,
+      "amerikaliklarning"
+     ],
+     "k": "tag",
+     "text": "KO'P QISMI — AMERIKALIKLARDA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    32,
+    "Chet"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      32,
+      "Chet"
+     ],
+     "k": "label",
+     "text": "AQSH QARZI KIMDA?"
+    },
+    {
+     "at": [
+      32,
+      "9"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "CHET ELDA",
+       "value": 23
+      },
+      {
+       "label": "AMERIKA ICHIDA",
+       "value": 77
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    33,
+    "Shu"
+   ],
+   "type": "object",
+   "sfx": [
+    [
+     0,
+     "ding"
+    ]
+   ],
+   "ev": [
+    {
+     "at": [
+      33,
+      "Shu"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      33,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 3.4
+    }
+   ]
+  },
+  {
+   "at": [
+    34,
+    "Davom"
+   ],
+   "type": "scene",
+   "bg": "s_office",
+   "ev": []
+  },
+  {
+   "at": [
+    35,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "2-QISM",
+   "title": "DAVLATLAR NEGA QARZ OLADI?"
+  },
+  {
+   "at": [
+    36,
+    "Nazariyada"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      36,
+      "Nazariyada"
+     ],
+     "k": "mascot",
+     "pose": "p_book",
+     "side": "right"
+    },
+    {
+     "at": [
+      36,
+      "oddiy"
+     ],
+     "k": "tag",
+     "text": "NAZARIYADA — ODDIY",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    37,
+    "Yo'l"
+   ],
+   "type": "scene",
+   "bg": "bg_infrastructure",
+   "ev": [
+    {
+     "at": [
+      37,
+      "Yo'l"
+     ],
+     "k": "tag",
+     "text": "YO'L · MAKTAB · ELEKTR"
+    },
+    {
+     "at": [
+      37,
+      "o'nlab"
+     ],
+     "k": "tag",
+     "text": "O'NLAB YILLAR FOYDA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    38,
+    "Shuning"
+   ],
+   "type": "scene",
+   "bg": "bg_generations",
+   "ev": [
+    {
+     "at": [
+      38,
+      "avlod"
+     ],
+     "k": "tag",
+     "text": "BIR NECHA AVLOD TO'LAYDI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    39,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_family_home",
+   "ev": [
+    {
+     "at": [
+      39,
+      "ipoteka"
+     ],
+     "k": "tag",
+     "text": "IPOTEKA KABI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    40,
+    "Urush"
+   ],
+   "type": "scene",
+   "bg": "bg_crisis_support",
+   "ev": [
+    {
+     "at": [
+      40,
+      "Urush"
+     ],
+     "k": "tag",
+     "text": "URUSH · PANDEMIYA · INQIROZ"
+    },
+    {
+     "at": [
+      40,
+      "qo'llab"
+     ],
+     "k": "tag",
+     "text": "AHOLI VA BIZNESGA YORDAM",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    41,
+    "Yana"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      41,
+      "Yana"
+     ],
+     "k": "mascot",
+     "pose": "p_receipt",
+     "side": "right"
+    },
+    {
+     "at": [
+      41,
+      "butunlay"
+     ],
+     "k": "tag",
+     "text": "QARZ BUTUNLAY TO'LANMAYDI",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    42,
+    "Misol"
+   ],
+   "type": "scene",
+   "bg": "bg_rollover",
+   "ev": [
+    {
+     "at": [
+      42,
+      "muddati"
+     ],
+     "k": "tag",
+     "text": "ESKI OBLIGATSIYA →"
+    },
+    {
+     "at": [
+      42,
+      "yangi"
+     ],
+     "k": "tag",
+     "text": "→ YANGI OBLIGATSIYA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    43,
+    "Asosiy"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      43,
+      "Asosiy"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      43,
+      "foizi"
+     ],
+     "k": "tag",
+     "text": "FOIZ O'SISHI...",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      43,
+      "iqtisodiyot"
+     ],
+     "k": "tag",
+     "text": "...IQTISODIYOTDAN TEZMI?",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    44,
+    "Endi"
+   ],
+   "type": "chapter",
+   "num": "3-QISM",
+   "title": "AMALDA NIMA BO'LMOQDA?"
+  },
+  {
+   "at": [
+    45,
+    "2017-yilda"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      45,
+      "Amerika"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      45,
+      "2017-yilda"
+     ],
+     "k": "label",
+     "text": "AQSH DAVLAT QARZI"
+    },
+    {
+     "at": [
+      45,
+      "20"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "2017",
+       "value": 20
+      },
+      {
+       "label": "2026",
+       "value": 40,
+       "hl": true,
+       "at": [
+        46,
+        "40"
+       ]
+      }
+     ],
+     "prefix": "$",
+     "suffix": " TRLN"
+    }
+   ]
+  },
+  {
+   "at": [
+    47,
+    "So'nggi"
+   ],
+   "type": "scene",
+   "bg": "bg_debt_counter",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      47,
+      "6"
+     ],
+     "k": "tag",
+     "text": "+$6,55 MLRD / KUN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    48,
+    "Qarz"
+   ],
+   "type": "scene",
+   "bg": "bg_interest_rising",
+   "ev": [
+    {
+     "at": [
+      48,
+      "foiz"
+     ],
+     "k": "tag",
+     "text": "FOIZ STAVKALARI ↑",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    49,
+    "2021-moliya"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      49,
+      "2021-moliya"
+     ],
+     "k": "label",
+     "text": "AQSH · QARZ FOIZLARIGA TO'LOV"
+    },
+    {
+     "at": [
+      49,
+      "392"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "2021",
+       "value": 392
+      },
+      {
+       "label": "2026",
+       "value": 1100,
+       "hl": true,
+       "at": [
+        49,
+        "trillion"
+       ]
+      }
+     ],
+     "prefix": "$",
+     "suffix": " MLRD"
+    }
+   ]
+  },
+  {
+   "at": [
+    50,
+    "Ya'ni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      50,
+      "Ya'ni"
+     ],
+     "k": "mascot",
+     "pose": "p_calculator",
+     "side": "right"
+    },
+    {
+     "at": [
+      50,
+      "uch"
+     ],
+     "k": "bigtext",
+     "text": "×3",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    51,
+    "Bu"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "$3 MLRD",
+   "sub": "HAR KUNI · FAQAT FOIZLARGA",
+   "show": [
+    51,
+    "3"
+   ]
+  },
+  {
+   "at": [
+    52,
+    "Endi"
+   ],
+   "type": "scene",
+   "bg": "bg_interest_vs_army",
+   "ev": [
+    {
+     "at": [
+      52,
+      "uchinchi"
+     ],
+     "k": "tag",
+     "text": "BYUDJETDA 3-O'RIN"
+    },
+    {
+     "at": [
+      52,
+      "mudofaa"
+     ],
+     "k": "stamp",
+     "text": "MUDOFAADAN KO'P"
+    }
+   ]
+  },
+  {
+   "at": [
+    53,
+    "Har"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      53,
+      "Har"
+     ],
+     "k": "label",
+     "text": "HAR $5 SOLIQDAN"
+    },
+    {
+     "at": [
+      53,
+      "1"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "FOIZLARGA",
+       "value": 20
+      },
+      {
+       "label": "QOLGAN XARAJATLAR",
+       "value": 80
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    54,
+    "Lekin"
+   ],
+   "type": "chapter",
+   "num": "4-QISM",
+   "title": "YAPONIYA JUMBOG'I"
+  },
+  {
+   "at": [
+    55,
+    "U"
+   ],
+   "type": "scene",
+   "bg": "bg_tokyo_bonds",
+   "ev": [
+    {
+     "at": [
+      55,
+      "Yaponiya"
+     ],
+     "k": "flag",
+     "code": "jp"
+    },
+    {
+     "at": [
+      55,
+      "inqirozga"
+     ],
+     "k": "tag",
+     "text": "NEGA INQIROZ YO'Q?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    56,
+    "Axir"
+   ],
+   "type": "number",
+   "prop": "prop_huge_note",
+   "value": "207%",
+   "sub": "YAPONIYA QARZI / IQTISODIYOT · XVF",
+   "show": [
+    56,
+    "207"
+   ]
+  },
+  {
+   "at": [
+    57,
+    "Bu"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      57,
+      "Bu"
+     ],
+     "k": "mascot",
+     "pose": "p_globe",
+     "side": "right"
+    },
+    {
+     "at": [
+      57,
+      "eng"
+     ],
+     "k": "tag",
+     "text": "RIVOJLANGAN DAVLATLAR ICHIDA ENG YUQORI",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    58,
+    "Sir"
+   ],
+   "type": "scene",
+   "bg": "bg_japan_savers",
+   "ev": [
+    {
+     "at": [
+      58,
+      "o'zi"
+     ],
+     "k": "tag",
+     "text": "QARZ — O'ZIGA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    59,
+    "Uning"
+   ],
+   "type": "scene",
+   "bg": "bg_japan_savers",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      59,
+      "markaziy"
+     ],
+     "k": "tag",
+     "text": "MARKAZIY BANK · BANKLAR"
+    },
+    {
+     "at": [
+      59,
+      "pensiya"
+     ],
+     "k": "tag",
+     "text": "SUG'URTA · PENSIYA FONDLARI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    60,
+    "Chet"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      60,
+      "Chet"
+     ],
+     "k": "label",
+     "text": "YAPONIYA OBLIGATSIYALARI KIMDA?"
+    },
+    {
+     "at": [
+      60,
+      "12"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "CHET ELDA",
+       "value": 12
+      },
+      {
+       "label": "YAPONIYA ICHIDA",
+       "value": 88
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    61,
+    "Bundan"
+   ],
+   "type": "scene",
+   "bg": "bg_tokyo_bonds",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      61,
+      "iyenada"
+     ],
+     "k": "stamp",
+     "text": "O'Z VALYUTASIDA"
+    }
+   ]
+  },
+  {
+   "at": [
+    62,
+    "Xo'p"
+   ],
+   "type": "chapter",
+   "num": "5-QISM",
+   "title": "QARZ QACHON XAVFLI?"
+  },
+  {
+   "at": [
+    63,
+    "Agar"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      63,
+      "Agar"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      63,
+      "qachon"
+     ],
+     "k": "tag",
+     "text": "QACHON MUAMMO?",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    64,
+    "Ko'pincha"
+   ],
+   "type": "scene",
+   "bg": "bg_som_dollar",
+   "ev": [
+    {
+     "at": [
+      64,
+      "chet"
+     ],
+     "k": "tag",
+     "text": "CHET EL VALYUTASIDA QARZ"
+    },
+    {
+     "at": [
+      64,
+      "topa"
+     ],
+     "k": "tag",
+     "text": "VALYUTA YETMASA — MUAMMO",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    65,
+    "Masalan"
+   ],
+   "type": "scene",
+   "bg": "bg_sri_lanka_queue",
+   "ev": [
+    {
+     "at": [
+      65,
+      "Shri-Lanka"
+     ],
+     "k": "flag",
+     "code": "lk"
+    },
+    {
+     "at": [
+      65,
+      "2022-yil"
+     ],
+     "k": "label",
+     "text": "2022-YIL, 12-APREL"
+    },
+    {
+     "at": [
+      65,
+      "51"
+     ],
+     "k": "tag",
+     "text": "$51 MLRD TO'LANMADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    66,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_sri_lanka_queue",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      66,
+      "birinchi"
+     ],
+     "k": "stamp",
+     "text": "1948-YILDAN BERI BIRINCHI"
+    },
+    {
+     "at": [
+      66,
+      "yoqilg'i"
+     ],
+     "k": "tag",
+     "text": "YOQILG'I · ELEKTR · DORI YO'Q",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    67,
+    "O'sha"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      67,
+      "O'sha"
+     ],
+     "k": "label",
+     "text": "SHRI-LANKA · 2022"
+    },
+    {
+     "at": [
+      67,
+      "7"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "TO'LASH KERAK",
+       "value": 7
+      },
+      {
+       "label": "ZAXIRADA",
+       "value": 1.9,
+       "hl": true,
+       "at": [
+        67,
+        "zaxirasida"
+       ]
+      }
+     ],
+     "prefix": "$",
+     "suffix": " MLRD"
+    }
+   ]
+  },
+  {
+   "at": [
+    68,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "O'ZBEKISTON",
+   "title": "VAZIYAT QANDAY?"
+  },
+  {
+   "at": [
+    70,
+    "Iqtisodiyot"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_finance",
+   "ev": [
+    {
+     "at": [
+      70,
+      "O'zbekistonning"
+     ],
+     "k": "flag",
+     "code": "uz"
+    },
+    {
+     "at": [
+      70,
+      "2026-yil"
+     ],
+     "k": "label",
+     "text": "2026-YIL, 1-OKTABR"
+    }
+   ]
+  },
+  {
+   "at": [
+    70,
+    "48"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "$48,86 MLRD",
+   "sub": "O'ZBEKISTON DAVLAT QARZI",
+   "show": [
+    70,
+    "48"
+   ]
+  },
+  {
+   "at": [
+    71,
+    "Bu"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      71,
+      "Bu"
+     ],
+     "k": "mascot",
+     "pose": "p_calculator",
+     "side": "right"
+    },
+    {
+     "at": [
+      71,
+      "1"
+     ],
+     "k": "bigtext",
+     "text": "$1 300",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      71,
+      "fuqaroga"
+     ],
+     "k": "tag",
+     "text": "HAR BIR FUQAROGA",
+     "x": 0.36,
+     "y": 0.62,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    72,
+    "2025-yil"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      72,
+      "2025-yil"
+     ],
+     "k": "label",
+     "text": "DAVLAT QARZI / IQTISODIYOT"
+    },
+    {
+     "at": [
+      72,
+      "32"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "O'ZBEKISTON",
+       "value": 32,
+       "hl": true
+      },
+      {
+       "label": "AQSH",
+       "value": 100,
+       "at": [
+        73,
+        "Amerikada"
+       ]
+      },
+      {
+       "label": "YAPONIYA",
+       "value": 200,
+       "at": [
+        73,
+        "Yaponiyada"
+       ]
+      }
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "at": [
+    74,
+    "O'zbekistonga"
+   ],
+   "type": "scene",
+   "bg": "bg_lenders_projects",
+   "ev": [
+    {
+     "at": [
+      74,
+      "Jahon"
+     ],
+     "k": "tag",
+     "text": "JAHON BANKI · $8,9 MLRD"
+    },
+    {
+     "at": [
+      74,
+      "Osiyo"
+     ],
+     "k": "tag",
+     "text": "OSIYO TARAQQIYOT BANKI · $8,3 MLRD",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    75,
+    "Qonunga"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_finance",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      75,
+      "60"
+     ],
+     "k": "stamp",
+     "text": "CHEGARA: 60%"
+    }
+   ]
+  },
+  {
+   "at": [
+    76,
+    "Lekin"
+   ],
+   "type": "scene",
+   "bg": "bg_som_dollar",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      76,
+      "dollarda"
+     ],
+     "k": "tag",
+     "text": "ASOSAN DOLLARDA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    77,
+    "2026-yilning"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      77,
+      "2026-yilning"
+     ],
+     "k": "label",
+     "text": "DAVLAT QARZI · 2026, 1-CHORAK"
+    },
+    {
+     "at": [
+      77,
+      "58"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "AQSH DOLLARIDA",
+       "value": 58
+      },
+      {
+       "label": "BOSHQA VALYUTALARDA",
+       "value": 42
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    78,
+    "Shuning"
+   ],
+   "type": "scene",
+   "bg": "bg_som_dollar",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      78,
+      "so'm"
+     ],
+     "k": "tag",
+     "text": "SO'M KURSI = QARZ YUKI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    79,
+    "Iqtisodchilar"
+   ],
+   "type": "chapter",
+   "num": "BAHS",
+   "title": "DAVLAT QARZI: YOMONMI YOKI FOYDALIMI?"
+  },
+  {
+   "at": [
+    81,
+    "Bir"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_debt",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      81,
+      "kelajak"
+     ],
+     "k": "tag",
+     "text": "1-FIKR: KELAJAKKA YUK",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    82,
+    "Foizlar"
+   ],
+   "type": "scene",
+   "bg": "bg_interest_rising",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      82,
+      "maktab"
+     ],
+     "k": "tag",
+     "text": "MAKTAB · SHIFOXONA · YO'L ↓",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    83,
+    "Shri-Lanka"
+   ],
+   "type": "scene",
+   "bg": "bg_sri_lanka_queue",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      83,
+      "Shri-Lanka"
+     ],
+     "k": "flag",
+     "code": "lk"
+    },
+    {
+     "at": [
+      83,
+      "oddiy"
+     ],
+     "k": "tag",
+     "text": "ODDIY ODAMLAR JABR KO'RADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    84,
+    "Ikkinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_debt",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      84,
+      "yomon"
+     ],
+     "k": "tag",
+     "text": "2-FIKR: QARZ O'Z-O'ZIDAN YOMON EMAS",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    85,
+    "Agar"
+   ],
+   "type": "scene",
+   "bg": "bg_infrastructure",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      85,
+      "yo'l"
+     ],
+     "k": "tag",
+     "text": "YO'L · ENERGETIKA · TA'LIM"
+    },
+    {
+     "at": [
+      85,
+      "oqlaydi"
+     ],
+     "k": "tag",
+     "text": "O'ZINI OQLAYDI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    86,
+    "Ular"
+   ],
+   "type": "scene",
+   "bg": "bg_japan_savers",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      86,
+      "Yaponiya"
+     ],
+     "k": "flag",
+     "code": "jp"
+    },
+    {
+     "at": [
+      86,
+      "boshqarilsa"
+     ],
+     "k": "tag",
+     "text": "TO'G'RI BOSHQARILSA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    87,
+    "Ikkala"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      87,
+      "Ikkala"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      87,
+      "nima"
+     ],
+     "k": "tag",
+     "text": "NIMA UCHUN OLINADI...",
+     "x": 0.36,
+     "y": 0.4,
+     "fg": "red"
+    },
+    {
+     "at": [
+      87,
+      "miqdoridan"
+     ],
+     "k": "tag",
+     "text": "...QANCHASIDAN MUHIMROQ",
+     "x": 0.36,
+     "y": 0.56
+    }
+   ]
+  },
+  {
+   "at": [
+    88,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "BIZ UCHUN",
+   "title": "NIMA UCHUN MUHIM?"
+  },
+  {
+   "at": [
+    89,
+    "Birinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_taxpayers",
+   "ev": [
+    {
+     "at": [
+      89,
+      "soliqlar"
+     ],
+     "k": "tag",
+     "text": "1. SOLIQLARDAN QAYTARILADI"
+    },
+    {
+     "at": [
+      89,
+      "barchamiz"
+     ],
+     "k": "tag",
+     "text": "BARCHAMIZ TO'LAYMIZ",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    90,
+    "Ikkinchidan"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      90,
+      "Ikkinchidan"
+     ],
+     "k": "mascot",
+     "pose": "p_empty_wallet",
+     "side": "right"
+    },
+    {
+     "at": [
+      90,
+      "foizlariga"
+     ],
+     "k": "tag",
+     "text": "2. FOIZLARGA KETGAN SO'M",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      90,
+      "boshqa"
+     ],
+     "k": "tag",
+     "text": "BOSHQA EHTIYOJGA YETMAYDI",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    91,
+    "Uchinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_som_dollar",
+   "ev": [
+    {
+     "at": [
+      91,
+      "so'm"
+     ],
+     "k": "tag",
+     "text": "3. SO'M KURSI ↔ QARZ YUKI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    92,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "JAVOB",
+   "title2": "DAVLATLAR NEGA QARZ OLADI VA KIM TO'LAYDI?"
+  },
+  {
+   "at": [
+    93,
+    "Davlatlar"
+   ],
+   "type": "scene",
+   "bg": "bg_infrastructure",
+   "ev": [
+    {
+     "at": [
+      93,
+      "loyihalar"
+     ],
+     "k": "tag",
+     "text": "LOYIHALAR · INQIROZLAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    94,
+    "Uni"
+   ],
+   "type": "scene",
+   "bg": "bg_generations",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      94,
+      "soliq"
+     ],
+     "k": "tag",
+     "text": "SOLIQ TO'LOVCHILAR"
+    },
+    {
+     "at": [
+      94,
+      "kelajak"
+     ],
+     "k": "tag",
+     "text": "BUGUN — BIZ, ERTAGA — AVLODLAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    95,
+    "Qaytarib"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      95,
+      "Qaytarib"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      95,
+      "valyutada"
+     ],
+     "k": "tag",
+     "text": "QAYSI VALYUTADA?",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      95,
+      "qayerga"
+     ],
+     "k": "tag",
+     "text": "QAYERGA SARFLANADI?",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    96,
+    "Davlat"
+   ],
+   "type": "title",
+   "title": "DAVLAT QARZI HAQIDA MEN HAM BILMAS EDIM",
+   "title2": "ENDI ESA HAMMAMIZ BILAMIZ"
+  },
+  {
+   "at": [
+    98,
+    "Ana"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      98,
+      "Ana"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      98,
+      "qarz"
+     ],
+     "k": "tag",
+     "text": "QARZ BILAN TEZROQ...",
+     "x": 0.36,
+     "y": 0.38
+    },
+    {
+     "at": [
+      98,
+      "qarzsiz"
+     ],
+     "k": "tag",
+     "text": "...YOKI QARZSIZ SEKINROQ?",
+     "x": 0.36,
+     "y": 0.55,
+     "fg": "red"
+    },
+    {
+     "at": [
+      98,
+      "sizningcha"
+     ],
+     "k": "like",
+     "x": 0.82,
+     "y": 0.2
+    }
+   ]
+  },
+  {
+   "at": [
+    99,
+    "Fikrlaringizni"
+   ],
+   "type": "scene",
+   "bg": "s_office",
+   "vfocus": 0.3,
+   "ev": [
+    {
+     "at": [
+      99,
+      "izohlarda"
+     ],
+     "k": "tag",
+     "text": "IZOHDA YOZING",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    100,
+    "Keyingi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      100,
+      "Keyingi"
+     ],
+     "k": "mascot",
+     "pose": "p_banknotes",
+     "side": "right"
+    },
+    {
+     "at": [
+      100,
+      "bitkoin"
+     ],
+     "k": "tag",
+     "text": "KEYINGI QISM:",
+     "x": 0.36,
+     "y": 0.42
+    },
+    {
+     "at": [
+      100,
+      "haqiqiy"
+     ],
+     "k": "tag",
+     "text": "BITKOIN — HAQIQIY PULMI?",
+     "x": 0.36,
+     "y": 0.57,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    101,
+    "O'tkazib"
+   ],
+   "type": "end",
+   "pose": 1,
+   "ev": [
+    {
+     "at": [
+      101,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.47,
+     "y": 0.35,
+     "dur": 3.4
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "name": "persecond",
+   "from": [
+    0,
+    "Amerika"
+   ],
+   "to": [
+    4,
+    "Bu"
+   ],
+   "hook": "AMERIKA HAR SONIYADA $76 000 QARZ OLMOQDA"
+  },
+  {
+   "name": "lender",
+   "from": [
+    24,
+    "Chet"
+   ],
+   "to": [
+    32,
+    "Chet"
+   ],
+   "hook": "AMERIKAGA KIM ENG KO'P QARZ BERGAN?"
+  },
+  {
+   "name": "interest",
+   "from": [
+    45,
+    "2017-yilda"
+   ],
+   "to": [
+    53,
+    "Har"
+   ],
+   "hook": "FOIZLARGA ARMIYADAN KO'P PUL"
+  },
+  {
+   "name": "japan",
+   "from": [
+    55,
+    "U"
+   ],
+   "to": [
+    61,
+    "Bundan"
+   ],
+   "hook": "QARZ 207%, LEKIN INQIROZ YO'Q"
+  },
+  {
+   "name": "srilanka",
+   "from": [
+    63,
+    "Agar"
+   ],
+   "to": [
+    67,
+    "O'sha"
+   ],
+   "hook": "DAVLAT QARZINI TO'LAY OLMASA NIMA BO'LADI?"
+  },
+  {
+   "name": "uzbekistan",
+   "from": [
+    70,
+    "Iqtisodiyot"
+   ],
+   "to": [
+    78,
+    "Shuning"
+   ],
+   "hook": "O'ZBEKISTON QANCHA QARZDOR?"
+  },
+  {
+   "name": "debate",
+   "from": [
+    81,
+    "Bir"
+   ],
+   "to": [
+    87,
+    "Ikkala"
+   ],
+   "hook": "DAVLAT QARZI YOMONMI?"
+  }
+ ],
+ "end_hold": 9,
+ "pauses": {
+  "33": 1.2,
+  "34": 1.1
+ },
+ "end_slots": 2,
+ "end_next": "BITKOIN",
+ "series_label": "9-QISM: DAVLAT QARZI",
+ "partners": "Hamkorlarimiz: californiauzbek.com va bysmillah.com loyihalari.",
+ "partner_logos": [
+  {
+   "img": "assets/partners/californiauzbek.png",
+   "anim": "assets/partners/californiauzbek_anim.webm",
+   "site": "californiauzbek.com"
+  },
+  {
+   "img": "assets/partners/bysmillah.png",
+   "anim": "assets/partners/bysmillah_anim.mp4",
+   "loop": true,
+   "site": "bysmillah.com",
+   "round": true
+  }
+ ],
+ "handle": "@bilmasboy",
+ "socials": [
+  [
+   "youtube",
+   "@bilmasboy"
+  ],
+  [
+   "instagram",
+   "@bilmas.boy"
+  ],
+  [
+   "tiktok",
+   "@bilmas.boy"
+  ],
+  [
+   "facebook",
+   "@bilmas.boy"
+  ],
+  [
+   "telegram",
+   "@bilmas_boy"
+  ]
+ ]
+}

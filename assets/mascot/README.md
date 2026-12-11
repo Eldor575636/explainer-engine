@@ -45,3 +45,6 @@ Thumbnail poses (3:4, full body, made per episode for the A/B/C thumbnails; use 
 | t_bank_laptop | holds a laptop, banknotes swirl up out of it, amazed, finger raised | money created digitally, "a loan = new money" |
 | t_bank_crack | alarmed, holds up a small bank building that is cracking | bank runs, bank failure, "what if the bank closes" |
 | t_bank_pen | confident smile, holds up a fountain pen, banknotes swirl around him | money created with a signature, lending, contracts |
+| t_debt_chain | worried, drags a red iron ball chained to his ankle | debt as a burden, "who pays the debt" |
+| t_debt_globe | clever smile, studies a small globe with a magnifying glass | world comparisons, "which country...?" |
+| t_debt_receipt | shocked, holds an endless receipt piling on the floor | huge bills, debt totals, interest costs |
