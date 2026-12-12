@@ -58,6 +58,7 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 ## E08 Bank Money status (2026-12-10)
 - 2026-12-11: long video uploaded https://youtu.be/FVKOGDUD1Mk (private, scheduledPublishAt 2026-12-25 12:00Z verified).
 - 2026-12-11: Telegram DONE in Chrome: announcement Dec 25 04:15 (thumb A + link) + 7 Shorts Dec 25-31 06:00 (540p copies, captions with link), verified in Scheduled Messages.
+- 2026-12-12: YouTube Shorts 1-3 scheduled + verified: https://youtu.be/-OS3--nNqbo (Dec 25), https://youtu.be/59o5e0Rccl8 (Dec 26), https://youtu.be/Asf9M8T-QH4 (Dec 27), 06:00 PST. Shorts 4-6 next (Dec 13 reminder), 7 on Dec 14.
 - PRODUCED: owner's edited script (108 sentences) voiced (ElevenLabs 6 parts, 4,502 credits), render 10:00
   (work/ep08/E08_Banklar_va_pul.mp4), 114 beats, 7 Shorts, thumbs A/B/C, 7 Shorts covers + _tiktok copies, upload_texts.txt
   (titles, chapters, quiz, Shorts/Telegram captions). All on the Mac (E08 Bank Money/1-6 + E08_upload_texts.txt).
