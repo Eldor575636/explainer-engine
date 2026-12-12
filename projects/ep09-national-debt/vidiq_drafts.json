@@ -1,0 +1,68 @@
+{
+ "long": {
+  "postId": "1ddcaa41-e43f-43b6-9343-d78ff290235d",
+  "rev": "177604a0",
+  "yt": "4e2e84af-e55e-4858-b0fe-c706d6901da6",
+  "when": "2027-01-01T04:00:00-08:00",
+  "thumbA_imageId": "7cdef7cf-421c-467d-9e69-657682601ae2"
+ },
+ "shorts": [
+  {
+   "n": 1,
+   "name": "persecond",
+   "postId": "b1c1025c-d4c3-4787-9380-256d28c8495e",
+   "yt": "0202d005-e553-4771-b491-34a884078cfd",
+   "when": "2027-01-01T06:00:00-08:00",
+   "tiktok_ig": "scheduled 2026-12-12"
+  },
+  {
+   "n": 2,
+   "name": "lender",
+   "postId": "f2a158c0-2ca1-428a-9b49-2e47cdb6b7e7",
+   "yt": "174066d2-4a9d-48b4-b191-4307cead4741",
+   "when": "2027-01-02T06:00:00-08:00",
+   "tiktok_ig": "scheduled 2026-12-12"
+  },
+  {
+   "n": 3,
+   "name": "interest",
+   "postId": "bf0094ff-c794-4660-b9e1-cb3ababc4a53",
+   "yt": "eec3347a-ee7e-4d40-8104-fd0abfe70c04",
+   "when": "2027-01-03T06:00:00-08:00",
+   "tiktok_ig": "scheduled 2026-12-12"
+  },
+  {
+   "n": 4,
+   "name": "japan",
+   "postId": "ec779bf1-f67e-4c1b-9189-2b1d16174f73",
+   "yt": "6b2d0d91-8726-4a89-b26c-6a5202fbbf55",
+   "when": "2027-01-04T06:00:00-08:00",
+   "tiktok_ig": "scheduled 2026-12-12"
+  },
+  {
+   "n": 5,
+   "name": "srilanka",
+   "postId": "55834855-136b-4b7f-b380-f854f0aad790",
+   "yt": "86790bc5-767b-475f-b9a3-df93c1d4ac4c",
+   "when": "2027-01-05T06:00:00-08:00",
+   "tiktok_ig": "scheduled 2026-12-12"
+  },
+  {
+   "n": 6,
+   "name": "uzbekistan",
+   "postId": "0e6bb75d-069d-4a1c-9242-1f25b408b907",
+   "yt": "63fbc8fd-c400-4698-ad0b-ee6d50590e4e",
+   "when": "2027-01-06T06:00:00-08:00",
+   "tiktok_ig": "scheduled 2026-12-12"
+  },
+  {
+   "n": 7,
+   "name": "debate",
+   "postId": "ede13a7c-3626-4b87-b7d9-03c5ec4c3f4e",
+   "yt": "0b0c8636-03c2-477f-8959-f3ee9c085dc2",
+   "when": "2027-01-07T06:00:00-08:00",
+   "tiktok_ig": "scheduled 2026-12-12"
+  }
+ ],
+ "youtube_upload_plan": "Dec 13 = E08 Shorts 4-6; Dec 14 = E08 Short 7 + E09 long + E09 Short 1; Dec 15 = E09 Shorts 2-4; Dec 16 = E09 Shorts 5-7. Re-send publishAt + privacy public via draft_update right before each publish."
+}
