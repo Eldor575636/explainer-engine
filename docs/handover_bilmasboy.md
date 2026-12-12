@@ -69,7 +69,7 @@ Read CLAUDE.md first; this file is only the current status and next steps.
 
 ## Next scripts (written 2026-12-07, owner review pending)
 - E08 Bank Money (release Dec 25): projects/ep08-bank-money/ (master.md, sources.md, uz/script.txt 108 sentences ~8.1k chars,
-  clips.md = 7 Shorts). E09 National Debt (release Jan 1): projects/ep09-national-debt/, rendered 2026-12-11 (9:53, 102 sentences, 7 Shorts, covers, TikTok copies, upload_texts with quiz), all on the Mac. Next: owner watch-through, then vidIQ/Telegram scheduling Jan 1-7 after his OK.
+  clips.md = 7 Shorts). E09 National Debt (release Jan 1): projects/ep09-national-debt/, rendered 2026-12-11 (9:53, 102 sentences, 7 Shorts, covers, TikTok copies, upload_texts with quiz), all on the Mac. Owner OK 2026-12-12: TikTok + IG for all 7 Shorts SCHEDULED Jan 1-7 06:00 PST (IG collab california_uzbek). YouTube long + Shorts are vidIQ drafts (projects/ep09-national-debt/vidiq_drafts.json), published by reminders Dec 14 (long + S1, then Telegram with the real link), Dec 15 (S2-4), Dec 16 (S5-7). Release-eve reminder Dec 31 18:00.
   Both on the Mac: AI Bilmas Boy/Season 1/E0X <name>/1 Script and 00 Shared/Masters/E0X <name>/1 Master script.
 - Both follow the new Viral clip rules (docs/master-episode.md): 7 standalone clips per script, cut list ready for make_beats.
 - E10 Bitcoin (Jan 8, 94 sentences ~6.7k chars) and E11 Housing (Jan 15, 87 sentences ~6.2k chars) written the same day;
