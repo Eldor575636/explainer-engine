@@ -8,7 +8,7 @@ Fri-Thu 06:00 PST. Eldor Explains Tuesdays from the English backlog. Status of e
 | Ep | Release | Topic | Status | Hook / loop | Local segment | Debate question (end) |
 |---|---|---|---|---|---|---|
 | E07 | Dec 18 | Remittances | scheduled 2026-12-09: YouTube long https://youtu.be/-8O2uuwX754 (Dec 18 04:00) + Shorts 1-2; TikTok/IG all 7 Shorts; YouTube Shorts 3-7 publish Dec 10/11 (vidIQ 3/day cap); Telegram done (Chrome); FB via IG crosspost | $18.9 bn sent home in 2025, ~2x gold exports | the whole episode is local (Uzbek migrants) | Does working abroad help Uzbekistan more than it costs? |
-| E08 | Dec 25 | Bank money | produced, on Mac; scheduling pending | banks create money when they lend | what happens to your money if a bank closes | Should banks be allowed to create money? |
+| E08 | Dec 25 | Bank money | scheduled: YouTube long https://youtu.be/FVKOGDUD1Mk + Shorts 1-3; Shorts 4-7 Dec 13-14; TikTok/IG + Telegram done | banks create money when they lend | what happens to your money if a bank closes | Should banks be allowed to create money? |
 | E09 | Jan 1 | National debt | TikTok+IG scheduled; YouTube Dec 14-16; Telegram Dec 14 | US adds ~$76,000 of debt every second | $48.9 bn, ~$1,300 per citizen, ~32% of GDP | Is government debt always bad? |
 | E10 | Jan 8 | Bitcoin | script written, owner review | 10,000 BTC for two pizzas | licensed platforms only, 663k clients | Money of the future or a bubble? |
 | E11 | Jan 15 | Housing | script written (~9 min) | a 60 m² Tashkent flat = ~10 years of average wage | Tashkent $/m², mortgages | Rent or buy? |
