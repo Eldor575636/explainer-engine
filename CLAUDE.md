@@ -358,6 +358,13 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   white outline in the middle, a mustard torn-paper label near the top with 1-2 words. Make them with nano_banana_pro 9:16
   using two of those covers as style references and NO text in the prompt; `shorts_cover.py --label` adds the label in the
   new alphabet. Save as `5 Thumbnail/Shorts/EXX_<n>_<name>.jpg`. Keep the label below the top ~13% (TikTok's grid crops to 3:4).
+- **Owner (2026-12-20): Shorts covers are a STANDARD STEP with ready Nano Banana prompts.** Our Higgsfield covers (E04-E09: small prop
+  sticker, pale empty frame) do not match his Gemini style (E01-E03: one LARGE expressive person/scene filling the lower 70%, bold flat
+  navy/mustard/red, white sticker outline, faint beige sketch background, mustard torn label near the top). For every episode, write
+  `projects/<ep>/cover_prompts.txt` (one prompt per Short: shared style block + scene + exact label, template in ep09-national-debt) and
+  put it in `EXX/5 Thumbnail/Shorts/EXX_cover_prompts.txt` together with the Shorts, BEFORE scheduling. Owner makes them in Gemini with
+  2 old covers as references and saves them as EXX_<n>_<name>.jpg; then run `shorts_cover.py --video` (and --label only if Gemini
+  misspelled the label) and schedule. Real living people: generic faces, never a likeness.
 - vidIQ cannot set a cover, so TikTok/Instagram get a copy of each Short that opens on its cover for 0.2 s
   (`shorts_cover.py --video`); YouTube keeps the original file and its Shorts cover is picked in the YouTube app.
 - **Owner's manual checklist per release (remind him the evening before every Friday episode, owner's request 2026-11-15):**
