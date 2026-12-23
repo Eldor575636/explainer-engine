@@ -1,0 +1,27 @@
+{
+ "t_btc_coin": {
+  "kind": "thumb",
+  "aspect": "3:4",
+  "prompt": "Full-body single character standing, centered, whole figure visible from head to shoes with a small margin, on a completely plain flat cream background (#F4EEDF), no floor, no shadow, no other objects except what he holds. Portrait frame. The character is the cartoon mascot from the reference images: the same man with the same face, swept dark navy hair, clean-shaven, round friendly face, navy three-piece suit, white shirt, red tie, gold watch chain, mustard pocket square detail. Keep his face, hair, proportions and outfit exactly as in the references, same flat vector cartoon style with clean navy outlines. Never include any text, letters, numbers, logos or labels anywhere, not even on papers, banknotes, screens, signs or price tags (leave them blank). Pose: hugging a large golden digital coin with a plain circuit-board pattern and no symbol on it to his chest with both arms, delighted wide smile, eyes closed happily."
+ },
+ "t_btc_pizza": {
+  "kind": "thumb",
+  "aspect": "3:4",
+  "prompt": "Full-body single character standing, centered, whole figure visible from head to shoes with a small margin, on a completely plain flat cream background (#F4EEDF), no floor, no shadow, no other objects except what he holds. Portrait frame. The character is the cartoon mascot from the reference images: the same man with the same face, swept dark navy hair, clean-shaven, round friendly face, navy three-piece suit, white shirt, red tie, gold watch chain, mustard pocket square detail. Keep his face, hair, proportions and outfit exactly as in the references, same flat vector cartoon style with clean navy outlines. Never include any text, letters, numbers, logos or labels anywhere, not even on papers, banknotes, screens, signs or price tags (leave them blank). Pose: holding two flat closed pizza boxes stacked in his hands, shocked face with wide eyes and open mouth, a drop of sweat on his forehead."
+ },
+ "t_btc_bubble": {
+  "kind": "thumb",
+  "aspect": "3:4",
+  "prompt": "Full-body single character standing, centered, whole figure visible from head to shoes with a small margin, on a completely plain flat cream background (#F4EEDF), no floor, no shadow, no other objects except what he holds. Portrait frame. The character is the cartoon mascot from the reference images: the same man with the same face, swept dark navy hair, clean-shaven, round friendly face, navy three-piece suit, white shirt, red tie, gold watch chain, mustard pocket square detail. Keep his face, hair, proportions and outfit exactly as in the references, same flat vector cartoon style with clean navy outlines. Never include any text, letters, numbers, logos or labels anywhere, not even on papers, banknotes, screens, signs or price tags (leave them blank). Pose: alarmed, leaning back and pointing with one hand at a big floating transparent soap bubble with a large golden digital coin with a plain circuit-board pattern and no symbol on it inside it, the bubble showing a small crack."
+ },
+ "prop_btc_coin": {
+  "kind": "prop",
+  "aspect": "1:1",
+  "prompt": "Single object, centered, on a completely plain flat cream background (#F4EEDF), no floor, no shadow: a large golden digital coin with a plain circuit-board pattern and no symbol on it, seen slightly from the front, thick navy outline, mustard and gold fills. Flat vector editorial illustration, deep navy linework, limited palette cream, navy, red, mustard. Never include any text, letters, numbers, symbols or logos."
+ },
+ "prop_pizza": {
+  "kind": "prop",
+  "aspect": "1:1",
+  "prompt": "Single object, centered, on a completely plain flat cream background (#F4EEDF), no floor, no shadow: two flat closed pizza boxes stacked, the top one slightly open showing a pizza with red tomato and mustard cheese. Flat vector editorial illustration, deep navy linework, limited palette cream, navy, red, mustard. Never include any text, letters, numbers, symbols or logos."
+ }
+}

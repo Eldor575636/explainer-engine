@@ -48,3 +48,6 @@ Thumbnail poses (3:4, full body, made per episode for the A/B/C thumbnails; use 
 | t_debt_chain | worried, drags a red iron ball chained to his ankle | debt as a burden, "who pays the debt" |
 | t_debt_globe | clever smile, studies a small globe with a magnifying glass | world comparisons, "which country...?" |
 | t_debt_receipt | shocked, holds an endless receipt piling on the floor | huge bills, debt totals, interest costs |
+| t_btc_coin | delighted, eyes closed, hugs a big golden digital coin (no symbol) | bitcoin/crypto hype, "digital gold" |
+| t_btc_pizza | shocked and sweating, holds two pizza boxes | the 10,000-bitcoin pizza, missed fortunes |
+| t_btc_bubble | alarmed, points at a cracked soap bubble with a coin inside | bubbles, crashes, "future money or bubble?" |

@@ -1,0 +1,3046 @@
+{
+ "layers": "layers",
+ "auto_skip": [
+  "2025-yil",
+  "2026-yil",
+  "2009-yil",
+  "2010-yilda",
+  "2021-yilda",
+  "2022-yil",
+  "AQSh",
+  "Xalqaro",
+  "FTX",
+  "Satoshi"
+ ],
+ "music": {
+  "curious": "../../assets/music/curious.mp3",
+  "dramatic": "../../assets/music/dramatic.mp3",
+  "calm": "../../assets/music/calm.mp3"
+ },
+ "mascot": {
+  "img": "mascot_v2",
+  "parts": 4,
+  "full_body": true,
+  "more": [
+   {
+    "img": "mascot_v3a_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3a_3",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_0",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_1",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_2",
+    "parts": 1
+   },
+   {
+    "img": "mascot_v3b_3",
+    "parts": 1
+   }
+  ]
+ },
+ "yt_bar": false,
+ "ui": {
+  "subscribe": "OBUNA BO'LING",
+  "subscribed": "OBUNA BO'LDINGIZ",
+  "like": "LAYK",
+  "next": "KEYINGI VIDEO"
+ },
+ "sentences": [
+  "2010-yilda Amerikada bir dasturchi ikkita pitsa uchun 10 ming bitkoin to'lagandi.",
+  "O'sha paytda bu bitkoinlar bozorda atigi 41 dollar turardi.",
+  "2025-yil oktabrida esa o'sha 10 ming bitkoinning narxi 1 milliard 260 million dollardan oshdi.",
+  "Lekin oradan bir yil o'tib, bitkoin narxi yarmidan ko'proqqa tushib ham ketdi.",
+  "Xo'sh, bitkoin haqiqiy pulmi yoki shunchaki ba'zilarning qimmat o'yinchog'imi?",
+  "Bugun bitkoinni rasmiy pul qilgan birinchi davlat nega uch yildan sal ko'proq vaqt o'tib bu qarordan qaytganini ko'rasiz.",
+  "Shuningdek, O'zbekistonda bitkoin bilan nimalar qilish mumkin va nimalar mumkin emasligini bilib olasiz.",
+  "Mening ismim Bilmas, negadir meni Bilmasboy deb tanishadi.",
+  "Bilganlarim meni boy qilgan bo'lsa, bilmaganlarim ustida hanuzgacha savollar so'rayman, izlanaman.",
+  "Hamda shu yo'lda topganlarimni siz bilan ulashib boraman.",
+  "O'tgan safar davlatlar nega qarz olishini va bu qarzni kim to'lashini bilib olgandik.",
+  "Bitkoin tarafdorlarining aytishicha, bitkoin aynan shunday qarz va ko'p chop etilayotgan pulga javob sifatida yaratilgan va bu muammoga yechim bo'la oladi.",
+  "Hatto bitkoinning eng birinchi blokiga 2009-yil 3-yanvardagi Britaniya gazetasining \"Moliya vaziri banklarni ikkinchi marta qutqarish arafasida\" degan sarlavhasi yozib qo'yilgandi.",
+  "Demak, bugungi mavzu: bitkoin.",
+  "Avval bitkoin nima ekanini aniqlab olaylik.",
+  "Bitkoin 2009-yil yanvarida ishga tushirilgan raqamli valyuta.",
+  "Uni Satoshi Nakamoto taxallusi ostidagi odam yoki odamlar guruhi yaratgan.",
+  "Bu insonning asl shaxsi, kimligi hali ham noma'lum.",
+  "Bitkoinning markaziy banki ham, egasi ham yo'q.",
+  "Barcha to'lovlar dunyo bo'ylab minglab kompyuterlarda saqlanadigan umumiy elektron daftarga yoziladi.",
+  "Bu daftar esa blokcheyn deb ataladi.",
+  "Eng muhim qoida: jami bitkoinlar soni hech qachon 21 milliondan oshmasligi belgilab qo'yilgan.",
+  "Yangi bitkoinlarni kompyuterlar murakkab matematik masalalarni yechish orqali chiqaradi va bu ish borgan sari qiyinlashib boradi.",
+  "Bu jarayon oltin qazib olishga o'xshatilgani uchun ingliz tilida mayning, ya'ni qazib olish deb ataladi.",
+  "Har to'rt yilda bu ish uchun beriladigan mukofot ikki barobar kamayib boradi.",
+  "Endi bir savol beraman, javobini o'ylab ko'ring.",
+  "Bitkoinni rasmiy pul deb e'lon qilgan dunyodagi birinchi davlat qaysi?",
+  "Amerika, Shveytsariya yoki Salvadormi?",
+  "To'g'ri javob Salvador.",
+  "Bu Markaziy Amerikadagi kichik davlat 2021-yilda bitkoinni AQSh dollari bilan bir qatorda qonuniy to'lov vositasi sifatida qabul qilgan.",
+  "Do'konlar bitkoinni qabul qilishga majbur bo'lgan, soliqlarni esa bitkoinda to'lash ham mumkin edi.",
+  "Bu tajriba qanday tugaganini esa birozdan keyin ko'ramiz.",
+  "Shu o'rinda, bir soniya to'xtab: agar bunday mavzular sizga qiziq bo'lsa, kanalga obuna bo'lishni unutmang.",
+  "Davom etamiz.",
+  "Ta'kidlash joizki, bitkoin tarafdorlari uni pulning yangi shakli deb ishonishadi.",
+  "Birinchidan, uning soni cheklangan, shuning uchun uni hech kim chop etib, qadrsizlantira olmaydi.",
+  "Shu sababli ular bitkoinni raqamli oltin deb atashadi.",
+  "Ikkinchidan, bitkoin hisobini hech bir bank yoki davlat to'xtatib qo'ya olmaydi.",
+  "Uchinchidan, uni bank orqali o'tmasdan dunyoning istalgan nuqtasiga yuborish mumkin.",
+  "Nazariyada bu chet eldagi migrantlar uchun ham qulay bo'lishi kerak edi.",
+  "Endi amalda bitkoin bilan nima sodir bo'lganini ko'raylik.",
+  "Pul bo'lish uchun narx barqaror bo'lishi kerak, chunki qadri tez o'zgaradigan pul iqtisodiyotga va odamlarning kundalik hayotiga juda katta ta'sir o'tkazadi.",
+  "Bitkoin narxi esa juda tez o'zgaradi.",
+  "2025-yil 6-oktabrda bitkoin 126 ming dollardan oshib, tarixiy rekord o'rnatdi.",
+  "2026-yil 5-dekabrda esa uning narxi 41 ming dollardan pastga tushib ketdi.",
+  "Ya'ni bir yildan sal ko'proq vaqtda bitkoin o'z qadrining qariyb uchdan ikki qismini yo'qotdi.",
+  "Tasavvur qiling: oyligingiz bitkoinda bo'lsa, bir yilda uning yarmidan ko'pi yo'qolishi mumkin edi.",
+  "Aynan shu sababdan ham, oddiy do'konlar non yoki go'sht narxini bitkoinda yozib qo'ya olmaydi.",
+  "Biroz oldin aytgan Salvadorda-chi, u yerda nima bo'ldi?",
+  "Davlat o'z fuqarolariga maxsus bitkoin hamyonini taqdim etib, hatto unga 30 dollarlik bonus ham qo'shib bergandi.",
+  "Shunga qaramay, ko'pchilik oddiy xaridlar uchun baribir dollardan foydalanishda davom etdi.",
+  "Xalqaro valyuta jamg'armasi bitkoinning qonuniy to'lov vositasi bo'lishi katta xavf tug'dirishini bir necha bor ogohlantirgan.",
+  "Jamg'arma moliyaviy barqarorlik, davlat byudjeti va jinoiy pullarning nazoratsiz aylanishi bilan bog'liq xavflarni ko'rsatgan.",
+  "Oxir-oqibat Salvador 1 milliard 400 million dollarlik kredit olish uchun Xalqaro valyuta jamg'armasi bilan kelishdi va bu kreditning shartlaridan biri bitkoin qonunini o'zgartirish edi.",
+  "2025-yil 29-yanvarda Salvador parlamenti ayni shu qonunni o'zgartirdi.",
+  "Endilikda Salvador do'konlari bitkoinni qabul qilishga majbur emas, soliqlarni esa bitkoinda to'lab bo'lmaydi.",
+  "Bitkoinning yana ikkita jiddiy muammosi bor.",
+  "Birinchisi elektr energiyasi.",
+  "Kembrij universiteti hisobiga ko'ra, bitkoin tarmog'i bir yilda qariyb 138 teravatt-soat elektr ishlatadi.",
+  "Bu dunyodagi barcha elektr energiyasining qariyb 0,5 foizi, ya'ni Norvegiya kabi davlatning butun yillik iste'moliga yaqin.",
+  "Ikkinchi muammo firibgarlik.",
+  "Bitkoin tizimining o'zini buzish juda qiyin, lekin uni saqlaydigan birjalar boshqa gap.",
+  "Bundan tashqari, blokcheyn asosida bitkoinga o'xshash minglab yangi elektron tangalar chiqdi, ularning ayrimlari aynan firibgarlik uchun yaratilgan va allaqachon qulab tushgan.",
+  "Masalan, 2022-yil noyabrida dunyodagi eng mashhur kripto birjalardan biri FTX bir necha kun ichida qulab tushdi.",
+  "Sud qaroriga ko'ra, mijozlarning qariyb 8 milliard dollari yo'qolgan edi.",
+  "Birja asoschisi esa 25 yilga qamoq jazosiga hukm qilindi.",
+  "Xo'sh, O'zbekistonda vaziyat qanday?",
+  "O'zbekistonda kriptoaktivlar bilan savdo qilish faqat litsenziyaga ega platformalarda mumkin.",
+  "Ularni Istiqbolli loyihalar milliy agentligi nazorat qiladi.",
+  "2026-yil boshida mamlakatda 3 ta kripto birja, 12 ta kripto do'kon va 6 ta kripto depozitariy faoliyat yuritgani ma'lum qilingan.",
+  "Ularning mijozlari soni 663 mingdan oshgan.",
+  "2025-yilda rasmiy kripto aylanmasi 2 milliard dollardan oshgan.",
+  "Shu bilan birga, agentlik bir yilda litsenziyasiz ishlayotgan 3 mingdan ortiq saytni bloklashga yo'naltirgan.",
+  "2026-yildan esa maxsus tartibda stabilkoinlar to'lov vositasi sifatida tan olindi.",
+  "Stabilkoin bu narxi dollar kabi barqaror valyutaga bog'langan kriptovalyuta.",
+  "Ularning narxi deyarli o'zgarmaydi, shuning uchun ular bilan bitkoindagidek katta daromad ham, katta zarar ham bo'lmaydi.",
+  "Iqtisodchilar orasida bu borada katta bahs bor.",
+  "Ular bitkoin kelajak pulimi yoki katta pufakmi, degan savol ustida bahslashadi.",
+  "Bir tomon fikricha, bitkoin raqamli oltin va kelajak valyutasi.",
+  "Ular bitkoinning soni cheklangani, uni hech kim chop eta olmasligi va u yillar davomida eng ko'p o'sgan aktivlardan biri bo'lganini ta'kidlashadi.",
+  "Ikkinchi tomon fikricha, bitkoinning ortida na zavod, na yer, na daromad bor.",
+  "Ular bitkoin narxi faqat odamlarning ishonchiga bog'liqligi va bu ishonch tez yo'qolishi mumkinligiga ko'proq e'tibor qaratishadi.",
+  "Ular Salvador tajribasini, katta elektr sarfini va FTX kabi qulashlarni misol qilib keltiradi.",
+  "Ammo ikkala tomon bitta narsada kelishadi: bitkoin hozircha kundalik pul emas, balki juda tebranuvchan aktiv, xolos.",
+  "Xo'sh, bu bizga nima uchun muhim?",
+  "Birinchidan, bitkoin narxi bir yilda ikki barobar oshishi ham, yarmiga tushishi ham mumkin.",
+  "Ikkinchidan, bankdagi omonatlardan farqli ravishda, bitkoin hisobini davlat kafolatlamaydi.",
+  "Uchinchidan, O'zbekistonda qonun faqat litsenziyaga ega platformalarga ruxsat beradi, boshqa joylarda esa firibgarlik xavfi yuqori.",
+  "Demak, ko'rsatuv avvalidagi savolga qaytsak, bitkoin haqiqiy pulmi?",
+  "Hozircha bitkoin pulning barcha vazifalarini bajara olmaydi: uning narxi juda tez o'zgaradi va kam joyda u bilan to'lov qilinadi.",
+  "U ko'proq yuqori xavfli investitsiya aktiviga o'xshaydi: katta daromad ham, katta zarar ham keltirishi mumkin.",
+  "Uning kelajagi esa odamlar unga qanchalik ishonishiga bog'liq.",
+  "Bitkoin haqida men ham bilmas edim.",
+  "Endi esa hammamiz bilamiz.",
+  "Ana endi sizga savol: sizningcha, bitkoin kelajak pulimi yoki katta pufakmi?",
+  "Fikringizni izohlarda yozib qoldiring.",
+  "Keyingi qismda esa uy-joy narxlari nega bunchalik tez qimmatlashayotganini bilib olamiz.",
+  "O'tkazib yubormaslik uchun obuna bo'ling, qo'ng'iroqchani bosing va ko'rsatuvni do'stlaringizga ulashing."
+ ],
+ "beats": [
+  {
+   "at": [
+    0,
+    "2010-yilda"
+   ],
+   "type": "scene",
+   "bg": "bg_pizza_2010",
+   "mood": "curious",
+   "ev": [
+    {
+     "at": [
+      0,
+      "Amerikada"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      0,
+      "2010-yilda"
+     ],
+     "k": "label",
+     "text": "2010-YIL, MAY"
+    },
+    {
+     "at": [
+      0,
+      "pitsa"
+     ],
+     "k": "tag",
+     "text": "2 TA PITSA = 10 000 BITKOIN",
+     "fg": "red"
+    }
+   ],
+   "vfocus": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "at": [
+    1,
+    "O'sha"
+   ],
+   "type": "number",
+   "prop": "prop_pizza",
+   "value": "$41",
+   "sub": "10 000 BITKOIN · 2010",
+   "show": [
+    1,
+    "41"
+   ]
+  },
+  {
+   "at": [
+    2,
+    "2025-yil"
+   ],
+   "type": "scene",
+   "bg": "bg_pizza_fortune",
+   "ev": [
+    {
+     "at": [
+      2,
+      "2025-yil"
+     ],
+     "k": "label",
+     "text": "2025-YIL, OKTABR"
+    },
+    {
+     "at": [
+      2,
+      "milliard"
+     ],
+     "k": "tag",
+     "text": "$1,26 MLRD+",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    3,
+    "Lekin"
+   ],
+   "type": "scene",
+   "bg": "bg_coin_crash",
+   "ev": [
+    {
+     "at": [
+      3,
+      "yarmidan"
+     ],
+     "k": "stamp",
+     "text": "YARMIDAN KO'P ↓",
+     "x": 0.3,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    4,
+    "Xo'sh"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      4,
+      "Xo'sh"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      4,
+      "haqiqiy"
+     ],
+     "k": "tag",
+     "text": "HAQIQIY PULMI?",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      4,
+      "o'yinchog'imi"
+     ],
+     "k": "tag",
+     "text": "YOKI QIMMAT O'YINCHOQMI?",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    5,
+    "Bugun"
+   ],
+   "type": "scene",
+   "bg": "bg_salvador_town",
+   "ev": [
+    {
+     "at": [
+      5,
+      "birinchi"
+     ],
+     "k": "flag",
+     "code": "sv"
+    },
+    {
+     "at": [
+      5,
+      "birinchi"
+     ],
+     "k": "tag",
+     "text": "BIRINCHI DAVLAT"
+    },
+    {
+     "at": [
+      5,
+      "qaytganini"
+     ],
+     "k": "tag",
+     "text": "NEGA QAYTDI?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    6,
+    "Shuningdek"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_crypto",
+   "ev": [
+    {
+     "at": [
+      6,
+      "O'zbekistonda"
+     ],
+     "k": "flag",
+     "code": "uz"
+    },
+    {
+     "at": [
+      6,
+      "mumkin"
+     ],
+     "k": "tag",
+     "text": "NIMA MUMKIN?"
+    },
+    {
+     "at": [
+      6,
+      "emasligini"
+     ],
+     "k": "tag",
+     "text": "NIMA MUMKIN EMAS?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    7,
+    "Mening"
+   ],
+   "type": "intro",
+   "pose": 3
+  },
+  {
+   "at": [
+    8,
+    "Bilganlarim"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      8,
+      "Bilganlarim"
+     ],
+     "k": "mascot",
+     "pose": "p_book",
+     "side": "right"
+    },
+    {
+     "at": [
+      8,
+      "Bilganlarim"
+     ],
+     "k": "tag",
+     "text": "BILIM = BOYLIK",
+     "x": 0.32,
+     "y": 0.3
+    },
+    {
+     "at": [
+      8,
+      "savollar"
+     ],
+     "k": "tag",
+     "text": "SO'RAYMAN",
+     "x": 0.32,
+     "y": 0.45
+    },
+    {
+     "at": [
+      8,
+      "izlanaman"
+     ],
+     "k": "tag",
+     "text": "IZLANAMAN",
+     "x": 0.32,
+     "y": 0.58
+    }
+   ]
+  },
+  {
+   "at": [
+    9,
+    "Hamda"
+   ],
+   "type": "scene",
+   "bg": "s_library",
+   "vfocus": 0.33,
+   "ev": [
+    {
+     "at": [
+      9,
+      "topganlarimni"
+     ],
+     "k": "tag",
+     "text": "TOPGANLARIMNI"
+    },
+    {
+     "at": [
+      9,
+      "ulashib"
+     ],
+     "k": "tag",
+     "text": "SIZ BILAN ULASHAMAN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    10,
+    "O'tgan"
+   ],
+   "type": "scene",
+   "bg": "bg_ledger",
+   "ev": [
+    {
+     "at": [
+      10,
+      "O'tgan"
+     ],
+     "k": "label",
+     "text": "9-QISM: DAVLAT QARZI"
+    }
+   ]
+  },
+  {
+   "at": [
+    11,
+    "Bitkoin"
+   ],
+   "type": "scene",
+   "bg": "bg_money_press",
+   "ev": [
+    {
+     "at": [
+      11,
+      "qarz"
+     ],
+     "k": "tag",
+     "text": "QARZ VA KO'P PUL CHOP ETISH"
+    }
+   ]
+  },
+  {
+   "at": [
+    11,
+    "yaratilgan"
+   ],
+   "type": "scene",
+   "bg": "bg_digital_gold",
+   "ev": [
+    {
+     "at": [
+      11,
+      "yechim"
+     ],
+     "k": "tag",
+     "text": "BITKOIN — YECHIMMI?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    "Hatto"
+   ],
+   "type": "scene",
+   "bg": "bg_first_block",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      12,
+      "birinchi"
+     ],
+     "k": "tag",
+     "text": "BIRINCHI BLOK",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    "2009-yil"
+   ],
+   "type": "scene",
+   "bg": "bg_first_block",
+   "ev": [
+    {
+     "at": [
+      12,
+      "Britaniya"
+     ],
+     "k": "flag",
+     "code": "gb"
+    },
+    {
+     "at": [
+      12,
+      "2009-yil"
+     ],
+     "k": "label",
+     "text": "2009-YIL, 3-YANVAR"
+    },
+    {
+     "at": [
+      12,
+      "Moliya"
+     ],
+     "k": "tag",
+     "text": "\"MOLIYA VAZIRI BANKLARNI...",
+     "x": 0.3,
+     "y": 0.3
+    },
+    {
+     "at": [
+      12,
+      "ikkinchi"
+     ],
+     "k": "tag",
+     "text": "...IKKINCHI MARTA QUTQARISH ARAFASIDA\"",
+     "x": 0.3,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    12,
+    "degan"
+   ],
+   "type": "scene",
+   "bg": "bg_first_block",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      12,
+      "sarlavhasi"
+     ],
+     "k": "tag",
+     "text": "GAZETA SARLAVHASI · THE TIMES",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    13,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "BUGUNGI MAVZU",
+   "title2": "BITKOIN"
+  },
+  {
+   "at": [
+    14,
+    "Avval"
+   ],
+   "type": "chapter",
+   "num": "1-QISM",
+   "title": "BITKOIN NIMA?"
+  },
+  {
+   "at": [
+    15,
+    "Bitkoin"
+   ],
+   "type": "number",
+   "prop": "prop_btc_coin",
+   "value": "2009",
+   "sub": "RAQAMLI VALYUTA ISHGA TUSHDI",
+   "show": [
+    15,
+    "2009-yil"
+   ]
+  },
+  {
+   "at": [
+    16,
+    "Uni"
+   ],
+   "type": "scene",
+   "bg": "bg_satoshi_mystery",
+   "ev": [
+    {
+     "at": [
+      16,
+      "Satoshi"
+     ],
+     "k": "tag",
+     "text": "SATOSHI NAKAMOTO",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    17,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_satoshi_mystery",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      17,
+      "noma'lum"
+     ],
+     "k": "stamp",
+     "text": "NOMA'LUM",
+     "x": 0.3,
+     "y": 0.35
+    }
+   ]
+  },
+  {
+   "at": [
+    18,
+    "Bitkoinning"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      18,
+      "Bitkoinning"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      18,
+      "markaziy"
+     ],
+     "k": "tag",
+     "text": "MARKAZIY BANK — YO'Q",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      18,
+      "egasi"
+     ],
+     "k": "tag",
+     "text": "EGASI — YO'Q",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    19,
+    "Barcha"
+   ],
+   "type": "scene",
+   "bg": "bg_blockchain_ledger",
+   "ev": [
+    {
+     "at": [
+      19,
+      "minglab"
+     ],
+     "k": "tag",
+     "text": "MINGLAB KOMPYUTERLAR"
+    },
+    {
+     "at": [
+      19,
+      "daftarga"
+     ],
+     "k": "tag",
+     "text": "BITTA UMUMIY DAFTAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    20,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_blockchain_ledger",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      20,
+      "blokcheyn"
+     ],
+     "k": "stamp",
+     "text": "BLOKCHEYN"
+    }
+   ]
+  },
+  {
+   "at": [
+    21,
+    "Eng"
+   ],
+   "type": "scene",
+   "bg": "bg_21m_vault",
+   "ev": [
+    {
+     "at": [
+      21,
+      "21"
+     ],
+     "k": "bigtext",
+     "text": "21 MLN",
+     "x": 0.45,
+     "y": 0.2
+    },
+    {
+     "at": [
+      21,
+      "oshmasligi"
+     ],
+     "k": "tag",
+     "text": "BUNDAN KO'P BO'LMAYDI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    22,
+    "Yangi"
+   ],
+   "type": "scene",
+   "bg": "bg_mining_farm",
+   "ev": [
+    {
+     "at": [
+      22,
+      "matematik"
+     ],
+     "k": "tag",
+     "text": "MATEMATIK MASALALAR"
+    },
+    {
+     "at": [
+      22,
+      "qiyinlashib"
+     ],
+     "k": "tag",
+     "text": "BORGAN SARI QIYINROQ",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    23,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_mining_farm",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      23,
+      "mayning"
+     ],
+     "k": "stamp",
+     "text": "MAYNING"
+    }
+   ]
+  },
+  {
+   "at": [
+    24,
+    "Har"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      24,
+      "Har"
+     ],
+     "k": "label",
+     "text": "MUKOFOT · BITKOIN / BLOK"
+    },
+    {
+     "at": [
+      24,
+      "Har"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "2009",
+       "value": 50
+      },
+      {
+       "label": "2012",
+       "value": 25,
+       "at": [
+        24,
+        "ikki"
+       ]
+      },
+      {
+       "label": "2016",
+       "value": 12.5,
+       "at": [
+        24,
+        "ikki"
+       ]
+      },
+      {
+       "label": "2020",
+       "value": 6.25,
+       "at": [
+        24,
+        "kamayib"
+       ]
+      },
+      {
+       "label": "2024",
+       "value": 3.125,
+       "hl": true,
+       "at": [
+        24,
+        "kamayib"
+       ]
+      }
+     ],
+     "suffix": ""
+    }
+   ]
+  },
+  {
+   "at": [
+    25,
+    "Endi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      25,
+      "Endi"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      25,
+      "savol"
+     ],
+     "k": "tag",
+     "text": "SAVOL",
+     "x": 0.36,
+     "y": 0.45,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    26,
+    "Bitkoinni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      26,
+      "Bitkoinni"
+     ],
+     "k": "mascot",
+     "pose": "p_globe",
+     "side": "right"
+    },
+    {
+     "at": [
+      26,
+      "birinchi"
+     ],
+     "k": "tag",
+     "text": "BITKOINNI RASMIY PUL QILGAN",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      26,
+      "qaysi"
+     ],
+     "k": "tag",
+     "text": "BIRINCHI DAVLAT?",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    27,
+    "Amerika"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      27,
+      "Amerika"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      27,
+      "Amerika"
+     ],
+     "k": "flag",
+     "code": "us"
+    },
+    {
+     "at": [
+      27,
+      "Amerika"
+     ],
+     "k": "tag",
+     "text": "A) AMERIKA",
+     "x": 0.36,
+     "y": 0.35
+    },
+    {
+     "at": [
+      27,
+      "Shveytsariya"
+     ],
+     "k": "flag",
+     "code": "ch"
+    },
+    {
+     "at": [
+      27,
+      "Shveytsariya"
+     ],
+     "k": "tag",
+     "text": "B) SHVEYTSARIYA",
+     "x": 0.36,
+     "y": 0.48
+    },
+    {
+     "at": [
+      27,
+      "Salvadormi"
+     ],
+     "k": "flag",
+     "code": "sv"
+    },
+    {
+     "at": [
+      27,
+      "Salvadormi"
+     ],
+     "k": "tag",
+     "text": "C) SALVADOR",
+     "x": 0.36,
+     "y": 0.61
+    }
+   ]
+  },
+  {
+   "at": [
+    28,
+    "To'g'ri"
+   ],
+   "type": "object",
+   "sfx": [
+    [
+     0,
+     "ding"
+    ]
+   ],
+   "ev": [
+    {
+     "at": [
+      28,
+      "To'g'ri"
+     ],
+     "k": "mascot",
+     "pose": "p_newspaper",
+     "side": "right"
+    },
+    {
+     "at": [
+      28,
+      "Salvador"
+     ],
+     "k": "flag",
+     "code": "sv"
+    },
+    {
+     "at": [
+      28,
+      "Salvador"
+     ],
+     "k": "bigtext",
+     "text": "C ✓",
+     "x": 0.36,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "at": [
+    29,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_salvador_town",
+   "ev": [
+    {
+     "at": [
+      29,
+      "2021-yilda"
+     ],
+     "k": "label",
+     "text": "2021-YIL"
+    },
+    {
+     "at": [
+      29,
+      "kichik"
+     ],
+     "k": "tag",
+     "text": "MARKAZIY AMERIKA"
+    }
+   ]
+  },
+  {
+   "at": [
+    29,
+    "bitkoinni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      29,
+      "bitkoinni"
+     ],
+     "k": "mascot",
+     "pose": "p_banknotes",
+     "side": "right"
+    },
+    {
+     "at": [
+      29,
+      "dollari"
+     ],
+     "k": "tag",
+     "text": "BITKOIN + DOLLAR",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      29,
+      "qonuniy"
+     ],
+     "k": "tag",
+     "text": "QONUNIY TO'LOV VOSITASI",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    30,
+    "Do'konlar"
+   ],
+   "type": "scene",
+   "bg": "bg_salvador_shop",
+   "ev": [
+    {
+     "at": [
+      30,
+      "majbur"
+     ],
+     "k": "tag",
+     "text": "DO'KONLAR MAJBUR",
+     "fg": "red"
+    },
+    {
+     "at": [
+      30,
+      "soliqlarni"
+     ],
+     "k": "tag",
+     "text": "SOLIQ HAM BITKOINDA"
+    }
+   ]
+  },
+  {
+   "at": [
+    31,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_salvador_town",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      31,
+      "tugaganini"
+     ],
+     "k": "tag",
+     "text": "QANDAY TUGADI?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    32,
+    "Shu"
+   ],
+   "type": "object",
+   "sfx": [
+    [
+     0,
+     "ding"
+    ]
+   ],
+   "ev": [
+    {
+     "at": [
+      32,
+      "Shu"
+     ],
+     "k": "mascot",
+     "pose": "p_pointer",
+     "side": "right"
+    },
+    {
+     "at": [
+      32,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 3.4
+    }
+   ]
+  },
+  {
+   "at": [
+    33,
+    "Davom"
+   ],
+   "type": "scene",
+   "bg": "s_office",
+   "ev": []
+  },
+  {
+   "at": [
+    34,
+    "Ta'kidlash"
+   ],
+   "type": "chapter",
+   "num": "2-QISM",
+   "title": "QANDAY ISHLASHI KERAK EDI?"
+  },
+  {
+   "at": [
+    35,
+    "Birinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_21m_vault",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      35,
+      "cheklangan"
+     ],
+     "k": "tag",
+     "text": "1. SONI CHEKLANGAN"
+    },
+    {
+     "at": [
+      35,
+      "chop"
+     ],
+     "k": "tag",
+     "text": "CHOP ETIB BO'LMAYDI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    36,
+    "Shu"
+   ],
+   "type": "scene",
+   "bg": "bg_digital_gold",
+   "ev": [
+    {
+     "at": [
+      36,
+      "oltin"
+     ],
+     "k": "stamp",
+     "text": "RAQAMLI OLTIN",
+     "x": 0.5,
+     "y": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    37,
+    "Ikkinchidan"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      37,
+      "Ikkinchidan"
+     ],
+     "k": "mascot",
+     "pose": "p_banknotes",
+     "side": "right"
+    },
+    {
+     "at": [
+      37,
+      "bank"
+     ],
+     "k": "tag",
+     "text": "2. BANK HAM, DAVLAT HAM",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      37,
+      "to'xtatib"
+     ],
+     "k": "tag",
+     "text": "TO'XTATA OLMAYDI",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    38,
+    "Uchinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_send_world",
+   "ev": [
+    {
+     "at": [
+      38,
+      "bank"
+     ],
+     "k": "tag",
+     "text": "3. BANKSIZ"
+    },
+    {
+     "at": [
+      38,
+      "istalgan"
+     ],
+     "k": "tag",
+     "text": "DUNYONING ISTALGAN NUQTASIGA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    39,
+    "Nazariyada"
+   ],
+   "type": "scene",
+   "bg": "bg_send_world",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      39,
+      "migrantlar"
+     ],
+     "k": "tag",
+     "text": "MIGRANTLAR UCHUN QULAY?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    40,
+    "Endi"
+   ],
+   "type": "chapter",
+   "num": "3-QISM",
+   "title": "AMALDA NIMA BO'LDI?"
+  },
+  {
+   "at": [
+    41,
+    "Pul"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      41,
+      "Pul"
+     ],
+     "k": "mascot",
+     "pose": "p_basket",
+     "side": "right"
+    },
+    {
+     "at": [
+      41,
+      "barqaror"
+     ],
+     "k": "tag",
+     "text": "PUL = BARQAROR NARX",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      41,
+      "o'zgaradigan"
+     ],
+     "k": "tag",
+     "text": "TEZ O'ZGARSA...",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    41,
+    "iqtisodiyotga"
+   ],
+   "type": "scene",
+   "bg": "bg_bread_shop",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      41,
+      "kundalik"
+     ],
+     "k": "tag",
+     "text": "KUNDALIK HAYOTGA TA'SIR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    42,
+    "Bitkoin"
+   ],
+   "type": "scene",
+   "bg": "bg_rollercoaster",
+   "ev": [
+    {
+     "at": [
+      42,
+      "tez"
+     ],
+     "k": "tag",
+     "text": "JUDA TEZ O'ZGARADI",
+     "fg": "red"
+    }
+   ],
+   "vfocus": 0.85
+  },
+  {
+   "at": [
+    43,
+    "2025-yil"
+   ],
+   "type": "number",
+   "prop": "prop_btc_coin",
+   "value": "$126 000+",
+   "sub": "1 BITKOIN · 2025, 6-OKTABR",
+   "show": [
+    43,
+    "126"
+   ]
+  },
+  {
+   "at": [
+    43,
+    "tarixiy"
+   ],
+   "type": "scene",
+   "bg": "bg_pizza_fortune",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      43,
+      "rekord"
+     ],
+     "k": "stamp",
+     "text": "TARIXIY REKORD",
+     "x": 0.3,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    44,
+    "2026-yil"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      44,
+      "2026-yil"
+     ],
+     "k": "label",
+     "text": "1 BITKOIN NARXI · MING $"
+    },
+    {
+     "at": [
+      44,
+      "2026-yil"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "2025, 6-OKT",
+       "value": 126
+      },
+      {
+       "label": "2026, 5-DEK",
+       "value": 41,
+       "hl": true,
+       "at": [
+        44,
+        "41"
+       ]
+      }
+     ],
+     "prefix": "$",
+     "suffix": " MING"
+    }
+   ]
+  },
+  {
+   "at": [
+    45,
+    "Ya'ni"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      45,
+      "Ya'ni"
+     ],
+     "k": "label",
+     "text": "BIR YILDA YO'QOTILGAN QADR"
+    },
+    {
+     "at": [
+      45,
+      "uchdan"
+     ],
+     "k": "pie",
+     "slices": [
+      {
+       "label": "YO'QOLDI",
+       "value": 67
+      },
+      {
+       "label": "QOLDI",
+       "value": 33
+      }
+     ],
+     "x": 0.42,
+     "y": 0.55,
+     "r": 0.22
+    }
+   ]
+  },
+  {
+   "at": [
+    46,
+    "Tasavvur"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      46,
+      "Tasavvur"
+     ],
+     "k": "mascot",
+     "pose": "p_empty_wallet",
+     "side": "right"
+    },
+    {
+     "at": [
+      46,
+      "oyligingiz"
+     ],
+     "k": "tag",
+     "text": "OYLIGINGIZ BITKOINDA BO'LSA...",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      46,
+      "yarmidan"
+     ],
+     "k": "tag",
+     "text": "...YARMIDAN KO'PI YO'Q",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    47,
+    "Aynan"
+   ],
+   "type": "scene",
+   "bg": "bg_bread_shop",
+   "ev": [
+    {
+     "at": [
+      47,
+      "non"
+     ],
+     "k": "tag",
+     "text": "NON · GO'SHT"
+    },
+    {
+     "at": [
+      47,
+      "yozib"
+     ],
+     "k": "stamp",
+     "text": "BITKOINDA NARX YO'Q",
+     "x": 0.55,
+     "y": 0.17
+    }
+   ],
+   "vfocus": 0.22
+  },
+  {
+   "at": [
+    48,
+    "Biroz"
+   ],
+   "type": "scene",
+   "bg": "bg_salvador_town",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      48,
+      "Salvadorda-chi"
+     ],
+     "k": "flag",
+     "code": "sv"
+    },
+    {
+     "at": [
+      48,
+      "nima"
+     ],
+     "k": "tag",
+     "text": "SALVADORDA NIMA BO'LDI?",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    49,
+    "Davlat"
+   ],
+   "type": "scene",
+   "bg": "bg_chivo_kiosk",
+   "ev": [
+    {
+     "at": [
+      49,
+      "hamyonini"
+     ],
+     "k": "tag",
+     "text": "DAVLAT HAMYONI"
+    },
+    {
+     "at": [
+      49,
+      "30"
+     ],
+     "k": "tag",
+     "text": "+$30 BONUS",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    50,
+    "Shunga"
+   ],
+   "type": "scene",
+   "bg": "bg_salvador_shop",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      50,
+      "dollardan"
+     ],
+     "k": "tag",
+     "text": "BARIBIR DOLLAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    51,
+    "Xalqaro"
+   ],
+   "type": "scene",
+   "bg": "bg_imf_deal",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      51,
+      "Xalqaro"
+     ],
+     "k": "tag",
+     "text": "XALQARO VALYUTA JAMG'ARMASI"
+    },
+    {
+     "at": [
+      51,
+      "xavf"
+     ],
+     "k": "stamp",
+     "text": "XAVF!",
+     "x": 0.75,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    52,
+    "Jamg'arma"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      52,
+      "Jamg'arma"
+     ],
+     "k": "mascot",
+     "pose": "p_receipt",
+     "side": "right"
+    },
+    {
+     "at": [
+      52,
+      "barqarorlik"
+     ],
+     "k": "tag",
+     "text": "MOLIYAVIY BARQARORLIK",
+     "x": 0.36,
+     "y": 0.32
+    },
+    {
+     "at": [
+      52,
+      "byudjeti"
+     ],
+     "k": "tag",
+     "text": "DAVLAT BYUDJETI",
+     "x": 0.36,
+     "y": 0.46
+    },
+    {
+     "at": [
+      52,
+      "jinoiy"
+     ],
+     "k": "tag",
+     "text": "JINOIY PULLAR",
+     "x": 0.36,
+     "y": 0.6,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    53,
+    "Oxir-oqibat"
+   ],
+   "type": "scene",
+   "bg": "bg_imf_deal",
+   "ev": [
+    {
+     "at": [
+      53,
+      "milliard"
+     ],
+     "k": "tag",
+     "text": "$1,4 MLRD KREDIT",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    53,
+    "kreditning"
+   ],
+   "type": "scene",
+   "bg": "bg_imf_deal",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      53,
+      "shartlaridan"
+     ],
+     "k": "tag",
+     "text": "SHART: BITKOIN QONUNINI O'ZGARTIRISH",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    54,
+    "2025-yil"
+   ],
+   "type": "scene",
+   "bg": "bg_parliament_vote",
+   "ev": [
+    {
+     "at": [
+      54,
+      "Salvador"
+     ],
+     "k": "flag",
+     "code": "sv"
+    },
+    {
+     "at": [
+      54,
+      "2025-yil"
+     ],
+     "k": "label",
+     "text": "2025-YIL, 29-YANVAR"
+    },
+    {
+     "at": [
+      54,
+      "o'zgartirdi"
+     ],
+     "k": "tag",
+     "text": "QONUN O'ZGARTIRILDI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    55,
+    "Endilikda"
+   ],
+   "type": "scene",
+   "bg": "bg_salvador_shop",
+   "ev": [
+    {
+     "at": [
+      55,
+      "majbur"
+     ],
+     "k": "stamp",
+     "text": "MAJBUR EMAS",
+     "x": 0.3,
+     "y": 0.3
+    },
+    {
+     "at": [
+      55,
+      "soliqlarni"
+     ],
+     "k": "tag",
+     "text": "SOLIQ BITKOINDA — YO'Q",
+     "fg": "red"
+    }
+   ],
+   "vfocus": 0.3
+  },
+  {
+   "at": [
+    56,
+    "Bitkoinning"
+   ],
+   "type": "chapter",
+   "num": "4-QISM",
+   "title": "IKKI JIDDIY MUAMMO"
+  },
+  {
+   "at": [
+    57,
+    "Birinchisi"
+   ],
+   "type": "scene",
+   "bg": "bg_energy_mining",
+   "ev": [
+    {
+     "at": [
+      57,
+      "elektr"
+     ],
+     "k": "tag",
+     "text": "1. ELEKTR ENERGIYASI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    58,
+    "Kembrij"
+   ],
+   "type": "number",
+   "prop": "prop_btc_coin",
+   "value": "138 TVt·soat",
+   "sub": "BITKOIN TARMOG'I · BIR YILDA · KEMBRIJ",
+   "show": [
+    58,
+    "138"
+   ]
+  },
+  {
+   "at": [
+    59,
+    "Bu"
+   ],
+   "type": "scene",
+   "bg": "bg_norway_power",
+   "ev": [
+    {
+     "at": [
+      59,
+      "Norvegiya"
+     ],
+     "k": "flag",
+     "code": "no"
+    },
+    {
+     "at": [
+      59,
+      "0,5"
+     ],
+     "k": "tag",
+     "text": "DUNYO ELEKTRINING ~0,5%"
+    },
+    {
+     "at": [
+      59,
+      "Norvegiya"
+     ],
+     "k": "tag",
+     "text": "≈ NORVEGIYA BIR YILDA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    60,
+    "Ikkinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_fake_coins",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      60,
+      "firibgarlik"
+     ],
+     "k": "tag",
+     "text": "2. FIRIBGARLIK",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    61,
+    "Bitkoin"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      61,
+      "Bitkoin"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      61,
+      "buzish"
+     ],
+     "k": "tag",
+     "text": "TIZIMNI BUZISH — QIYIN",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      61,
+      "birjalar"
+     ],
+     "k": "tag",
+     "text": "BIRJALAR — BOSHQA GAP",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    62,
+    "Bundan"
+   ],
+   "type": "scene",
+   "bg": "bg_fake_coins",
+   "ev": [
+    {
+     "at": [
+      62,
+      "minglab"
+     ],
+     "k": "tag",
+     "text": "MINGLAB YANGI TANGALAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    62,
+    "ularning"
+   ],
+   "type": "scene",
+   "bg": "bg_fake_coins",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      62,
+      "firibgarlik"
+     ],
+     "k": "tag",
+     "text": "AYRIMLARI — FIRIBGARLIK UCHUN"
+    },
+    {
+     "at": [
+      62,
+      "qulab"
+     ],
+     "k": "stamp",
+     "text": "QULADI",
+     "x": 0.3,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    63,
+    "Masalan"
+   ],
+   "type": "scene",
+   "bg": "bg_exchange_collapse",
+   "ev": [
+    {
+     "at": [
+      63,
+      "2022-yil"
+     ],
+     "k": "label",
+     "text": "2022-YIL, NOYABR"
+    },
+    {
+     "at": [
+      63,
+      "FTX"
+     ],
+     "k": "tag",
+     "text": "FTX QULADI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    64,
+    "Sud"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "~$8 MLRD",
+   "sub": "MIJOZLAR PULI YO'QOLGAN · SUD",
+   "show": [
+    64,
+    "8"
+   ]
+  },
+  {
+   "at": [
+    65,
+    "Birja"
+   ],
+   "type": "scene",
+   "bg": "bg_courtroom",
+   "ev": [
+    {
+     "at": [
+      65,
+      "25"
+     ],
+     "k": "stamp",
+     "text": "25 YIL QAMOQ",
+     "x": 0.3,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    66,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "O'ZBEKISTON",
+   "title": "VAZIYAT QANDAY?"
+  },
+  {
+   "at": [
+    67,
+    "O'zbekistonda"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_crypto",
+   "ev": [
+    {
+     "at": [
+      67,
+      "O'zbekistonda"
+     ],
+     "k": "flag",
+     "code": "uz"
+    },
+    {
+     "at": [
+      67,
+      "litsenziyaga"
+     ],
+     "k": "tag",
+     "text": "FAQAT LITSENZIYALI PLATFORMALAR",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    68,
+    "Ularni"
+   ],
+   "type": "scene",
+   "bg": "bg_tashkent_crypto",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      68,
+      "Istiqbolli"
+     ],
+     "k": "tag",
+     "text": "ISTIQBOLLI LOYIHALAR MILLIY AGENTLIGI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    69,
+    "2026-yil"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      69,
+      "2026-yil"
+     ],
+     "k": "label",
+     "text": "O'ZBEKISTON · 2026-YIL BOSHI"
+    },
+    {
+     "at": [
+      69,
+      "3"
+     ],
+     "k": "bars",
+     "x": 0.5,
+     "w": 0.45,
+     "items": [
+      {
+       "label": "BIRJA",
+       "value": 3
+      },
+      {
+       "label": "DO'KON",
+       "value": 12,
+       "at": [
+        69,
+        "12"
+       ]
+      },
+      {
+       "label": "DEPOZITARIY",
+       "value": 6,
+       "at": [
+        69,
+        "6"
+       ]
+      }
+     ],
+     "suffix": ""
+    }
+   ]
+  },
+  {
+   "at": [
+    70,
+    "Ularning"
+   ],
+   "type": "number",
+   "prop": "prop_btc_coin",
+   "value": "663 000+",
+   "sub": "MIJOZLAR",
+   "show": [
+    70,
+    "663"
+   ]
+  },
+  {
+   "at": [
+    71,
+    "2025-yilda"
+   ],
+   "type": "number",
+   "prop": "prop_banknote_stack",
+   "value": "$2 MLRD+",
+   "sub": "RASMIY KRIPTO AYLANMASI · 2025",
+   "show": [
+    71,
+    "2"
+   ]
+  },
+  {
+   "at": [
+    72,
+    "Shu"
+   ],
+   "type": "scene",
+   "bg": "bg_blocked_sites",
+   "ev": [
+    {
+     "at": [
+      72,
+      "litsenziyasiz"
+     ],
+     "k": "tag",
+     "text": "LITSENZIYASIZ SAYTLAR"
+    },
+    {
+     "at": [
+      72,
+      "3"
+     ],
+     "k": "tag",
+     "text": "3 000+ BLOKLASHGA",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    73,
+    "2026-yildan"
+   ],
+   "type": "scene",
+   "bg": "bg_stablecoin",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      73,
+      "2026-yildan"
+     ],
+     "k": "label",
+     "text": "2026-YILDAN"
+    },
+    {
+     "at": [
+      73,
+      "stabilkoinlar"
+     ],
+     "k": "tag",
+     "text": "STABILKOIN = TO'LOV VOSITASI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    74,
+    "Stabilkoin"
+   ],
+   "type": "scene",
+   "bg": "bg_stablecoin",
+   "ev": [
+    {
+     "at": [
+      74,
+      "dollar"
+     ],
+     "k": "tag",
+     "text": "DOLLARGA BOG'LANGAN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    75,
+    "Ularning"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      75,
+      "Ularning"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      75,
+      "daromad"
+     ],
+     "k": "tag",
+     "text": "KATTA DAROMAD — YO'Q",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      75,
+      "zarar"
+     ],
+     "k": "tag",
+     "text": "KATTA ZARAR — YO'Q",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    76,
+    "Iqtisodchilar"
+   ],
+   "type": "chapter",
+   "num": "BAHS",
+   "title": "KELAJAK PULIMI YOKI PUFAKMI?"
+  },
+  {
+   "at": [
+    77,
+    "Ular"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_btc",
+   "ev": [
+    {
+     "at": [
+      77,
+      "kelajak"
+     ],
+     "k": "tag",
+     "text": "KELAJAK PULI?"
+    },
+    {
+     "at": [
+      77,
+      "pufakmi"
+     ],
+     "k": "tag",
+     "text": "YOKI PUFAK?",
+     "fg": "red"
+    }
+   ],
+   "vfocus": [
+    0.25,
+    0.75
+   ]
+  },
+  {
+   "at": [
+    78,
+    "Bir"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_btc",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      78,
+      "oltin"
+     ],
+     "k": "tag",
+     "text": "1-FIKR: RAQAMLI OLTIN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    79,
+    "Ular"
+   ],
+   "type": "scene",
+   "bg": "bg_21m_vault",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      79,
+      "cheklangani"
+     ],
+     "k": "tag",
+     "text": "SONI CHEKLANGAN"
+    }
+   ]
+  },
+  {
+   "at": [
+    79,
+    "yillar"
+   ],
+   "type": "scene",
+   "bg": "bg_pizza_fortune",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      79,
+      "o'sgan"
+     ],
+     "k": "tag",
+     "text": "ENG KO'P O'SGANLARDAN",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    80,
+    "Ikkinchi"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_btc",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      80,
+      "zavod"
+     ],
+     "k": "tag",
+     "text": "2-FIKR: ZAVOD YO'Q · YER YO'Q · DAROMAD YO'Q",
+     "fg": "red"
+    }
+   ],
+   "vfocus": 0.82
+  },
+  {
+   "at": [
+    81,
+    "Ular"
+   ],
+   "type": "scene",
+   "bg": "bg_rollercoaster",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      81,
+      "ishonchiga"
+     ],
+     "k": "tag",
+     "text": "NARX = ISHONCH"
+    },
+    {
+     "at": [
+      81,
+      "yo'qolishi"
+     ],
+     "k": "tag",
+     "text": "ISHONCH TEZ YO'QOLADI",
+     "fg": "red"
+    }
+   ],
+   "vfocus": 0.85
+  },
+  {
+   "at": [
+    82,
+    "Ular"
+   ],
+   "type": "scene",
+   "bg": "bg_exchange_collapse",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      82,
+      "Salvador"
+     ],
+     "k": "flag",
+     "code": "sv"
+    },
+    {
+     "at": [
+      82,
+      "elektr"
+     ],
+     "k": "tag",
+     "text": "SALVADOR · ELEKTR · FTX",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    83,
+    "Ammo"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      83,
+      "Ammo"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      83,
+      "kundalik"
+     ],
+     "k": "tag",
+     "text": "KUNDALIK PUL EMAS",
+     "x": 0.36,
+     "y": 0.4
+    },
+    {
+     "at": [
+      83,
+      "tebranuvchan"
+     ],
+     "k": "tag",
+     "text": "TEBRANUVCHAN AKTIV",
+     "x": 0.36,
+     "y": 0.56,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    84,
+    "Xo'sh"
+   ],
+   "type": "chapter",
+   "num": "BIZ UCHUN",
+   "title": "NIMA UCHUN MUHIM?"
+  },
+  {
+   "at": [
+    85,
+    "Birinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_rollercoaster",
+   "ev": [
+    {
+     "at": [
+      85,
+      "ikki"
+     ],
+     "k": "tag",
+     "text": "1. ×2 HAM, ÷2 HAM",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    86,
+    "Ikkinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_bank_desk",
+   "ev": [
+    {
+     "at": [
+      86,
+      "omonatlardan"
+     ],
+     "k": "tag",
+     "text": "BANK OMONATI EMAS"
+    },
+    {
+     "at": [
+      86,
+      "kafolatlamaydi"
+     ],
+     "k": "tag",
+     "text": "2. DAVLAT KAFOLATI YO'Q",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    87,
+    "Uchinchidan"
+   ],
+   "type": "scene",
+   "bg": "bg_blocked_sites",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      87,
+      "litsenziyaga"
+     ],
+     "k": "tag",
+     "text": "3. FAQAT LITSENZIYALI"
+    },
+    {
+     "at": [
+      87,
+      "firibgarlik"
+     ],
+     "k": "tag",
+     "text": "BOSHQA JOYDA — FIRIBGARLIK XAVFI",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    88,
+    "Demak"
+   ],
+   "type": "title",
+   "title": "JAVOB",
+   "title2": "BITKOIN HAQIQIY PULMI?"
+  },
+  {
+   "at": [
+    89,
+    "Hozircha"
+   ],
+   "type": "scene",
+   "bg": "bg_bread_shop",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      89,
+      "tez"
+     ],
+     "k": "tag",
+     "text": "NARX TEZ O'ZGARADI"
+    },
+    {
+     "at": [
+      89,
+      "kam"
+     ],
+     "k": "tag",
+     "text": "KAM JOYDA TO'LOV",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    90,
+    "U"
+   ],
+   "type": "scene",
+   "bg": "bg_rollercoaster",
+   "crop": "left",
+   "ev": [
+    {
+     "at": [
+      90,
+      "investitsiya"
+     ],
+     "k": "stamp",
+     "text": "YUQORI XAVFLI AKTIV",
+     "x": 0.6,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "at": [
+    91,
+    "Uning"
+   ],
+   "type": "scene",
+   "bg": "bg_debate_btc",
+   "crop": "right",
+   "ev": [
+    {
+     "at": [
+      91,
+      "ishonishiga"
+     ],
+     "k": "tag",
+     "text": "KELAJAGI = ISHONCH",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    92,
+    "Bitkoin"
+   ],
+   "type": "title",
+   "title": "BITKOIN HAQIDA MEN HAM BILMAS EDIM",
+   "title2": "ENDI ESA HAMMAMIZ BILAMIZ"
+  },
+  {
+   "at": [
+    94,
+    "Ana"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      94,
+      "Ana"
+     ],
+     "k": "mascot",
+     "pose": "p_scale",
+     "side": "right"
+    },
+    {
+     "at": [
+      94,
+      "kelajak"
+     ],
+     "k": "tag",
+     "text": "KELAJAK PULIMI...",
+     "x": 0.36,
+     "y": 0.38
+    },
+    {
+     "at": [
+      94,
+      "pufakmi"
+     ],
+     "k": "tag",
+     "text": "...YOKI KATTA PUFAKMI?",
+     "x": 0.36,
+     "y": 0.55,
+     "fg": "red"
+    },
+    {
+     "at": [
+      94,
+      "sizningcha"
+     ],
+     "k": "like",
+     "x": 0.82,
+     "y": 0.2
+    }
+   ]
+  },
+  {
+   "at": [
+    95,
+    "Fikringizni"
+   ],
+   "type": "scene",
+   "bg": "s_office",
+   "vfocus": 0.3,
+   "ev": [
+    {
+     "at": [
+      95,
+      "izohlarda"
+     ],
+     "k": "tag",
+     "text": "IZOHDA YOZING",
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    96,
+    "Keyingi"
+   ],
+   "type": "object",
+   "ev": [
+    {
+     "at": [
+      96,
+      "Keyingi"
+     ],
+     "k": "mascot",
+     "pose": "p_calculator",
+     "side": "right"
+    },
+    {
+     "at": [
+      96,
+      "uy-joy"
+     ],
+     "k": "tag",
+     "text": "KEYINGI QISM:",
+     "x": 0.36,
+     "y": 0.42
+    },
+    {
+     "at": [
+      96,
+      "qimmatlashayotganini"
+     ],
+     "k": "tag",
+     "text": "UY-JOY NEGA QIMMATLASHMOQDA?",
+     "x": 0.36,
+     "y": 0.57,
+     "fg": "red"
+    }
+   ]
+  },
+  {
+   "at": [
+    97,
+    "O'tkazib"
+   ],
+   "type": "end",
+   "pose": 1,
+   "ev": [
+    {
+     "at": [
+      97,
+      "obuna"
+     ],
+     "k": "subscribe",
+     "x": 0.47,
+     "y": 0.35,
+     "dur": 3.4
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "name": "pizza",
+   "from": [
+    0,
+    "2010-yilda"
+   ],
+   "to": [
+    4,
+    "Xo'sh"
+   ],
+   "hook": "2 TA PITSA = 1,26 MLRD $"
+  },
+  {
+   "name": "firstcountry",
+   "from": [
+    26,
+    "Bitkoinni"
+   ],
+   "to": [
+    31,
+    "Bu"
+   ],
+   "hook": "BITKOINNI KIM BIRINCHI PUL QILDI?"
+  },
+  {
+   "name": "crash",
+   "from": [
+    42,
+    "Bitkoin"
+   ],
+   "to": [
+    47,
+    "Aynan"
+   ],
+   "hook": "126 MING $ DAN 41 MING $ GA"
+  },
+  {
+   "name": "salvador",
+   "from": [
+    48,
+    "Biroz"
+   ],
+   "to": [
+    55,
+    "Endilikda"
+   ],
+   "hook": "SALVADOR NEGA ORTGA QAYTDI?"
+  },
+  {
+   "name": "ftx",
+   "from": [
+    60,
+    "Ikkinchi"
+   ],
+   "to": [
+    65,
+    "Birja"
+   ],
+   "hook": "8 MLRD $ QAYERGA KETDI?"
+  },
+  {
+   "name": "uzbekistan",
+   "from": [
+    67,
+    "O'zbekistonda"
+   ],
+   "to": [
+    75,
+    "Ularning"
+   ],
+   "hook": "O'ZBEKISTONDA BITKOIN MUMKINMI?"
+  },
+  {
+   "name": "debate",
+   "from": [
+    77,
+    "Ular"
+   ],
+   "to": [
+    83,
+    "Ammo"
+   ],
+   "hook": "BITKOIN: KELAJAK PULIMI YOKI PUFAK?"
+  }
+ ],
+ "end_hold": 9,
+ "pauses": {
+  "32": 1.2,
+  "33": 1.1
+ },
+ "end_slots": 2,
+ "end_next": "UY-JOY",
+ "series_label": "10-QISM: BITKOIN",
+ "partners": "Hamkorlarimiz: californiauzbek.com va bysmillah.com loyihalari.",
+ "partner_logos": [
+  {
+   "img": "assets/partners/californiauzbek.png",
+   "anim": "assets/partners/californiauzbek_anim.webm",
+   "site": "californiauzbek.com"
+  },
+  {
+   "img": "assets/partners/bysmillah.png",
+   "anim": "assets/partners/bysmillah_anim.mp4",
+   "loop": true,
+   "site": "bysmillah.com",
+   "round": true
+  }
+ ],
+ "handle": "@bilmasboy",
+ "socials": [
+  [
+   "youtube",
+   "@bilmasboy"
+  ],
+  [
+   "instagram",
+   "@bilmas.boy"
+  ],
+  [
+   "tiktok",
+   "@bilmas.boy"
+  ],
+  [
+   "facebook",
+   "@bilmas.boy"
+  ],
+  [
+   "telegram",
+   "@bilmas_boy"
+  ]
+ ]
+}
