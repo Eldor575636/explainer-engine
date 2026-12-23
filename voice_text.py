@@ -64,7 +64,7 @@ def to_voice(sentences):
             return base + suffix
         v = re.sub(r"AQSh(da|ning|ga|dan)?( dollari\w*)?", aqsh, v)
         for k, w in LEX.items():
-            v = re.sub(r"\b" + re.escape(k), w, v)
+            v = re.sub(r"(?<![\w'ʻʼ’])" + re.escape(k), w, v)   # not inside a word (do'konlari is not konlari)
         # years / ordinals: 1944-yil, 1930-yillar, 15-avgust
         v = re.sub(r"(\d+)-(yil\w*|avgust|sentabr|iyul|yanvar|fevral|mart|aprel|may|iyun|oktabr|noyabr|dekabr)",
                    lambda m: ordinal(int(m.group(1))) + " " + m.group(2), v)
