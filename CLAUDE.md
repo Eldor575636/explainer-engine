@@ -313,6 +313,9 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   Saliency models (rembg u2net / human_seg) were tested and miss second characters in these drawings: don't rely on them.
 - Shorts pie charts (E09 fix): donut centred at y .34 with the legend stacked under it (fx.Pie `legend: "below"`); the old side legend was cut off at the right edge.
 - Whisper hallucinations over a region (Armenian script, words repeated for seconds): re-transcribe only that window with the `small` model, `vad_filter=True`, `condition_on_previous_text=False`, no initial_prompt, and splice it into words.json (E09: an initial_prompt made it repeat the prompt).
+- Whisper Turkic drift (E10): medium model sometimes writes Uzbek with Azerbaijani letters (ə ç ş ı ü ö ğ). Map them to Latin
+  (ə→a, ç→ch, ş→sh, ı→i, ü→u, ö→o, ğ→g') in words.json before build; alignment then works (1039/1089).
+- Bar values with decimals keep them (fx fix 2026-12-22: 12.5 showed as "12").
 - Shorts: stamps sit at 0.62 height (off faces), long tags shrink to 92% width, charts on pictures get a cream card.
 
 ## Standing rules (owner, 2026-12-22)

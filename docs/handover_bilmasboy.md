@@ -84,3 +84,10 @@ Read CLAUDE.md first; this file is only the current status and next steps.
   E13 teases E14 = AI and jobs. E11 and E13 are ~9 min; extend if the owner wants 12. Review backlog: E07 (urgent) to E14.
 - 2026-12-08: E14 AI and jobs (Feb 5, 84 sentences ~6.8k chars, ~9.5 min; facts checked same day incl. Challenger Nov 2026),
   teases E15 = minimum wage. Plan to Mar 26 (E15-E21 topics, key dates, credit budget): docs/content_calendar.md.
+
+## E10 Bitcoin status (2026-12-22)
+- Produced: voice (ElevenLabs, 5 parts, ~4.3k credits), 26 new pictures + 3 thumb poses (t_btc_*) + 2 props, 106-beat sheet,
+  render E10_Bitkoin.mp4 (9:31), 7 Shorts (pizza, firstcountry, crash, salvador, ftx, uzbekistan, debate), thumbs A/B/C,
+  cover_prompts.txt, upload_texts.txt (titles, description, chapters, quiz, cards, Shorts captions, Telegram). All on the Mac in E10 Bitcoin/.
+- Next: owner makes the 7 Shorts covers in Gemini (5 Thumbnail/Shorts/E10_cover_prompts.txt) -> shorts_cover.py --video -> schedule
+  Jan 8-14 (needs owner approval; vidIQ 3 YouTube uploads/day). Re-check BTC price lines in the description before Jan 8.

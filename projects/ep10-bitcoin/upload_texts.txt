@@ -1,7 +1,7 @@
 BILMASBOY — EPISODE 10: UPLOAD TEXTS (copy and paste)
 
 ==================================================
-LONG VIDEO (E10_Bitkoin.mp4, ~9:40)
+LONG VIDEO (E10_Bitkoin.mp4, ~9:31)
 Thumbnails: A, B, C (Test & Compare: all three).
 Schedule: Fri Jan 8, 2027, 4:00 AM San Francisco = 17:00 Tashkent.
 Playlists: Bilmasboy - Barcha Qismlar
@@ -62,7 +62,7 @@ SETTINGS:
 - Cards (YouTube Studio > Editor > Cards), each with a short teaser:
     0:57  Video card -> E09 Davlat qarzi (https://youtu.be/JsbBMTEop5w), teaser "O'tgan qism"
     9:00  Playlist card -> Bilmasboy - Barcha Qismlar, teaser "Barcha qismlar"
-- End screen (from 9:17, last ~20 s): top dashed frame = E09 Davlat qarzi (https://youtu.be/JsbBMTEop5w), bottom dashed frame =
+- End screen (from 9:17, last ~15 s): top dashed frame = E09 Davlat qarzi (https://youtu.be/JsbBMTEop5w), bottom dashed frame =
   E08 Banklar va pul (https://youtu.be/FVKOGDUD1Mk), Subscribe element inside the red ring in the middle.
 - Pinned comment: Keyingi qismda kim yoki nima haqida bilishni xohlaysiz? Yozing, eng ko'p layk to'plagan mavzuni albatta yoritamiz 👇
 

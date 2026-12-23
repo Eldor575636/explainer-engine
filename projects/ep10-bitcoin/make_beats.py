@@ -29,7 +29,7 @@ def beat(at, typ, **kw):
     d = {"at": at, "type": typ}; d.update(kw); B.append(d)
 
 # ---------------- Hook ----------------
-beat([0, "2010-yilda"], "scene", bg="bg_pizza_2010", mood="curious", ev=[F([0, "Amerikada"], "us"), L([0, "2010-yilda"], "2010-YIL, MAY"), T([0, "pitsa"], "2 TA PITSA = 10 000 BITKOIN", True)])
+beat([0, "2010-yilda"], "scene", bg="bg_pizza_2010", mood="curious", ev=[F([0, "Amerikada"], "us"), L([0, "to'lagandi"], "2010-YIL, MAY"), T([0, "pitsa"], "2 TA PITSA = 10 000 BITKOIN", True)])
 beat([1, "O'sha"], "number", prop="prop_pizza", value="$41", sub="10 000 BITKOIN · 2010", show=[1, "41"])
 beat([2, "2025-yil"], "scene", bg="bg_pizza_fortune", ev=[L([2, "2025-yil"], "2025-YIL, OKTABR"), T([2, "milliard"], "$1,26 MLRD+", True)])
 beat([3, "Lekin"], "scene", bg="bg_coin_crash", ev=[ST([3, "yarmidan"], "YARMIDAN KO'P ↓", x=.3, y=.3)])
@@ -130,7 +130,7 @@ beat([74, "Stabilkoin"], "scene", bg="bg_stablecoin", ev=[T([74, "dollar"], "DOL
 beat([75, "Ularning"], "object", ev=[M([75, "Ularning"], "p_scale"), T([75, "daromad"], "KATTA DAROMAD — YO'Q", x=.36, y=.4), T([75, "zarar"], "KATTA ZARAR — YO'Q", True, x=.36, y=.56)])
 # ---------------- Bahs ----------------
 beat([76, "Iqtisodchilar"], "chapter", num="BAHS", title="KELAJAK PULIMI YOKI PUFAKMI?")
-beat([77, "Ular"], "scene", bg="bg_debate_btc", ev=[T([77, "kelajak"], "KELAJAK PULI?"), T([77, "pufakmi"], "YOKI PUFAK?", True)])
+beat([77, "Ular"], "scene", bg="bg_debate_btc", ev=[T([77, "degan"], "KELAJAK PULI?"), T([77, "pufakmi"], "YOKI PUFAK?", True)])
 beat([78, "Bir"], "scene", bg="bg_debate_btc", crop="left", ev=[T([78, "oltin"], "1-FIKR: RAQAMLI OLTIN", True)])
 beat([79, "Ular"], "scene", bg="bg_21m_vault", crop="left", ev=[T([79, "cheklangani"], "SONI CHEKLANGAN"), ])
 beat([79, "yillar"], "scene", bg="bg_pizza_fortune", crop="right", ev=[T([79, "o'sgan"], "ENG KO'P O'SGANLARDAN", True)])
