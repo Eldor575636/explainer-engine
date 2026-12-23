@@ -42,7 +42,8 @@
    "when": "2027-01-10T06:00:00-08:00",
    "uploadId": "dc57bb1e-2c81-4474-989e-33915b15959c",
    "tiktok_ig_postId": "0745fee2-8415-4c20-9db0-f30892b5ec51",
-   "tiktok_ig": "scheduled 2026-12-23"
+   "tiktok_ig": "scheduled 2026-12-23",
+   "youtube": "https://youtu.be/9z9SEpmkzl0"
   },
   {
    "n": 4,
@@ -53,7 +54,8 @@
    "when": "2027-01-11T06:00:00-08:00",
    "uploadId": "92fdd150-3d45-4638-ab97-da71719a021b",
    "tiktok_ig_postId": "27f14925-295e-4bb9-854e-e3f4fa2081d9",
-   "tiktok_ig": "scheduled 2026-12-23"
+   "tiktok_ig": "scheduled 2026-12-23",
+   "youtube": "https://youtu.be/uDNSnIkYo2Y"
   },
   {
    "n": 5,
@@ -64,7 +66,8 @@
    "when": "2027-01-12T06:00:00-08:00",
    "uploadId": "777f7eb5-4527-4d39-923b-75c34527ae99",
    "tiktok_ig_postId": "3bf46760-2de9-4d37-b0d7-ca68c5585642",
-   "tiktok_ig": "scheduled 2026-12-23"
+   "tiktok_ig": "scheduled 2026-12-23",
+   "youtube": "https://youtu.be/2io_efBgYBQ"
   },
   {
    "n": 6,
@@ -89,7 +92,7 @@
    "tiktok_ig": "scheduled 2026-12-23"
   }
  ],
- "status": "2026-12-23: long + Shorts 1-2 on YouTube; Shorts 3-7 YouTube via scheduled tasks Dec 23/24 00:05; TikTok/IG/Telegram all scheduled.",
+ "status": "2026-12-23: YouTube long + Shorts 1-5 scheduled (verified); Shorts 6-7 via scheduled task Dec 24 00:05; TikTok/IG/Telegram all scheduled.",
  "youtube_upload_plan": "3/day: long + Shorts 1-2, then 3-5, then 6-7. Re-send publishAt + privacy public via draft_update right before each publish.",
  "telegram": "8 posts scheduled: announcement Jan 8 04:15 + Shorts Jan 8-14 06:00 (540p cover copies)"
 }
