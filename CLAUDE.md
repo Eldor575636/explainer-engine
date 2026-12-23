@@ -403,6 +403,8 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   *_tiktok.mp4 (two-pass, ~3.4 MB, /home/claude/tg/enc540.sh). Splitting files to get around the cap is not allowed.
 - Telegram picker (2026-12-22): typing into the hour/minute fields shifts digits (got 20:41, 02:14). Set them with JS instead:
   the two visible `.popup input` fields -> value '04'/'15' + input/change events; the button then reads SEND ON <date> AT 04:15.
+  The picker opens on the current month: one click on the down arrow (891,70) = next month; a JS day search across the scroller
+  picked Feb 8, so click the day by coordinate and only set hour/minute with JS. Send button in the media popup = `.simple-message-input-confirm`.
 - 2026-11-26: extra link-only posts (Short's YouTube link + same caption, ~06:08-06:11) appeared on Nov 16 and Nov 26. Not from
   our schedule (queue checked: one video post per day). Only other channel admin = the owner's VPS agent "Ava · CEO — HQ";
   it is the likely source (Nov 26 post came right after Ava's server came back from an outage). Fix is on Ava's side.

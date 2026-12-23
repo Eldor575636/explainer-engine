@@ -1,0 +1,37 @@
+[
+ {
+  "video": "/home/claude/work/ep10/E10_Bitkoin_short_pizza.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep10-bitcoin/covers/E10_1_pizza.jpg",
+  "out": "covers/E10_1_pizza_c"
+ },
+ {
+  "video": "/home/claude/work/ep10/E10_Bitkoin_short_firstcountry.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep10-bitcoin/covers/E10_2_firstcountry.jpg",
+  "out": "covers/E10_2_firstcountry_c"
+ },
+ {
+  "video": "/home/claude/work/ep10/E10_Bitkoin_short_crash.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep10-bitcoin/covers/E10_3_crash.jpg",
+  "out": "covers/E10_3_crash_c"
+ },
+ {
+  "video": "/home/claude/work/ep10/E10_Bitkoin_short_salvador.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep10-bitcoin/covers/E10_4_salvador.jpg",
+  "out": "covers/E10_4_salvador_c"
+ },
+ {
+  "video": "/home/claude/work/ep10/E10_Bitkoin_short_ftx.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep10-bitcoin/covers/E10_5_ftx.jpg",
+  "out": "covers/E10_5_ftx_c"
+ },
+ {
+  "video": "/home/claude/work/ep10/E10_Bitkoin_short_uzbekistan.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep10-bitcoin/covers/E10_6_uzbekistan.jpg",
+  "out": "covers/E10_6_uzbekistan_c"
+ },
+ {
+  "video": "/home/claude/work/ep10/E10_Bitkoin_short_debate.mp4",
+  "cover": "/home/claude/explainer-engine/projects/ep10-bitcoin/covers/E10_7_debate.jpg",
+  "out": "covers/E10_7_debate_c"
+ }
+]
