@@ -315,6 +315,12 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
 - Whisper hallucinations over a region (Armenian script, words repeated for seconds): re-transcribe only that window with the `small` model, `vad_filter=True`, `condition_on_previous_text=False`, no initial_prompt, and splice it into words.json (E09: an initial_prompt made it repeat the prompt).
 - Shorts: stamps sit at 0.62 height (off faces), long tags shrink to 92% width, charts on pictures get a cream card.
 
+## Standing rules (owner, 2026-12-22)
+
+- Pictures: generate new pictures (Higgsfield) whenever a beat or Short would look better with one; no need to ask. Keep every
+  generated picture an episode uses in its Mac folder (`EXX/2 Pictures`) and in `projects/<ep>/layers`.
+- Drafts: when a draft version of a file is replaced by the final one, delete the draft (repo, work dirs, Mac). One final copy per file.
+
 ## Delivery (2026-11-12, owner)
 
 - Mac layout (2026-11-18): /Users/eldorruziev/Desktop/Media Projects/Explainer/ = `00 Shared` (Masters/EXX <topic>/1 Master script +
