@@ -1,14 +1,80 @@
 {
- "long": {"postId": "a330b65d-504d-4eb4-938c-ac41522db74f", "rev": "7e1f98a9", "yt": "75a604bf-477b-494e-98ad-06046fafd6f5", "when": "2027-01-08T04:00:00-08:00", "thumbA_imageId": "07d44f39-d7d8-43c7-afa1-9fb8499fc3f5", "uploadId": "f53194ea-e83c-4787-8a66-38845a3e795b"},
+ "long": {
+  "postId": "a330b65d-504d-4eb4-938c-ac41522db74f",
+  "rev": "7e1f98a9",
+  "yt": "75a604bf-477b-494e-98ad-06046fafd6f5",
+  "when": "2027-01-08T04:00:00-08:00",
+  "thumbA_imageId": "07d44f39-d7d8-43c7-afa1-9fb8499fc3f5",
+  "uploadId": "f53194ea-e83c-4787-8a66-38845a3e795b",
+  "youtube": "https://youtu.be/bV5uiry4QPQ"
+ },
  "shorts": [
-  {"n": 1, "name": "pizza", "postId": "06e4e562-e723-43ec-a443-1f69003beb49", "rev": "e189804f", "yt": "61b6f172-3ed8-4aa9-8252-b761cc1ac7ef", "when": "2027-01-08T06:00:00-08:00", "uploadId": "060e3232-e906-467e-9586-11a728c05f2d"},
-  {"n": 2, "name": "firstcountry", "postId": "a140a142-d279-4bd7-a143-01166abf9726", "rev": "e86c8208", "yt": "ffc2e3a2-7938-45ec-9495-7f94cf10419b", "when": "2027-01-09T06:00:00-08:00", "uploadId": "b0a42531-2173-417b-8c78-fc5bdfb09b61"},
-  {"n": 3, "name": "crash", "postId": "b0de4ecb-98f4-47f5-8f7a-bc080bae7ffe", "rev": "d978752c", "yt": "0e560fd6-62f4-4a46-922b-8f88bed7d69a", "when": "2027-01-10T06:00:00-08:00", "uploadId": "dc57bb1e-2c81-4474-989e-33915b15959c"},
-  {"n": 4, "name": "salvador", "postId": "d14aa0fd-41ba-43d7-9c04-9108511d0def", "rev": "15dc9aa5", "yt": "59d3cbdd-072d-4151-8788-384f76e17852", "when": "2027-01-11T06:00:00-08:00", "uploadId": "92fdd150-3d45-4638-ab97-da71719a021b"},
-  {"n": 5, "name": "ftx", "postId": "5320f282-a667-495a-8613-3510815572d1", "rev": "ca0bbac8", "yt": "3e0f88c3-fa44-40dc-95cd-d6cbfce2b28c", "when": "2027-01-12T06:00:00-08:00", "uploadId": "777f7eb5-4527-4d39-923b-75c34527ae99"},
-  {"n": 6, "name": "uzbekistan", "postId": "95bec075-66e6-4c9e-996a-9fb14fc89bbe", "rev": "8ce13ef9", "yt": "3c59ec2b-d7e9-4319-915d-1477a32c14ea", "when": "2027-01-13T06:00:00-08:00", "uploadId": "2b961e4b-46de-4eaa-a9a4-881ff51626d0"},
-  {"n": 7, "name": "debate", "postId": "a4f41057-ded8-4558-a565-85e9f2cb1640", "rev": "fa48a270", "yt": "0bb8efd4-bfef-468f-89d3-9ebce6b63b70", "when": "2027-01-14T06:00:00-08:00", "uploadId": "f654e479-6960-48f3-8b0a-07674f862250"}
+  {
+   "n": 1,
+   "name": "pizza",
+   "postId": "06e4e562-e723-43ec-a443-1f69003beb49",
+   "rev": "e189804f",
+   "yt": "61b6f172-3ed8-4aa9-8252-b761cc1ac7ef",
+   "when": "2027-01-08T06:00:00-08:00",
+   "uploadId": "060e3232-e906-467e-9586-11a728c05f2d",
+   "youtube": "https://youtu.be/2vVK6rUw9nI"
+  },
+  {
+   "n": 2,
+   "name": "firstcountry",
+   "postId": "a140a142-d279-4bd7-a143-01166abf9726",
+   "rev": "e86c8208",
+   "yt": "ffc2e3a2-7938-45ec-9495-7f94cf10419b",
+   "when": "2027-01-09T06:00:00-08:00",
+   "uploadId": "b0a42531-2173-417b-8c78-fc5bdfb09b61",
+   "youtube": "https://youtu.be/aW6dGU65q4o"
+  },
+  {
+   "n": 3,
+   "name": "crash",
+   "postId": "b0de4ecb-98f4-47f5-8f7a-bc080bae7ffe",
+   "rev": "d978752c",
+   "yt": "0e560fd6-62f4-4a46-922b-8f88bed7d69a",
+   "when": "2027-01-10T06:00:00-08:00",
+   "uploadId": "dc57bb1e-2c81-4474-989e-33915b15959c"
+  },
+  {
+   "n": 4,
+   "name": "salvador",
+   "postId": "d14aa0fd-41ba-43d7-9c04-9108511d0def",
+   "rev": "15dc9aa5",
+   "yt": "59d3cbdd-072d-4151-8788-384f76e17852",
+   "when": "2027-01-11T06:00:00-08:00",
+   "uploadId": "92fdd150-3d45-4638-ab97-da71719a021b"
+  },
+  {
+   "n": 5,
+   "name": "ftx",
+   "postId": "5320f282-a667-495a-8613-3510815572d1",
+   "rev": "ca0bbac8",
+   "yt": "3e0f88c3-fa44-40dc-95cd-d6cbfce2b28c",
+   "when": "2027-01-12T06:00:00-08:00",
+   "uploadId": "777f7eb5-4527-4d39-923b-75c34527ae99"
+  },
+  {
+   "n": 6,
+   "name": "uzbekistan",
+   "postId": "95bec075-66e6-4c9e-996a-9fb14fc89bbe",
+   "rev": "8ce13ef9",
+   "yt": "3c59ec2b-d7e9-4319-915d-1477a32c14ea",
+   "when": "2027-01-13T06:00:00-08:00",
+   "uploadId": "2b961e4b-46de-4eaa-a9a4-881ff51626d0"
+  },
+  {
+   "n": 7,
+   "name": "debate",
+   "postId": "a4f41057-ded8-4558-a565-85e9f2cb1640",
+   "rev": "fa48a270",
+   "yt": "0bb8efd4-bfef-468f-89d3-9ebce6b63b70",
+   "when": "2027-01-14T06:00:00-08:00",
+   "uploadId": "f654e479-6960-48f3-8b0a-07674f862250"
+  }
  ],
- "status": "2026-12-22: YouTube-only drafts created, waiting for owner OK on thumbnails/drafts before publishing. TikTok/IG drafts after owner's Gemini covers.",
+ "status": "2026-12-22: long + Shorts 1-2 scheduled on YouTube (verified). Shorts 3-5 after midnight PT Dec 23, 6-7 Dec 24. TikTok/IG/Telegram Shorts wait for owner Gemini covers.",
  "youtube_upload_plan": "3/day: long + Shorts 1-2, then 3-5, then 6-7. Re-send publishAt + privacy public via draft_update right before each publish."
 }
