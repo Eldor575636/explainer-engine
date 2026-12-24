@@ -413,6 +413,10 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   details-page pencil opens vidIQ's overlay). Time boxes are M:SS:FF for videos under 10 min, MM:SS:FF for 10+ min; triple-click
   and type. Quizzes: Add quizzes > question + answers (find refs, "Add an answer" for 3 and 4) > mark correct > Save > confirm
   (a saved quiz can't be edited, only deleted). Shorts "Related video" lists PUBLIC videos only: set it on release day.
+  New cards/quizzes start at the playhead and the list re-sorts by time: fill each one's text first (click its fields via find
+  refs), set its time last. A Chrome tab can lock up ("Cannot access a chrome-extension:// URL") after typing in a card field:
+  open a fresh tab. 2026-12-24: end screen + cards + quiz done on ALL long episodes E01-E10 (E03/E04 quizzes in their quiz.txt;
+  E01 uses its old 4-frame end screen = E02/E03/E04/E07, no subscribe ring).
 - YouTube Studio must be on the Bilmas Boy account (California Uzbek has no edit rights). Thumbnail Test & Compare, quizzes and
   the Shorts' Related video only work once the episode is public; do them on release day. Set Video language + title language = Uzbek.
 - End screen: 2 video elements on the dashed frames + Subscribe on the red ring, all from the end-screen start (E03: 9:52).
