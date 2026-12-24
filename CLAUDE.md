@@ -417,6 +417,12 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
   refs), set its time last. A Chrome tab can lock up ("Cannot access a chrome-extension:// URL") after typing in a card field:
   open a fresh tab. 2026-12-24: end screen + cards + quiz done on ALL long episodes E01-E10 (E03/E04 quizzes in their quiz.txt;
   E01 uses its old 4-frame end screen = E02/E03/E04/E07, no subscribe ring).
+- Studio (2026-12-24): Related video on a Short opens via JS `document.querySelector('#linked-video-editor-link ytcp-dropdown-trigger').click()`;
+  picker search box (470,134) click twice, type, pick the landscape (long) tile. An EMPTY field saves itself on pick; REPLACING a value
+  needs the top-right Save. The field first renders "None" while loading: wait ~3 s before reading it. All 49 public Shorts E01-E07 linked.
+  Pinned comment: post on youtube.com/watch as @bilmasboy, then the thread's #action-menu > Pin > dialog "Pin" button (E01 keeps its own
+  pinned question; E02-E07 have the standard topic question). Collab: Details > Show more > Manage collaborators (E01-E05 active,
+  E06/E07 pending acceptance on the California Uzbek side).
 - YouTube Studio must be on the Bilmas Boy account (California Uzbek has no edit rights). Thumbnail Test & Compare, quizzes and
   the Shorts' Related video only work once the episode is public; do them on release day. Set Video language + title language = Uzbek.
 - End screen: 2 video elements on the dashed frames + Subscribe on the red ring, all from the end-screen start (E03: 9:52).
