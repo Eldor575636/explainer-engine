@@ -78,7 +78,8 @@
    "when": "2027-01-13T06:00:00-08:00",
    "uploadId": "2b961e4b-46de-4eaa-a9a4-881ff51626d0",
    "tiktok_ig_postId": "dc50e6e5-66ec-4b37-81da-2428eb7dd718",
-   "tiktok_ig": "scheduled 2026-12-23"
+   "tiktok_ig": "scheduled 2026-12-23",
+   "youtube": "https://youtu.be/c_GHxiny2MU"
   },
   {
    "n": 7,
@@ -89,10 +90,11 @@
    "when": "2027-01-14T06:00:00-08:00",
    "uploadId": "f654e479-6960-48f3-8b0a-07674f862250",
    "tiktok_ig_postId": "e3123e9a-261c-4a5b-92d0-17170843a8e6",
-   "tiktok_ig": "scheduled 2026-12-23"
+   "tiktok_ig": "scheduled 2026-12-23",
+   "youtube": "https://youtu.be/NzM99xpa9Hs"
   }
  ],
- "status": "2026-12-23: YouTube long + Shorts 1-5 scheduled (verified); Shorts 6-7 via scheduled task Dec 24 00:05; TikTok/IG/Telegram all scheduled.",
+ "status": "2026-12-24: E10 fully scheduled on YouTube (long + 7 Shorts, verified), TikTok, Instagram, Telegram.",
  "youtube_upload_plan": "3/day: long + Shorts 1-2, then 3-5, then 6-7. Re-send publishAt + privacy public via draft_update right before each publish.",
  "telegram": "8 posts scheduled: announcement Jan 8 04:15 + Shorts Jan 8-14 06:00 (540p cover copies)"
 }
