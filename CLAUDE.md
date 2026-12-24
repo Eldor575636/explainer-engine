@@ -408,6 +408,11 @@ spelling, editable). Full prompt templates: `docs/style-guide.md`.
 - 2026-11-26: extra link-only posts (Short's YouTube link + same caption, ~06:08-06:11) appeared on Nov 16 and Nov 26. Not from
   our schedule (queue checked: one video post per day). Only other channel admin = the owner's VPS agent "Ava · CEO — HQ";
   it is the likely source (Nov 26 post came right after Ava's server came back from an outage). Fix is on Ava's side.
+- Studio editor (2026-12-24, E08-E10 done this way): end screen, info cards AND quizzes all work on SCHEDULED (private)
+  videos, and private/scheduled episodes can be picked as end-screen/card videos. Go straight to /video/<ID>/editor (the
+  details-page pencil opens vidIQ's overlay). Time boxes are M:SS:FF for videos under 10 min, MM:SS:FF for 10+ min; triple-click
+  and type. Quizzes: Add quizzes > question + answers (find refs, "Add an answer" for 3 and 4) > mark correct > Save > confirm
+  (a saved quiz can't be edited, only deleted). Shorts "Related video" lists PUBLIC videos only: set it on release day.
 - YouTube Studio must be on the Bilmas Boy account (California Uzbek has no edit rights). Thumbnail Test & Compare, quizzes and
   the Shorts' Related video only work once the episode is public; do them on release day. Set Video language + title language = Uzbek.
 - End screen: 2 video elements on the dashed frames + Subscribe on the red ring, all from the end-screen start (E03: 9:52).
